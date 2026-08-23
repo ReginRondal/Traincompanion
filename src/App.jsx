@@ -424,16 +424,6 @@ export default function App() {
           <div style={{ display: 'flex', gap: 8, marginTop: 12, alignItems: 'center', flexWrap: 'wrap' }}>
             {!running && (
               <>
-                {(['real','manual','demo']).map(m => (
-                  <button key={m} onClick={() => setGpsMode(m)} style={{
-                    background: gpsMode===m ? '#f5f0e8' : '#fff',
-                    border: `1px solid ${gpsMode===m ? '#a07820' : '#d0d0d0'}`,
-                    borderRadius: 6, color: gpsMode===m ? '#a07820' : '#666',
-                    fontSize: 10, padding: '5px 11px', fontFamily: "'JetBrains Mono',monospace", letterSpacing: 0.5
-                  }}>
-                    {m==='real'?'📍 GPS':m==='manual'?'✏️ Enter location':'🗺 Demo CPH→PAR'}
-                  </button>
-                ))}
                 <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 10, color: '#666', fontFamily: "'JetBrains Mono',monospace", cursor: 'pointer' }}>
                   <input type="checkbox" checked={longMode} onChange={e=>setLongMode(e.target.checked)} style={{ accentColor: '#a07820' }} />
                   Long version
