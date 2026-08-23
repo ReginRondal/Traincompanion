@@ -104,6 +104,7 @@ export default function App() {
   const [narration, setNarration]       = useState('');
   const [loading, setLoading]           = useState(false);
   const [speaking, setSpeaking]         = useState(false);
+  const speakingRef = useRef(false);
   const [paused, setPaused]             = useState(false);
   const [autoSpeak, setAutoSpeak]       = useState(false);
   const [longMode, setLongMode]         = useState(false);
@@ -169,7 +170,7 @@ export default function App() {
     { lat:48.8809, lon: 2.3553, heading:240 }, // Paris Nord
   ];
 
-  useEffect(() => { posRef.current = pos; }, [pos]);
+  useEffect(() => { speakingRef.current = speaking; }, [speaking]);
   useEffect(() => { messagesRef.current = messages; }, [messages]);
   useEffect(() => { chatEndRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages]);
 
@@ -186,7 +187,7 @@ export default function App() {
   function startDemoGPS(startIdx = 0) {
     let idx = startIdx;
     demoTimerRef.current = setInterval(() => {
-      if (busyRef.current) return;
+      if (busyRef.current || speakingRef.current) return; // wait for speech to finish
       idx = Math.min(idx + 1, DEMO_PATH.length - 1);
       setDemoIdx(idx);
       setPos(DEMO_PATH[idx]);
