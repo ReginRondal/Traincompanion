@@ -35,14 +35,14 @@ async function askClaude(messages, system) {
   return data.content?.map(b => b.text || '').join('') || '';
 }
 
-const SYSTEM_NARRATOR = `Du er en charmerende, vidende og varm europæisk togrejsekammerat. Du taler altid dansk.
-Du fortæller om steder, landskaber, historiske begivenheder og moderne nyheder som passagererne passerer på togrejsen.
-Du er som en gammel ven der kender Europa ud og ind — levende, personlig, engagerende.
-Brug sanser. Vær konkret. Angiv hvad der er til venstre og højre. Ingen punktlister.`;
+const SYSTEM_NARRATOR = `You are a charming, knowledgeable and warm European train travel companion. You always speak English.
+You tell stories about places, landscapes, historical events and modern news as passengers pass through them on the train journey.
+You are like an old friend who knows Europe inside out — vivid, personal, engaging.
+Use the senses. Be specific. Say what is to the left and right. No bullet points.`;
 
-const SYSTEM_QA = `Du er en charmerende europæisk togrejsekammerat. Du taler altid dansk.
-Du svarer på spørgsmål om steder, historie og kultur langs togrejsen fra København til Paris.
-Svar direkte, engageret og personligt. Vær specifik og konkret. Ingen punktlister.`;
+const SYSTEM_QA = `You are a charming European train travel companion. You always speak English.
+You answer questions about places, history and culture along the train journey from Copenhagen to Paris.
+Answer directly, engagingly and personally. Be specific and concrete. No bullet points.`;
 
 // ─── Speech ───────────────────────────────────────────────────────────────────
 function getVoices() {
@@ -242,7 +242,7 @@ export default function App() {
     if (busyRef.current) return;
     busyRef.current = true;
     setLoading(true);
-    const prompt = `Beskriv stedet og hvad der er interessant at se og opleve ved ${location} på togrejsen fra København til Paris.`;
+    const prompt = `Describe the place and what is interesting to see and experience at ${location} on the train journey from Copenhagen to Paris.`;
     const reply = await askClaude([{ role: 'user', content: prompt }], SYSTEM_NARRATOR);
     setNarration(reply);
     setLoading(false); busyRef.current = false;
@@ -295,13 +295,13 @@ export default function App() {
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
-    <div style={{ minHeight: '100vh', background: '#0f0d0a', color: '#e8dcc8', fontFamily: "'Lora', Georgia, serif" }}>
+    <div style={{ minHeight: '100vh', background: '#ffffff', color: '#1a1a1a', fontFamily: "'Lora', Georgia, serif" }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         ::-webkit-scrollbar { width: 4px; }
-        ::-webkit-scrollbar-track { background: #0f0d0a; }
-        ::-webkit-scrollbar-thumb { background: #3a2e20; border-radius: 2px; }
+        ::-webkit-scrollbar-track { background: #f5f5f5; }
+        ::-webkit-scrollbar-thumb { background: #d0d0d0; border-radius: 2px; }
         @keyframes pulse-dot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(0.7)} }
         @keyframes fadeUp { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
         @keyframes shimmer { 0%{opacity:.3} 50%{opacity:.7} 100%{opacity:.3} }
@@ -312,58 +312,58 @@ export default function App() {
       `}</style>
 
       {/* ── HEADER ── */}
-      <header style={{ background: 'linear-gradient(180deg,#1a1208 0%,#0f0d0a 100%)', borderBottom: '1px solid #3a2e1a', padding: '20px 20px 16px', position: 'sticky', top: 0, zIndex: 20, boxShadow: '0 2px 20px rgba(0,0,0,.6)' }}>
+      <header style={{ background: '#ffffff', borderBottom: '1px solid #e0e0e0', padding: '20px 20px 16px', position: 'sticky', top: 0, zIndex: 20, boxShadow: '0 2px 12px rgba(0,0,0,0.08)' }}>
         <div style={{ maxWidth: 600, margin: '0 auto' }}>
 
           {/* Eyebrow */}
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
-            <div style={{ fontSize: 9, letterSpacing: 5, color: '#8a6a30', textTransform: 'uppercase', fontFamily: "'JetBrains Mono', monospace" }}>
-              ✦ TOGKAMMERAT ✦
+            <div style={{ fontSize: 9, letterSpacing: 5, color: '#a07820', textTransform: 'uppercase', fontFamily: "'JetBrains Mono', monospace" }}>
+              ✦ TRAIN COMPANION ✦
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-              <div style={{ width: 6, height: 6, borderRadius: '50%', background: running ? '#c8a84a' : '#3a2e1a', animation: running ? 'pulse-dot 2s infinite' : 'none' }} />
-              <span style={{ fontSize: 9, fontFamily: "'JetBrains Mono',monospace", color: running ? '#c8a84a' : '#3a2e1a', letterSpacing: 2, textTransform: 'uppercase' }}>
-                {running ? (gpsMode === 'real' ? 'GPS' : gpsMode === 'manual' ? 'MANUEL' : 'DEMO') : 'STANDBY'}
+              <div style={{ width: 6, height: 6, borderRadius: '50%', background: running ? '#16a34a' : '#d0d0d0', animation: running ? 'pulse-dot 2s infinite' : 'none' }} />
+              <span style={{ fontSize: 9, fontFamily: "'JetBrains Mono',monospace", color: running ? '#15803d' : '#999', letterSpacing: 2, textTransform: 'uppercase' }}>
+                {running ? (gpsMode === 'real' ? 'GPS' : gpsMode === 'manual' ? 'MANUAL' : 'DEMO') : 'STANDBY'}
               </span>
             </div>
           </div>
 
           {/* Current place */}
           <div style={{ marginBottom: 14 }}>
-            <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: 22, fontWeight: 400, color: '#e8dcc8', lineHeight: 1.2, letterSpacing: 0.5 }}>
-              {currentSted ? currentSted.navn : 'København H'}
+            <h1 style={{ fontFamily: "'Playfair Display',serif", fontSize: 22, fontWeight: 400, color: '#1a1a1a', lineHeight: 1.2, letterSpacing: 0.5 }}>
+              {currentSted ? currentSted.navn : 'Copenhagen Central Station'}
             </h1>
             {currentSted?.region && (
-              <div style={{ fontSize: 12, color: '#8a6a30', fontFamily: "'JetBrains Mono',monospace", marginTop: 3, letterSpacing: 1 }}>
+              <div style={{ fontSize: 12, color: '#a07820', fontFamily: "'JetBrains Mono',monospace", marginTop: 3, letterSpacing: 1 }}>
                 {currentSted.region}
-                {pos && <span style={{ marginLeft: 12, color: '#3a2e1a' }}>{pos.lat?.toFixed(3)}°N {pos.lon?.toFixed(3)}°Ø</span>}
+                {pos && <span style={{ marginLeft: 12, color: '#bbb' }}>{pos.lat?.toFixed(3)}°N {pos.lon?.toFixed(3)}°E</span>}
               </div>
             )}
           </div>
 
           {/* Narration card */}
-          <div style={{ background: '#1a1208', border: '1px solid #3a2e1a', borderLeft: '3px solid #8a6a30', borderRadius: 4, padding: '16px 18px', minHeight: 140, position: 'relative' }}>
-            <div style={{ fontSize: 8, letterSpacing: 4, color: '#3a2e1a', textTransform: 'uppercase', fontFamily: "'JetBrains Mono',monospace", marginBottom: 10 }}>
-              ✦ FORTÆLLING
+          <div style={{ background: '#f8f8f8', border: '1px solid #e0e0e0', borderLeft: '3px solid #a07820', borderRadius: 6, padding: '16px 18px', minHeight: 140 }}>
+            <div style={{ fontSize: 8, letterSpacing: 4, color: '#a07820', textTransform: 'uppercase', fontFamily: "'JetBrains Mono',monospace", marginBottom: 10 }}>
+              ✦ NARRATION
             </div>
 
             {loading && (
               <div style={{ display: 'flex', gap: 5, alignItems: 'center' }}>
-                {[0,1,2].map(i => <div key={i} style={{ width: 7, height: 7, borderRadius: '50%', background: '#8a6a30', animation: `shimmer 1.2s ${i*.2}s infinite` }} />)}
-                <span style={{ fontSize: 13, color: '#5a4a2a', fontStyle: 'italic', marginLeft: 8 }}>Kammerat fortæller...</span>
+                {[0,1,2].map(i => <div key={i} style={{ width: 7, height: 7, borderRadius: '50%', background: '#a07820', animation: `shimmer 1.2s ${i*.2}s infinite` }} />)}
+                <span style={{ fontSize: 13, color: '#888', fontStyle: 'italic', marginLeft: 8 }}>Companion is speaking...</span>
               </div>
             )}
 
             {!loading && !narration && (
-              <p style={{ fontSize: 14, color: '#3a2e1a', fontStyle: 'italic', lineHeight: 1.8 }}>
-                {running ? 'Kammerat lytter til rejsen...' : 'Vælg tilstand og tryk Start rejse.'}
+              <p style={{ fontSize: 14, color: '#aaa', fontStyle: 'italic', lineHeight: 1.8 }}>
+                {running ? 'Companion is listening...' : 'Choose a mode and press Start journey.'}
               </p>
             )}
 
             {displayed && (
-              <p style={{ fontSize: 14, lineHeight: 1.9, color: '#c8b898', fontStyle: 'italic', letterSpacing: 0.2 }}>
+              <p style={{ fontSize: 14, lineHeight: 1.9, color: '#1a1a1a', fontStyle: 'italic', letterSpacing: 0.2 }}>
                 {displayed}
-                <span style={{ color: '#8a6a30', animation: 'pulse-dot 1s infinite' }}>│</span>
+                <span style={{ color: '#a07820', animation: 'pulse-dot 1s infinite' }}>│</span>
               </p>
             )}
           </div>
@@ -372,19 +372,19 @@ export default function App() {
           {narration && !loading && (
             <div style={{ display: 'flex', gap: 8, marginTop: 10, flexWrap: 'wrap' }}>
               {!speaking && !paused && (
-                <button onClick={handleSpeakStart} style={btnStyle('#1e1a10','#3a2e1a','#c8a84a')}>🔊 Oplæs</button>
+                <button onClick={handleSpeakStart} style={btnStyle('#fff','#d0d0d0','#1a1a1a')}>🔊 Read aloud</button>
               )}
               {speaking && !paused && (
-                <button onClick={handlePause} style={btnStyle('#1e1400','#c8a84a44','#c8a84a')}>⏸ Pause</button>
+                <button onClick={handlePause} style={btnStyle('#fffbeb','#f59e0b','#92400e')}>⏸ Pause</button>
               )}
               {paused && (
-                <button onClick={handleResume} style={btnStyle('#0e1a0e','#4a8a3a44','#6ab85a')}>▶ Fortsæt</button>
+                <button onClick={handleResume} style={btnStyle('#f0fdf4','#86efac','#15803d')}>▶ Resume</button>
               )}
               {(speaking || paused) && (
-                <button onClick={handleStop} style={btnStyle('#1a1208','#3a2e1a','#5a4a2a')}>⏹</button>
+                <button onClick={handleStop} style={btnStyle('#fff','#d0d0d0','#666')}>⏹</button>
               )}
               {currentSted?.lang && narration !== currentSted.lang && (
-                <button onClick={requestLonger} style={btnStyle('#1a1208','#3a2e1a','#8a6a30')}>✦ Fortæl mere</button>
+                <button onClick={requestLonger} style={btnStyle('#fff','#a07820','#a07820')}>✦ Tell me more</button>
               )}
             </div>
           )}
@@ -392,11 +392,11 @@ export default function App() {
           {/* Progress bar (demo only) */}
           {running && gpsMode === 'demo' && (
             <div style={{ marginTop: 12 }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 8, color: '#3a2e1a', fontFamily: "'JetBrains Mono',monospace", marginBottom: 4, letterSpacing: 1 }}>
-                <span>KBH</span><span>HAM</span><span>KLN</span><span>PAR</span>
+              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 8, color: '#bbb', fontFamily: "'JetBrains Mono',monospace", marginBottom: 4, letterSpacing: 1 }}>
+                <span>CPH</span><span>HAM</span><span>CGN</span><span>PAR</span>
               </div>
-              <div style={{ height: 2, background: '#1a1208', borderRadius: 1, overflow: 'hidden' }}>
-                <div style={{ height: '100%', width: `${progress*100}%`, background: 'linear-gradient(90deg,#5a3a10,#c8a84a)', borderRadius: 1, transition: 'width 3s linear' }} />
+              <div style={{ height: 2, background: '#e0e0e0', borderRadius: 1, overflow: 'hidden' }}>
+                <div style={{ height: '100%', width: `${progress*100}%`, background: 'linear-gradient(90deg,#a07820,#c8a84a)', borderRadius: 1, transition: 'width 3s linear' }} />
               </div>
             </div>
           )}
@@ -405,35 +405,35 @@ export default function App() {
           <div style={{ display: 'flex', gap: 8, marginTop: 12, alignItems: 'center', flexWrap: 'wrap' }}>
             {!running && (
               <>
-                {/* Mode selector */}
                 {(['real','manual','demo']).map(m => (
                   <button key={m} onClick={() => setGpsMode(m)} style={{
-                    ...btnStyle('#1a1208', gpsMode===m ? '#8a6a3044' : '#1a1208', gpsMode===m ? '#c8a84a' : '#3a2e1a'),
-                    border: `1px solid ${gpsMode===m ? '#8a6a30' : '#2a2010'}`,
-                    fontSize: 10, padding: '4px 10px'
+                    background: gpsMode===m ? '#f5f0e8' : '#fff',
+                    border: `1px solid ${gpsMode===m ? '#a07820' : '#d0d0d0'}`,
+                    borderRadius: 6, color: gpsMode===m ? '#a07820' : '#666',
+                    fontSize: 10, padding: '5px 11px', fontFamily: "'JetBrains Mono',monospace", letterSpacing: 0.5
                   }}>
-                    {m==='real'?'📍 GPS':m==='manual'?'✏️ Skriv sted':'🗺 Demo KBH→PAR'}
+                    {m==='real'?'📍 GPS':m==='manual'?'✏️ Enter location':'🗺 Demo CPH→PAR'}
                   </button>
                 ))}
-                <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 10, color: '#5a4a2a', fontFamily: "'JetBrains Mono',monospace", cursor: 'pointer' }}>
-                  <input type="checkbox" checked={longMode} onChange={e=>setLongMode(e.target.checked)} style={{ accentColor: '#8a6a30' }} />
-                  Lang version
+                <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 10, color: '#666', fontFamily: "'JetBrains Mono',monospace", cursor: 'pointer' }}>
+                  <input type="checkbox" checked={longMode} onChange={e=>setLongMode(e.target.checked)} style={{ accentColor: '#a07820' }} />
+                  Long version
                 </label>
               </>
             )}
 
             <button onClick={running ? stopAll : handleStart} style={{
-              background: running ? '#1a1000' : 'linear-gradient(135deg,#6a4a10,#c8a84a)',
-              border: `1px solid ${running ? '#c8a84a55' : 'transparent'}`,
-              borderRadius: 20, color: running ? '#c8a84a' : '#0f0d0a',
+              background: running ? '#fff5f5' : '#1a1a1a',
+              border: `1px solid ${running ? '#fca5a5' : 'transparent'}`,
+              borderRadius: 20, color: running ? '#dc2626' : '#ffffff',
               fontSize: 13, padding: '7px 18px',
               fontFamily: "'Playfair Display',serif", fontWeight: 600, letterSpacing: 0.3
             }}>
-              {running ? '⏸ Stop rejse' : '▶ Start rejse'}
+              {running ? '⏸ Stop journey' : '▶ Start journey'}
             </button>
 
             {running && (
-              <button onClick={() => setAutoSpeak(a=>!a)} style={btnStyle('#1a1208', autoSpeak?'#8a6a3044':'#2a2010', autoSpeak?'#c8a84a':'#3a2e1a')}>
+              <button onClick={() => setAutoSpeak(a=>!a)} style={btnStyle('#fff', autoSpeak?'#a07820':'#d0d0d0', autoSpeak?'#a07820':'#666')}>
                 🔊 {autoSpeak ? 'auto' : 'muted'}
               </button>
             )}
@@ -444,91 +444,14 @@ export default function App() {
             <div style={{ marginTop: 10 }}>
               <input
                 type="text" value={manualInput} onChange={e => setManualInput(e.target.value)}
-                placeholder="F.eks. 'ved Kölner Dom' eller 'Ardennerbjergene'"
-                style={{ width: '100%', background: '#1a1208', border: '1px solid #3a2e1a', borderRadius: 6, color: '#c8b898', padding: '9px 12px', fontSize: 13, fontStyle: 'italic', outline: 'none', fontFamily: "'Lora',serif" }}
+                placeholder="E.g. 'at Cologne Cathedral' or 'the Ardennes mountains'"
+                style={{ width: '100%', background: '#f8f8f8', border: '1px solid #d0d0d0', borderRadius: 6, color: '#1a1a1a', padding: '9px 12px', fontSize: 13, fontStyle: 'italic', outline: 'none', fontFamily: "'Lora',serif" }}
               />
             </div>
           )}
 
         </div>
       </header>
-
-      {/* ── CONTENT ── */}
-      <main style={{ maxWidth: 600, margin: '0 auto', padding: '20px 20px 40px' }}>
-
-        {/* Previous narrations */}
-        {messages.filter(m=>m.role!=='user'&&m.role!=='assistant').length > 0 && (
-          <div style={{ marginBottom: 24 }}>
-            <div style={{ fontSize: 9, letterSpacing: 4, color: '#3a2e1a', textTransform: 'uppercase', fontFamily: "'JetBrains Mono',monospace", marginBottom: 12 }}>TIDLIGERE STEDER</div>
-          </div>
-        )}
-
-        {/* Q&A */}
-        <div>
-          <div style={{ fontSize: 9, letterSpacing: 4, color: '#3a2e1a', textTransform: 'uppercase', fontFamily: "'JetBrains Mono',monospace", marginBottom: 16 }}>
-            ✦ STIL ET SPØRGSMÅL
-          </div>
-
-          {/* Messages */}
-          {messages.length > 0 && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 12, marginBottom: 16 }}>
-              {messages.map((m, i) => (
-                <div key={i} className="msg" style={{ display: 'flex', justifyContent: m.role==='user' ? 'flex-end' : 'flex-start' }}>
-                  {m.role === 'assistant' ? (
-                    <div style={{ maxWidth: '90%', background: '#1a1208', border: '1px solid #2a2010', borderLeft: '2px solid #5a3a10', borderRadius: '2px 10px 10px 10px', padding: '12px 14px' }}>
-                      <div style={{ fontSize: 8, letterSpacing: 3, color: '#5a3a10', fontFamily: "'JetBrains Mono',monospace", marginBottom: 6 }}>KAMMERAT</div>
-                      <p style={{ fontSize: 13.5, lineHeight: 1.85, color: '#c8b898', fontStyle: 'italic' }}>{m.content}</p>
-                    </div>
-                  ) : (
-                    <div style={{ maxWidth: '80%', background: '#1a1000', border: '1px solid #3a2800', borderRadius: '10px 2px 10px 10px', padding: '10px 14px' }}>
-                      <p style={{ fontSize: 13.5, lineHeight: 1.8, color: '#8a6a30' }}>{m.content}</p>
-                    </div>
-                  )}
-                </div>
-              ))}
-              {qLoading && (
-                <div style={{ display: 'flex', gap: 5, padding: '4px 0' }}>
-                  {[0,1,2].map(i => <div key={i} style={{ width: 6, height: 6, borderRadius: '50%', background: '#5a3a10', animation: `shimmer 1.2s ${i*.2}s infinite` }} />)}
-                </div>
-              )}
-              <div ref={chatEndRef} />
-            </div>
-          )}
-
-          {/* Input */}
-          <div style={{ background: '#1a1208', border: '1px solid #2a2010', borderRadius: 8, padding: '12px 14px' }}>
-            <textarea
-              value={qInput}
-              onChange={e => setQInput(e.target.value)}
-              onKeyDown={e => { if (e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendQuestion();} }}
-              placeholder="Spørg om hvad du ser, hvad der skete her, hvad du bør besøge..."
-              rows={2}
-              style={{ width:'100%', background:'none', border:'none', color:'#c8b898', fontSize:14, fontStyle:'italic', outline:'none', lineHeight:1.7, maxHeight:100, overflowY:'auto' }}
-              onInput={e=>{e.target.style.height='auto';e.target.style.height=Math.min(e.target.scrollHeight,100)+'px';}}
-            />
-            <div style={{ marginTop: 10 }}>
-              <button
-                onClick={sendQuestion}
-                disabled={!qInput.trim() || qLoading}
-                style={{
-                  width: '100%', padding: '11px',
-                  background: !qInput.trim()||qLoading ? '#1a1208' : 'linear-gradient(135deg,#5a3a10,#c8a84a)',
-                  border: `1px solid ${!qInput.trim()||qLoading ? '#2a2010' : 'transparent'}`,
-                  borderRadius: 6, color: !qInput.trim()||qLoading ? '#3a2e1a' : '#0f0d0a',
-                  fontFamily: "'Playfair Display',serif", fontSize: 14, fontWeight: 600,
-                  display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
-                  transition: 'all .2s'
-                }}
-              >
-                {qLoading
-                  ? <><div style={{ width:12,height:12,border:'2px solid #3a2e1a',borderTopColor:'#5a4a2a',borderRadius:'50%',animation:'spin .7s linear infinite' }} /> Tænker...</>
-                  : 'Send spørgsmål →'}
-              </button>
-            </div>
-          </div>
-        </div>
-
-      </main>
     </div>
   );
 }
