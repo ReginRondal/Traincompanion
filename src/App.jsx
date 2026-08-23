@@ -52,33 +52,42 @@ function getVoices() {
     window.speechSynthesis.onvoiceschanged = () => resolve(window.speechSynthesis.getVoices());
   });
 }
-async function speak(text, onEnd) {
+
+function scoreVoice(v) {
+  // Prefer high quality English voices (Siri, Google, natural)
+  const name = v.name.toLowerCase();
+  const lang = v.lang;
+  if (!lang.startsWith('en')) return -1;
+  if (name.includes('samantha')) return 10; // macOS/iOS Siri
+  if (name.includes('karen'))    return 10; // Australian Siri
+  if (name.includes('daniel'))   return 10; // UK Siri
+  if (name.includes('moira'))    return 9;  // Irish Siri
+  if (name.includes('kate'))     return 9;
+  if (name.includes('google'))   return 8;
+  if (name.includes('natural'))  return 8;
+  if (name.includes('neural'))   return 8;
+  if (lang === 'en-GB') return 6;
+  if (lang === 'en-US') return 5;
+  return 3;
+}
+
+async function speak(text, onEnd, voiceName) {
   window.speechSynthesis.cancel();
   const voices = await getVoices();
   const utt = new SpeechSynthesisUtterance(text);
-  utt.rate = 0.92; utt.pitch = 1.0;
-  const v = voices.find(v => v.lang.startsWith('da')) || voices.find(v => v.lang.startsWith('en-GB')) || voices.find(v => v.lang.startsWith('en')) || voices[0];
-  if (v) { utt.voice = v; utt.lang = v.lang; }
+  utt.rate = 0.75; utt.pitch = 1.0;
+  let chosen;
+  if (voiceName) {
+    chosen = voices.find(v => v.name === voiceName);
+  }
+  if (!chosen) {
+    chosen = voices
+      .filter(v => v.lang.startsWith('en'))
+      .sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] || voices[0];
+  }
+  if (chosen) { utt.voice = chosen; utt.lang = chosen.lang; }
   if (onEnd) utt.onend = onEnd;
   window.speechSynthesis.speak(utt);
-}
-
-// ─── Typewriter ───────────────────────────────────────────────────────────────
-function useTypewriter(text, active) {
-  const [displayed, setDisplayed] = useState('');
-  const tiRef = useRef(null);
-  useEffect(() => {
-    if (!active || !text) { setDisplayed(''); return; }
-    clearInterval(tiRef.current);
-    setDisplayed('');
-    let i = 0;
-    tiRef.current = setInterval(() => {
-      i++; setDisplayed(text.slice(0, i));
-      if (i >= text.length) clearInterval(tiRef.current);
-    }, 22);
-    return () => clearInterval(tiRef.current);
-  }, [text, active]);
-  return displayed;
 }
 
 // ─── Main App ─────────────────────────────────────────────────────────────────
@@ -99,13 +108,14 @@ export default function App() {
   const [autoSpeak, setAutoSpeak]       = useState(false);
   const [longMode, setLongMode]         = useState(false);
   const [visited, setVisited]           = useState(new Set());
+  const [selectedVoice, setSelectedVoice] = useState('');
+  const [availableVoices, setAvailableVoices] = useState([]);
 
   // Q&A state
   const [qInput, setQInput]             = useState('');
   const [qLoading, setQLoading]         = useState(false);
   const [messages, setMessages]         = useState([]);
 
-  const displayed  = useTypewriter(narration, running);
   const runningRef = useRef(false);
   const busyRef    = useRef(false);
   const posRef     = useRef(pos);
@@ -163,6 +173,15 @@ export default function App() {
   useEffect(() => { messagesRef.current = messages; }, [messages]);
   useEffect(() => { chatEndRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages]);
 
+  // Load available English voices on mount
+  useEffect(() => {
+    getVoices().then(voices => {
+      const eng = voices.filter(v => v.lang.startsWith('en')).sort((a,b) => scoreVoice(b)-scoreVoice(a));
+      setAvailableVoices(eng);
+      if (eng.length) setSelectedVoice(eng[0].name);
+    });
+  }, []);
+
   // ── GPS & Demo ────────────────────────────────────────────────────────────
   function startDemoGPS(startIdx = 0) {
     let idx = startIdx;
@@ -203,7 +222,7 @@ export default function App() {
     setVisited(v => new Set([...v, sted.id]));
     if (autoSpeak) {
       setSpeaking(true); setPaused(false);
-      speak(text, () => { setSpeaking(false); setPaused(false); });
+      speak(text, () => { setSpeaking(false); setPaused(false); }, selectedVoice);
     }
   }
 
@@ -246,7 +265,7 @@ export default function App() {
     const reply = await askClaude([{ role: 'user', content: prompt }], SYSTEM_NARRATOR);
     setNarration(reply);
     setLoading(false); busyRef.current = false;
-    if (autoSpeak) { setSpeaking(true); speak(reply, () => setSpeaking(false)); }
+    if (autoSpeak) { setSpeaking(true); speak(reply, () => setSpeaking(false), selectedVoice); }
   }
 
   function stopAll() {
@@ -285,7 +304,7 @@ export default function App() {
   const handleSpeakStart = () => {
     if (!narration) return;
     setSpeaking(true); setPaused(false);
-    speak(narration, () => { setSpeaking(false); setPaused(false); });
+    speak(narration, () => { setSpeaking(false); setPaused(false); }, selectedVoice);
   };
   const handlePause  = () => { window.speechSynthesis.pause();  setPaused(true);  setSpeaking(false); };
   const handleResume = () => { window.speechSynthesis.resume(); setPaused(false); setSpeaking(true);  };
@@ -360,10 +379,9 @@ export default function App() {
               </p>
             )}
 
-            {displayed && (
+            {narration && (
               <p style={{ fontSize: 14, lineHeight: 1.9, color: '#1a1a1a', fontStyle: 'italic', letterSpacing: 0.2 }}>
-                {displayed}
-                <span style={{ color: '#a07820', animation: 'pulse-dot 1s infinite' }}>│</span>
+                {narration}
               </p>
             )}
           </div>
@@ -436,6 +454,18 @@ export default function App() {
               <button onClick={() => setAutoSpeak(a=>!a)} style={btnStyle('#fff', autoSpeak?'#a07820':'#d0d0d0', autoSpeak?'#a07820':'#666')}>
                 🔊 {autoSpeak ? 'auto' : 'muted'}
               </button>
+            )}
+
+            {availableVoices.length > 1 && (
+              <select
+                value={selectedVoice}
+                onChange={e => setSelectedVoice(e.target.value)}
+                style={{ fontSize: 10, padding: '4px 8px', border: '1px solid #d0d0d0', borderRadius: 6, color: '#444', background: '#fff', fontFamily: "'JetBrains Mono',monospace", maxWidth: 160 }}
+              >
+                {availableVoices.map(v => (
+                  <option key={v.name} value={v.name}>{v.name.replace('Google ', '').replace(' (Enhanced)', '')}</option>
+                ))}
+              </select>
             )}
           </div>
 
