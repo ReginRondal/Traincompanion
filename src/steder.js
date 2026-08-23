@@ -1,37 +1,30 @@
-// ─── TOGKAMMERAT: København → Storebælt → Fyn → Jylland → Padborg → Flensburg → Hamburg → Köln → Paris ───
-// Rute A: Den klassiske internationale jernbanekorridor
+// ─── TRAINCOMPANION: Copenhagen → Storebælt → Funen → Jutland → Padborg → Flensburg → Hamburg → Köln → Paris ───
 
 export const STEDER = [
 
-  // ════════════════════════════════════════════
-  //  1. KØBENHAVN
-  // ════════════════════════════════════════════
   {
     id: "koebenhavn",
-    navn: "København H",
+    navn: "Copenhagen Central Station",
     lat: 55.6726, lon: 12.5648,
     triggerKm: 0.5,
     side: "foran",
     kortSek: 90,
     langSek: 360,
     kategori: "by",
-    kort: `Vi forlader Danmarks hovedstad. København H er Nordeuropas travleste jernbaneknudepunkt med 350.000 passagerer dagligt. Stationen fra 1911 er tegnet af Heinrich Wenck i nationalromantisk stil. Til venstre ses Tivoli, grundlagt 1843 — Georg Carstensen overbeviste kongen med ordene: "Når folk morer sig, tænker de ikke på politik." Til højre rådhuset fra 1905 med Jens Olsens Verdensur, der kan beregne planeternes gang 570.000 år frem. Vi er på vej til Paris.`,
-    lang: `Vi sætter os til rette og forlader Danmarks hovedstad på en rejse der vil føre os gennem tusinde år af europæisk historie. København Hovedbanegård er Nordeuropas travleste jernbaneknudepunkt med over 350.000 passagerer dagligt. Stationen blev indviet i 1911 og er tegnet af Heinrich Wenck i nationalromantisk stil med de karakteristiske røde mursten og to tårne.
+    kort: `We're leaving Denmark's capital. Copenhagen Central Station is Northern Europe's busiest railway hub with 350,000 passengers daily. The station, built in 1911 and designed by Heinrich Wenck in national romantic style, features characteristic red brick and two towers. To the left you can see Tivoli, founded in 1843 — Georg Carstensen convinced the king with the words: "When people amuse themselves, they don't think about politics." To the right stands the City Hall from 1905 with Jens Olsen's World Clock, which can calculate planetary movements 570,000 years into the future. We're heading for Paris.`,
+    lang: `We settle in and leave Denmark's capital on a journey that will take us through a thousand years of European history. Copenhagen Central Station is Northern Europe's busiest railway hub with over 350,000 passengers daily. The station was inaugurated in 1911 and designed by Heinrich Wenck in national romantic style with its characteristic red brickwork and two towers.
 
-Til venstre ser du Tivoli, grundlagt den 15. august 1843 af Georg Carstensen. Han overbeviste Kong Christian VIII med det berømte argument: "Når folk morer sig, tænker de ikke på politik." Tivoli er verdens næstældste forlystelsespark i drift — kun Bakken i Klampenborg er ældre. Hvert år besøger fem millioner gæster haven.
+To the left you can see Tivoli, founded on August 15, 1843 by Georg Carstensen. He convinced King Christian VIII with the famous argument: "When people amuse themselves, they don't think about politics." Tivoli is the world's second oldest amusement park still in operation — only Bakken in Klampenborg is older. Five million guests visit the gardens every year.
 
-Til højre ses Københavns Rådhus fra 1905 med sin 105 meter høje tårn. I rådhusets indre hænger Jens Olsens Verdensur, et astronomisk vidunder der tog 27 år at konstruere og kan beregne planeternes bevægelse 570.000 år frem i tiden. Det er en af verdens mest komplekse mekaniske ure.
+To the right stands Copenhagen City Hall from 1905 with its 105-metre tower. Inside the city hall hangs Jens Olsen's World Clock, an astronomical marvel that took 27 years to build and can calculate planetary movements 570,000 years into the future. It is one of the world's most complex mechanical clocks.
 
-København har de seneste årtier gennemgået en bemærkelsesværdig transformation. Havnefronten, der engang var industrihavn, er nu et livligt byrum med Operaen, Skuespilhuset og Islands Brygge Havnebad. Byens cykelkultur er verdensberømt — 62% af alle ture til arbejde og uddannelse foretages på cykel, og byen er internationalt anerkendt som verdens bedste cykelby.
+Copenhagen has undergone a remarkable transformation in recent decades. The harbour front, once an industrial port, is now a vibrant urban space with the Opera House, the Playhouse and Islands Brygge Harbour Bath. The city's cycling culture is world-famous — 62% of all journeys to work and education are made by bicycle, and the city is internationally recognised as the world's best cycling city.
 
-I 2009 var København vært for COP15, verdens hidtil største klimatopmøde med repræsentanter fra 192 lande. I 2024 var Øresundsregionen vært for store dele af Eurovision Song Contest. Og Noma, der har ligget i den gamle frihavn, er gentagne gange kåret som verdens bedste restaurant.
+In 2009 Copenhagen hosted COP15, the world's largest climate summit with representatives from 192 countries. In 2024 the Øresund region hosted large parts of the Eurovision Song Contest. And Noma, located in the old free port, has repeatedly been named the world's best restaurant.
 
-Vi kører nu mod vest og Roskilde. Til venstre passerer vi Frederiksberg — teknisk set en selvstændig kommune omgivet af København på alle sider, et kuriosum i dansk kommunalforvaltning.`
+We're now heading west towards Roskilde.`
   },
 
-  // ════════════════════════════════════════════
-  //  2. ROSKILDE
-  // ════════════════════════════════════════════
   {
     id: "roskilde",
     navn: "Roskilde",
@@ -41,19 +34,16 @@ Vi kører nu mod vest og Roskilde. Til venstre passerer vi Frederiksberg — tek
     kortSek: 60,
     langSek: 300,
     kategori: "by",
-    kort: `Til højre ser du Roskilde Domkirke — alle danske konger siden Harald Bluetooth er begravet her, 39 kongelige sarkofager i krypterne. UNESCO Verdensarv. Roskilde Fjord var i vikingetiden et strategisk farvand — fem vikingeskibe blev sænket med vilje for at spærre fjorden og er i dag udstillet på Vikingeskibsmuseet. Roskilde Festival er Nordeuropas største musikfestival — 130.000 gæster hvert år siden 1971.`,
-    lang: `Til højre løfter Roskilde Domkirke sig over den gamle by med sine to gotiske spir — og det er vanskeligt at forestille sig et mere kompakt udtryk for dansk kongemagt og kirkehistorie. Domkirken er UNESCO Verdensarv og en af Nordeuropas vigtigste gotiske katedraler.
+    kort: `To the right you can see Roskilde Cathedral — every Danish king since Harald Bluetooth is buried here, 39 royal sarcophagi in the crypts. UNESCO World Heritage. Roskilde Fjord was a strategic waterway in the Viking Age — five Viking ships were deliberately sunk to block the fjord and are today exhibited at the Viking Ship Museum. Roskilde Festival is Northern Europe's largest music festival — 130,000 guests every year since 1971.`,
+    lang: `To the right Roskilde Cathedral rises above the old town with its two Gothic spires — and it's hard to imagine a more compact expression of Danish royal power and church history. The cathedral is a UNESCO World Heritage Site and one of Northern Europe's most important Gothic cathedrals.
 
-Siden Harald Bluetooth grundlagde en stenkirke her i 900-tallet er næsten alle danske konger og dronninger begravet i Roskilde. I dag rummer krypterne 39 kongelige sarkofager fra middelalderen til nutiden. Kong Frederik IX, der døde i 1972, ligger her. Domkirken vokser stadig — en ny kapelanlæg til Dronning Margrethe II er under opførelse.
+Since Harald Bluetooth founded a stone church here in the 900s, almost all Danish kings and queens have been buried in Roskilde. Today the crypts hold 39 royal sarcophagi from the Middle Ages to the present. King Frederick IX, who died in 1972, rests here. A new chapel for Queen Margrethe II is under construction.
 
-Men Roskilde er meget mere end kongegrave. I vikingetiden var Roskilde Danmarks vigtigste by og en af Nordeuropas betydeligste handelspladser. Roskilde Fjord, som du kan skimte bag domkirken, var et strategisk farvand der skulle beskyttes mod fjendtlige flåder. Omkring 1070 sænkede man fem vikingeskibe med vilje for at spærre fjordens smalleste sted. I 1962 fandt arkæologer skibene, og de er i dag udstillet på det pragtfulde Vikingeskibsmuseum.
+But Roskilde is much more than royal graves. In the Viking Age Roskilde was Denmark's most important city and one of Northern Europe's most significant trading centres. Around 1070, five Viking ships were deliberately sunk to block the fjord's narrowest point against enemy fleets. In 1962 archaeologists found the ships, and they are today exhibited at the magnificent Viking Ship Museum.
 
-Roskilde Festival er et kapitel for sig. Siden 1971 har festivalen samlet musikverdenens største navne — fra Bob Dylan og Bruce Springsteen til Kendrick Lamar og Billie Eilish. Med op til 130.000 gæster er den Nordeuropas største musikfestival. Den er non-profit, drives af 30.000 frivillige, og overskuddet går til humanitære formål verden over.`
+Roskilde Festival is a chapter in itself. Since 1971 the festival has gathered music's biggest names — from Bob Dylan and Bruce Springsteen to Kendrick Lamar and Billie Eilish. With up to 130,000 guests it is Northern Europe's largest music festival. It is non-profit, run by 30,000 volunteers, and proceeds go to humanitarian causes worldwide.`
   },
 
-  // ════════════════════════════════════════════
-  //  3. RINGSTED
-  // ════════════════════════════════════════════
   {
     id: "ringsted",
     navn: "Ringsted",
@@ -63,65 +53,56 @@ Roskilde Festival er et kapitel for sig. Siden 1971 har festivalen samlet musikv
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Til venstre ser du Sankt Bendts Kirke fra 1170 — Danmarks ældste teglstenskirke og kongegravkirke for Valdemarerne. Her ligger Valdemar den Store, Valdemar Sejr og Knud den Hellige. Ringsted var i middelalderen et af Danmarks vigtigste religiøse centre og tingsted for Sjælland. Jernbaneknudepunktet her er i dag afgørende — den nye København-Ringsted bane fra 2019 er den første nye jernbanestrækning i Danmark siden 1920erne.`,
-    lang: `Ringsted er en by der gemmer på mere historie end dens beskedne størrelse antyder. Sankt Bendts Kirke, der rejser sig til venstre, er fra 1170 og er Danmarks ældste teglstenskirke. Den er kongegravkirke for Valdemarerne — den dynastiske slægt der i 1100- og 1200-tallet løftede Danmark til stormagtsstatus i Nordeuropa.
+    kort: `To the left you can see Saint Bendts Church from 1170 — Denmark's oldest brick church and royal burial church for the Valdemars. King Valdemar the Great, Valdemar the Victorious and Canute the Holy are buried here. Ringsted was in the Middle Ages one of Denmark's most important religious centres and assembly place for Zealand. The new Copenhagen-Ringsted railway from 2019 is the first new railway line in Denmark since the 1920s.`,
+    lang: `Ringsted is a town that hides more history than its modest size suggests. Saint Bendts Church, rising to the left, dates from 1170 and is Denmark's oldest brick church. It serves as the burial church for the Valdemars — the dynastic family that in the 12th and 13th centuries elevated Denmark to great power status in Northern Europe.
 
-Her hviler Valdemar den Store, der samlede et splittet Danmark og drev venderne ud af Østersøen. Hans søn Valdemar Sejr — Sejrherren — er begravet her. Det var ham der dikterede Jyske Lov i 1241, en af de tidligste kodificeringer af dansk ret. Og legenden siger at det var under hans felttog i Estland at Dannebrog faldt ned fra himlen ved Slaget ved Lyndanisse i 1219.
+Here rests Valdemar the Great, who united a divided Denmark and drove the Wends from the Baltic Sea. His son Valdemar Sejr — the Victorious — is buried here. It was he who dictated the Jutland Law in 1241, one of the earliest codifications of Danish law. And legend says it was during his campaign in Estonia that the Dannebrog flag fell from the sky at the Battle of Lyndanisse in 1219.
 
-Ringsted var i middelalderen Sjællands tingsted — det sted hvor landets stormænd mødtes og beslutninger blev taget. Byens centrale placering på Sjælland gjorde den naturlig som samlingssted.
+Ringsted was in the Middle Ages the assembly place for Zealand — the place where the country's noblemen met and decisions were made. The town's central location on Zealand made it a natural gathering point.
 
-I dag er Ringsted et vigtigt jernbaneknudepunkt. Den nye jernbane fra København til Ringsted, indviet i 2019 og Danmarks første nye jernbanestrækning siden 1920erne, har forkortet rejsetiden markant og muliggjort hyppigere togdrift på strækningen.`
+Today Ringsted is an important railway junction. The new railway from Copenhagen to Ringsted, inaugurated in 2019 and Denmark's first new railway line since the 1920s, has significantly shortened travel times and enabled more frequent train services.`
   },
 
-  // ════════════════════════════════════════════
-  //  4. KORSØR / STOREBÆLT
-  // ════════════════════════════════════════════
   {
     id: "storebaelt",
-    navn: "Storebæltsbroen",
+    navn: "The Great Belt Bridge",
     lat: 55.3419, lon: 10.9969,
     triggerKm: 2,
     side: "begge",
     kortSek: 90,
     langSek: 300,
     kategori: "bro",
-    kort: `Vi krydser nu Storebælt — det farvand der i årtier delte Danmark i to. Storebæltsbroen åbnede i 1998 og er stadig én af verdens længste hængebroer med et hovedspænd på 1624 meter. Inden broen tog overfarten med færge to timer. Nu tager togpassagen otte minutter. Til venstre og højre strækker Storebælt sig — til nord Kattegat, til syd Langelands Bælt. I dårligt vejr kan vindene her nå orkanstyrke.`,
-    lang: `Vi befinder os nu midt på Storebæltsbroen, og det er et øjeblik der fortjener at man lægger telefonen væk og kigger ud. Til begge sider strækker Storebælt sig i al sin brede, grå pragt — et af Danmarks mest dramatiske naturlandskaber og historisk set en af de vigtigste maritime ruter i Nordeuropa.
+    kort: `We're crossing the Great Belt — the strait that for decades divided Denmark in two. The Great Belt Bridge opened in 1998 and is still one of the world's longest suspension bridges with a main span of 1,624 metres. Before the bridge, the ferry crossing took two hours. Now the train passage takes eight minutes. To the left and right the Great Belt stretches out — to the north Kattegat, to the south the Langeland Belt. In bad weather winds here can reach hurricane force.`,
+    lang: `We are now in the middle of the Great Belt Bridge, and this is a moment that deserves putting the phone down and looking out. To both sides the Great Belt stretches out in all its wide, grey magnificence — one of Denmark's most dramatic natural landscapes and historically one of the most important maritime routes in Northern Europe.
 
-Storebæltsbroen åbnede den 14. juni 1998 efter ti års byggearbejde og til en pris af 21,4 milliarder kroner. Hængebroen — den bro vi kører over — har et hovedspænd på 1624 meter og er stadig en af verdens fem længste hængebroer. Under os er tunnelen der fører biltrafikken. Det samlede anlæg er 18 kilometer langt.
+The Great Belt Bridge opened on June 14, 1998 after ten years of construction at a cost of 21.4 billion kroner. The suspension bridge — the bridge we're travelling over — has a main span of 1,624 metres and is still one of the world's five longest suspension bridges. Below us is the tunnel carrying road traffic. The total structure is 18 kilometres long.
 
-Inden broen var den eneste måde at komme fra Sjælland til Fyn med tog en færgeovergang fra Korsør til Nyborg der tog to timer. Nu tager togpassagen otte minutter. Forbindelsen forvandlede danskernes rejseadfærd og integrerede de to landsdele på en måde der tidligere var umulig.
+Before the bridge, the only way to travel by train from Zealand to Funen was a ferry crossing from Korsør to Nyborg that took two hours. Now the train passage takes eight minutes. The connection transformed Danes' travel habits and integrated the two regions in a way that was previously impossible.
 
-Storebælt har spillet en enorm historisk rolle. Her sejlede vikingerne, hanseaterne, hollænderne. Her forsøgte svenske styrker gentagne gange at trænge igennem. I vinteren 1658, under Den Store Vinter, frøs Storebælt til, og den svenske kong Karl X Gustav marcherede sin hær over isen til Sjælland — en bedrift uden sidestykke i nordisk militærhistorie. Det tvang Danmark til freden i Roskilde og afståelsen af Skåne, Blekinge og Bornholm.
+The Great Belt has played an enormous historical role. Vikings sailed here, Hanseatic merchants, the Dutch. Here Swedish forces repeatedly tried to break through. In the winter of 1658, during the Great Winter, the Great Belt froze over, and Swedish king Charles X Gustav marched his army across the ice to Zealand — an achievement without parallel in Nordic military history. It forced Denmark into the Peace of Roskilde and the cession of Scania, Blekinge and Bornholm.
 
-Til nord ser du mod Kattegat og Samsø, til syd mod Langelands Bælt og Ærø. I stærk storm kan vindhastighederne her nå orkanstyrke, og broen er udstyret med det mest avancerede vindovervågningsudstyr i Danmark.`
+To the north you can see towards Kattegat and Samsø, to the south towards the Langeland Belt and Ærø. In severe storms wind speeds here can reach hurricane force, and the bridge is equipped with the most advanced wind monitoring equipment in Denmark.`
   },
 
-  // ════════════════════════════════════════════
-  //  5. NYBORG / FYN
-  // ════════════════════════════════════════════
   {
     id: "nyborg",
-    navn: "Nyborg — Fyn",
+    navn: "Nyborg — Funen",
     lat: 55.3126, lon: 10.7896,
     triggerKm: 3,
     side: "venstre",
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Vi er nu på Fyn — "Danmarks have" med sine bakkede landskaber, herregårde og frugtplantager. Til venstre ses Nyborg Slot fra 1170, Danmarks ældste kongeslot endnu delvist bevaret. Her underskrev Erik Klipping i 1282 den første danske "grundlov" — Håndfæstningen — under pres fra de utilfredse stormænd. Fyn er Hans Christian Andersens ø — han blev født i Odense i 1805 og er i dag verdens mest oversatte danske forfatter.`,
-    lang: `Vi befinder os nu på Fyn — Danmarks have, som øen er blevet kaldt i generationer. Det bakkede, frodige landskab med marker, skove, herregårde og frugtplantager giver Fyn et særpræg der adskiller den markant fra det flade Sjælland vi kom fra og det lyngklædte Jylland vi stiler mod.
+    kort: `We're now on Funen — "Denmark's garden" with its hilly landscapes, manor houses and fruit orchards. To the left you can see Nyborg Castle from 1170, Denmark's oldest royal castle still partially preserved. Here Eric Clipping signed Denmark's first "constitution" in 1282 — the Charter of Liberties — under pressure from disgruntled noblemen. Funen is Hans Christian Andersen's island — he was born in Odense in 1805 and is today the world's most translated Danish author.`,
+    lang: `We are now on Funen — Denmark's garden, as the island has been called for generations. The hilly, fertile landscape with its fields, forests, manor houses and fruit orchards gives Funen a character that distinctly sets it apart from the flat Zealand we came from and the heathery Jutland we're heading for.
 
-Til venstre kan du skimte Nyborg Slot, fra 1170 Danmarks ældste delvist bevarede kongeslot. Nyborg var i middelalderen en af Danmarks vigtigste byer — det var her det sjællandsk-fynske kongerige mødte det fynsk-jyske, og her Danehoffet, det middelalderlige rigsmøde, regelmæssigt samledes.
+To the left you can glimpse Nyborg Castle, from 1170 Denmark's oldest partially preserved royal castle. Nyborg was in the Middle Ages one of Denmark's most important cities — it was here that the Zealand-Funen kingdom met the Funen-Jutland one, and here that the Danehof, the medieval assembly, regularly gathered.
 
-I 1282 underskrev den upopulære Erik Klipping i Nyborg den første danske håndfæstning under pres fra utilfredse stormænd. Det er det nærmeste Danmark har været på en middelalderlig magna carta. Kongen forpligtede sig til at overholde lovene og ikke vilkårligt fængsle sine undersåtter. Året efter myrdede misfornøjede adelsmænd ham i en lade i Finderup — det første og hidtil eneste kongemord i Danmark.
+In 1282 the unpopular Eric Clipping signed at Nyborg the first Danish Charter of Liberties under pressure from disgruntled noblemen. It is the closest Denmark has come to a medieval magna carta. The king committed to observing the laws and not arbitrarily imprisoning his subjects. The following year dissatisfied noblemen murdered him in a barn in Finderup — the first and so far only regicide in Denmark.
 
-Fyn er Hans Christian Andersens ø. Han blev født i Odense i 1805 som søn af en fattig skomager og en vaskerkvinde. Hans eventyr — Den Lille Havfrue, Den Grimme Ælling, Tommelise, Kejserens Nye Klæder — er oversat til 125 sprog og har gjort ham til verdens mest kendte danske forfatter. Odense er i dag en levende HCA-turistdestination med museum, statue og en hel bydel dedikeret til hans liv.`
+Funen is Hans Christian Andersen's island. He was born in Odense in 1805 as the son of a poor shoemaker and a washerwoman. His fairy tales — The Little Mermaid, The Ugly Duckling, Thumbelina, The Emperor's New Clothes — have been translated into 125 languages and have made him the world's most widely read Danish author. Odense today is a vibrant HCA tourist destination with a museum designed by Japanese architect Kengo Kuma, opened in 2021.`
   },
 
-  // ════════════════════════════════════════════
-  //  6. ODENSE
-  // ════════════════════════════════════════════
   {
     id: "odense",
     navn: "Odense",
@@ -131,43 +112,37 @@ Fyn er Hans Christian Andersens ø. Han blev født i Odense i 1805 som søn af e
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Odense — Danmarks tredjestørste by og H.C. Andersens fødeby. Han blev født her i 1805 som søn af en skomager og er i dag verdens mest oversatte dansker. Men Odense er også meget ældre — navnet kommer af Odin, og her lå et af Danmarks vigtigste hedenske kultsteder. Sankt Knuds Kirke rummer resterne af Knud den Hellige, myrdet i 1086 og kanoniseret som Danmarks eneste helgen. Odense er i dag Danmarks robothovedstad — Universal Robots og en klynge af tech-virksomheder.`,
-    lang: `Odense er Danmarks tredjestørste by og bærer et navn der afslører dens hedenske fortid — Odense er en sammentrækning af "Odins vi," det vil sige Odins helligdom. Her lå i oldtiden et af Danmarks vigtigste kultcentre for den nordiske gudeverden, og gravhøje og fund fra jernalderen vidner om en lang bosætningshistorie.
+    kort: `Odense — Denmark's third largest city and Hans Christian Andersen's birthplace. He was born here in 1805 as the son of a shoemaker and is today the world's most translated Dane. But Odense is also much older — the name comes from Odin, and here lay one of Denmark's most important pagan cult sites. Saint Canute's Church holds the remains of Canute the Holy, murdered in 1086 and canonised as Denmark's only saint. Odense is today Denmark's robot capital — Universal Robots and a cluster of tech companies.`,
+    lang: `Odense is Denmark's third largest city and bears a name that reveals its pagan past — Odense is a contraction of "Odin's vi," meaning Odin's sanctuary. Here in ancient times lay one of Denmark's most important cult centres for the Norse gods, and burial mounds and finds from the Iron Age testify to a long settlement history.
 
-H.C. Andersen er byens mest berømte søn. Han blev født den 2. april 1805 i Odenses fattigste kvarter som søn af skomager Hans Andersen og vaskerkvinden Anne Marie. Familien levede i en enkeltværelses lejlighed, og fremtidsudsigterne var beskedne. Men drengen havde en fantasiverden og en fortælleevne der siden skulle erobre verden.
+H.C. Andersen is the city's most famous son. He was born on April 2, 1805 in Odense's poorest quarter as the son of shoemaker Hans Andersen and washerwoman Anne Marie. The family lived in a single-room apartment, and the future prospects were modest. But the boy had an imagination and a storytelling ability that would later conquer the world.
 
-Hans eventyr — Den Lille Havfrue, Den Grimme Ælling, Tommelise, Kejserens Nye Klæder, Den Lille Pige med Svovlstikkerne — er oversat til 125 sprog og er næst efter Bibelen og Shakespeare det mest oversatte på verdensbasis. I dag er Odense omdannet til en levende HCA-destination med H.C. Andersens Hus tegnet af den japanske arkitekt Kengo Kuma og åbnede i 2021.
+His fairy tales — The Little Mermaid, The Ugly Duckling, Thumbelina, The Emperor's New Clothes, The Little Match Girl — have been translated into 125 languages and rank second only to the Bible and Shakespeare in worldwide translations. Today Odense has been transformed into a vibrant HCA destination with the H.C. Andersen House designed by Japanese architect Kengo Kuma, opened in 2021.
 
-Sankt Knuds Kirke rummer resterne af Knud den Hellige, kong af Danmark, myrdet i 1086 i kirken i Odense af oprørske jyder. Han blev kanoniseret i 1101 og er Danmarks eneste helgonkonge. Hans relikvier er bevaret i kirken den dag i dag.
+Saint Canute's Church holds the remains of Canute the Holy, King of Denmark, murdered in 1086 in a church in Odense by rebellious Jutlanders. He was canonised in 1101 and is Denmark's only royal saint. His relics are preserved in the church to this day.
 
-Odense overrasker i dag med sin position som Danmarks robothovedstad. Universal Robots, der producerer de samarbejdende robotter der bruges i fabrikker over hele verden, er grundlagt her. En klynge af drone- og robotteknologivirksomheder har fulgt efter.`
+Odense surprises today with its position as Denmark's robot capital. Universal Robots, which produces the collaborative robots used in factories around the world, was founded here. A cluster of drone and robotics technology companies has followed.`
   },
 
-  // ════════════════════════════════════════════
-  //  7. MIDDELFART / LILLEBÆLT
-  // ════════════════════════════════════════════
   {
     id: "lillebaelt",
-    navn: "Lillebælt",
+    navn: "The Little Belt",
     lat: 55.5037, lon: 9.7562,
     triggerKm: 2,
     side: "begge",
     kortSek: 45,
     langSek: 180,
     kategori: "bro",
-    kort: `Vi krydser nu Lillebælt — det smallere farvand mellem Fyn og Jylland. Den gamle jernbanebro fra 1935 til venstre og den ny motorvejsbro fra 1970 til højre. Lillebælt er berømt for sine marsvin — en af Nordeuropas største bestande lever her permanent, og om sommeren kan man se dem hoppe i bølgerne. Middelfart på Fynsiden har en charmerende gammel havn og er i dag en af Danmarks mest bæredygtige kommuner.`,
-    lang: `Vi passerer nu Lillebælt, det smallere farvand der adskiller Fyn fra Jylland. Til venstre ser du den gamle Lillebæltsbro fra 1935 — en smuk stålkonstruktion der i næsten 40 år var den eneste faste forbindelse her. Til højre den nye Lillebæltsbro fra 1970 der bærer motorvejen.
+    kort: `We're crossing the Little Belt — the narrower strait between Funen and Jutland. The old railway bridge from 1935 to the left and the new motorway bridge from 1970 to the right. The Little Belt is famous for its harbour porpoises — one of Northern Europe's largest populations lives here permanently, and in summer you can see them jumping in the waves. Middelfart on the Funen side is today one of Denmark's most sustainable municipalities.`,
+    lang: `We're now crossing the Little Belt, the narrower strait that separates Funen from Jutland. To the left you can see the old Little Belt Bridge from 1935 — a beautiful steel construction that for almost 40 years was the only fixed link here. To the right the new Little Belt Bridge from 1970 carries the motorway.
 
-Lillebælt er berømt i biologiske kredse for sin bestand af marsvin. Det snævre farvand med sin blandede salt- og ferskvand og rigelige fiskestimler er et ideelt habitat for disse havpattedyr, og Lillebælt huser en af Nordeuropas tætteste bestande. Om sommeren kan man fra broen eller kysten se marsvinene springe. Danmarks eneste marinbiologiske marsvin-overvågningsstation ligger ved Middelfart.
+The Little Belt is celebrated in biological circles for its porpoise population. The narrow strait with its mixed salt and freshwater and abundant fish stocks is an ideal habitat for these marine mammals, and the Little Belt hosts one of Northern Europe's densest populations. In summer you can see the porpoises jumping from the bridge or the shore. Denmark's only marine biological porpoise monitoring station is located in Middelfart.
 
-Middelfart på Fynsiden er en by der har genopfundet sig selv. Fra at have huset en af Danmarks vigtigste hvalfangerindustrier i 1800-tallet — hvorfra byens navn angiveligt stammer, "middle fart" betyder "mellemste farted/overfart" — er Middelfart i dag internationalt anerkendt for sin bæredygtighedsindsats. Byen er en af Danmarks mest CO2-neutrale kommuner.
+Middelfart on the Funen side is a town that has reinvented itself. From having housed one of Denmark's most important whaling industries in the 1800s, Middelfart is today internationally recognised for its sustainability efforts. The town is one of Denmark's most CO2-neutral municipalities.
 
-Historisk var overfarten over Lillebælt en af Danmarks vigtigste strategiske punkter. Under de slesvigske krige i 1800-tallet og under besættelsen 1940-45 var broen et nøgleobjekt.`
+Historically the crossing of the Little Belt was one of Denmark's most important strategic points. During the Schleswig wars of the 1800s and during the occupation 1940-45, the bridge was a key objective.`
   },
 
-  // ════════════════════════════════════════════
-  //  8. FREDERICIA
-  // ════════════════════════════════════════════
   {
     id: "fredericia",
     navn: "Fredericia",
@@ -177,19 +152,16 @@ Historisk var overfarten over Lillebælt en af Danmarks vigtigste strategiske pu
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Fredericia — Danmarks eneste planlagte fæstningsby, grundlagt af Frederik III i 1650. De bastionære volde er stadig intakte og omgiver den indre by. Det var her det afgørende slag i Treårskrigen stod den 6. juli 1849 — den danske hær brød ud af fæstningen og drev de slesvig-holstenske tropper på flugt. Monumentet "Den tapre Landsoldat" i byens centrum er et af Danmarks mest kendte skulpturer. I dag er Fredericia Nordens største jernbaneknudepunkt.`,
-    lang: `Fredericia er en by der er skabt af militær logik. Kong Frederik III grundlagde den i 1650 som en planlagt fæstningsby i den nyeste bastionære stil — et geometrisk system af volde, grave og bastioner der skulle gøre byen uindtagelig. De volde er stadig intakte og er i dag et unikt kulturarvsanlæg der omgiver hele den indre by. Man kan vandre hele vejen rundt på voldene og se byens geometri udefra.
+    kort: `Fredericia — Denmark's only planned fortress town, founded by Frederick III in 1650. The bastioned ramparts are still intact and surround the inner city. It was here that the decisive battle of the First Schleswig War took place on July 6, 1849 — the Danish army broke out of the fortress and drove the Schleswig-Holstein troops to flight. The monument "The Brave Foot Soldier" in the city centre is one of Denmark's most famous sculptures. Today Fredericia is the Nordic region's largest railway junction.`,
+    lang: `Fredericia is a city created by military logic. King Frederick III founded it in 1650 as a planned fortress town in the latest bastioned style — a geometric system of ramparts, moats and bastions designed to make the town impregnable. Those ramparts are still intact today and form a unique heritage site surrounding the entire inner city. You can walk all the way around on the ramparts and see the city's geometry from outside.
 
-Fredericias store time slog den 6. juli 1849 under Treårskrigen, den første slesvigske krig. De slesvig-holstenske oprørere, støttet af preussiske tropper, havde belejret Fredericia i ugevis. Om natten den 5.-6. juli brød den danske garnison under general Rye ud af fæstningen i et overraskelsesangreb. Slaget varede tre timer. Da morgenen grydede, var fjenden slået og sat på flugt.
+Fredericia's great hour struck on July 6, 1849 during the First Schleswig War. The Schleswig-Holstein rebels, supported by Prussian troops, had besieged Fredericia for weeks. During the night of July 5-6, the Danish garrison under General Rye broke out of the fortress in a surprise attack. The battle lasted three hours. When morning broke, the enemy had been defeated and put to flight.
 
-General Rye selv faldt i kampen. Hans monument og mindesmærket "Den tapre Landsoldat" af billedhugger Hermann Wilhelm Bissen fra 1858 er i dag et af Danmarks mest kendte skulpturværker. Landsoldat figurens ansigtsudtryk — træt men uforfærdet — er blevet symbol på den jævne danske soldat.
+General Rye himself fell in the battle. His monument and the "Brave Foot Soldier" memorial by sculptor Hermann Wilhelm Bissen from 1858 is today one of Denmark's most well-known sculptural works. The foot soldier's facial expression — tired but undaunted — has become a symbol of the ordinary Danish soldier.
 
-Fredericia er i dag Nordens største jernbaneknudepunkt. Næsten al jernbanetrafik der skal fra Sjælland til Jylland og omvendt passerer her. Store godstog fra hele Europa mødes og sorteres i Fredericia. Under vores fødder er jernbanen ikke bare et transportmiddel — den er en logistisk livsnerve.`
+Fredericia is today the Nordic region's largest railway junction. Almost all railway traffic that travels from Zealand to Jutland and back passes through here. Large freight trains from all over Europe meet and are sorted in Fredericia. Under our feet the railway is not just a means of transport — it is a logistical lifeline.`
   },
 
-  // ════════════════════════════════════════════
-  //  9. VEJLE FJORD
-  // ════════════════════════════════════════════
   {
     id: "vejle_fjord",
     navn: "Vejle Fjord",
@@ -199,69 +171,60 @@ Fredericia er i dag Nordens største jernbaneknudepunkt. Næsten al jernbanetraf
     kortSek: 45,
     langSek: 180,
     kategori: "natur",
-    kort: `Vi kører langs Vejle Fjord — en af Jyllands smukkeste fjorde med skovklædte skrænter og spejlblankt vand. Jernbanen her er bygget direkte ind i fjordlandskabet og er en af de smukkeste jernbanestrækninger i Danmark. Vejle er kendt for Jelling-stenene — de to runesten der ligger 10 km nordvest herfra og er kaldet Danmarks dåbsattest. Harald Bluetooth lod dem rejse ca. 965 som bevis på at han havde gjort danskerne kristne.`,
-    lang: `Vi kører nu langs Vejle Fjord, og det er en af de absolutte perler på den danske del af vores rejse. Fjorden skærer dybt ind i det østjyske bakkeland med skovklædte skrænter der falder direkte ned til vandet, og jernbanen er lagt direkte ind i dette dramatiske terræn. Det giver et togperspektiv på landskabet som næppe kan overgås nogen steder i Danmark.
+    kort: `We're travelling along Vejle Fjord — one of Jutland's most beautiful fjords with forest-clad slopes and mirror-smooth water. The railway here is built directly into the fjord landscape and is one of the most beautiful railway stretches in Denmark. Vejle is known for the Jelling Stones — the two runestones lying 10 km northwest of here that are called Denmark's birth certificate. Harald Bluetooth had them erected around 965 as proof that he had made the Danes Christian.`,
+    lang: `We are now travelling along Vejle Fjord, and this is one of the absolute gems on the Danish part of our journey. The fjord cuts deep into the East Jutland hill country with forest-clad slopes falling directly to the water, and the railway has been laid directly into this dramatic terrain. This gives a train perspective on the landscape that can hardly be surpassed anywhere in Denmark.
 
-Vejle by, der ligger for enden af fjorden, er i dag en moderne dansk by med 60.000 indbyggere, men dens nærhed til Jelling giver den en historisk rang der langt overstiger størrelsen.
+Vejle city, situated at the end of the fjord, is today a modern Danish city with 60,000 inhabitants, but its proximity to Jelling gives it a historical rank that far exceeds its size.
 
-Jelling, der ligger 10 kilometer nordvest for os, er Danmarks dåbsattest. Her rejste Harald Blåtand — Harald Bluetooth — to runesten ca. år 965. Den store sten bærer den berømte indskrift: "Harald, som vandt sig al Danmark og Norge og gjorde danerne kristne." Det er det ældste kendte sted der nævner Danmark ved navn, og det øjeblik hvor det hedenske Norden officielt trådte ind i den kristne europæiske civilisation.
+Jelling, lying 10 kilometres northwest of us, is Denmark's birth certificate. Here Harald Bluetooth — Harald Blåtand — erected two runestones around 965. The large stone bears the famous inscription: "Harald, who won all of Denmark and Norway and made the Danes Christian." It is the oldest known place that mentions Denmark by name, and the moment when the pagan North officially entered Christian European civilisation.
 
-Runestenen er i dag UNESCO Verdensarv. Og Harald Bluetooths navn lever videre på uventet vis — Bluetooth-teknologien der forbinder vores telefoner og højttalere er opkaldt efter ham. Logoet er en kombination af hans initialer i runer: H og B.
+The runestone is today a UNESCO World Heritage Site. And Harald Bluetooth's name lives on in an unexpected way — the Bluetooth technology that connects our phones and speakers is named after him. The logo is a combination of his initials in runes: H and B.
 
-Vejle Fjord er i dag et populært sejl- og kajakområde, og fjordbyerne langs kysten er eftertragtet som bosteder. Klimaforandringerne truer dog med at hæve vandstanden og oversvømme de lavtliggende arealer.`
+Vejle Fjord is today a popular sailing and kayaking area, and the fjord towns along the shore are sought-after places to live. Climate change, however, threatens to raise water levels and flood the low-lying areas.`
   },
 
-  // ════════════════════════════════════════════
-  //  10. KOLDING
-  // ════════════════════════════════════════════
   {
     id: "kolding",
-    navn: "Kolding — Koldinghus",
+    navn: "Kolding — Koldinghus Castle",
     lat: 55.4904, lon: 9.4721,
     triggerKm: 2,
     side: "højre",
     kortSek: 45,
     langSek: 180,
     kategori: "bygning",
-    kort: `Til højre ses ruinerne af Koldinghus — Danmarks bedst bevarede kongeborg fra middelalderen, rejst af Christoffer I i 1268. Borgen brændte under en dramatisk omstændighed i 1808 da spanske soldater, der var indkvarteret her som Napoleons allierede, tændte bål indendørs for at holde varmen — og brændte borgen ned. Ruinerne er bevaret og integreret i en museumsanneks. Kolding var i middelalderen grænsefort mod hertugdømmerne Slesvig og Holsten.`,
-    lang: `Til højre rejser ruinerne og den delvist restaurerede Koldinghus sig over Kolding by — et af Danmarks mest dramatiske og historisk ladede bygningsværker. Borgen er fra 1268, rejst af kong Christoffer I som en kongelig residens og kontrolpost ved grænsen til hertugdømmerne Slesvig og Holsten.
+    kort: `To the right you can see the ruins of Koldinghus — Denmark's best preserved royal castle from the Middle Ages, erected by Christopher I in 1268. The castle burned down in dramatic circumstances in 1808 when Spanish soldiers, quartered here as Napoleon's allies, lit fires indoors to keep warm — and burned the castle down. The ruins are preserved and integrated into a museum annex. Kolding was in the Middle Ages a border fortress against the duchies of Schleswig and Holstein.`,
+    lang: `To the right the ruins and partially restored Koldinghus rise above Kolding city — one of Denmark's most dramatic and historically charged buildings. The castle dates from 1268, erected by King Christopher I as a royal residence and checkpoint at the border with the duchies of Schleswig and Holstein.
 
-Koldinghus var i middelalderen og renæssancen et af Danmarks mest benyttede kongeslottes. Christian III, der indførte reformationen i 1536, residerede her. Christian IV, den byggelystne renæssancekonge, udvidede og moderniserede borgen. Det er fra hans tid at det markante tårn stammer.
+Koldinghus was in the Middle Ages and Renaissance one of Denmark's most frequently used royal castles. Christian III, who introduced the Reformation in 1536, resided here. Christian IV, the building-enthusiastic Renaissance king, expanded and modernised the castle. The striking tower dates from his time.
 
-Men Koldinghus's mest dramatiske time kom i 1808. Danmark var da i alliance med Napoleon efter englændernes bombardement af København i 1807 og røveriet af den danske flåde. Spanske hjælpetropper, Napoleons allierede soldater fra den iberiske halvø, var indkvarteret på Koldinghus den kolde vinter. En aften tændte en gruppe soldater bål inde i bygningen for at holde varmen. Ilden kom ud af kontrol. Koldinghus brændte i et voldsomt inferno.
+But Koldinghus's most dramatic hour came in 1808. Denmark was then allied with Napoleon following the British bombardment of Copenhagen in 1807 and the theft of the Danish fleet. Spanish auxiliary troops, Napoleon's allied soldiers from the Iberian Peninsula, were quartered at Koldinghus during the cold winter. One evening a group of soldiers lit fires inside the building to keep warm. The fire got out of control. Koldinghus burned in a fierce inferno.
 
-Ruinerne stod åbne i 150 år. I 1970erne begyndte en delvis restaurering, og i dag er den bevarede ruin kombineret med en moderne museumsanneks i en arkitektonisk løsning der har vundet international anerkendelse.`
+The ruins stood open for 150 years. In the 1970s a partial restoration began, and today the preserved ruin is combined with a modern museum annex in an architectural solution that has won international recognition.`
   },
 
-  // ════════════════════════════════════════════
-  //  11. HADERSLEV / SØNDERJYLLAND
-  // ════════════════════════════════════════════
   {
     id: "soenderjylland",
-    navn: "Sønderjylland",
+    navn: "South Jutland",
     lat: 55.2426, lon: 9.4898,
     triggerKm: 8,
     side: "begge",
     kortSek: 60,
     langSek: 300,
     kategori: "moderne",
-    kort: `Vi er nu i Sønderjylland — den landsdel der som ingen anden bærer spor af Europas nationale kampe. Denne egn var tysk fra 1864 til 1920 og er i dag et levende eksempel på fredelig grænsedragning. Den tyske mindretal på dansk side og det danske mindretal på tysk side er internationalt anerkendt model for mindretalsbeskyttelse. Haderslev Domkirke ses i horisonten. Gravene fra Første Verdenskrigs faldne sønderjyder — tvunget ind i den tyske hær — er spredt over slagmarkerne i Frankrig og Flandern.`,
-    lang: `Vi kører nu gennem Sønderjylland — en landsdel der som ingen anden i Danmark bærer sporene af de nationale kampe der formede det moderne Europa, og som i dag er et internationalt anerkendt eksempel på fredelig løsning af mindretal- og grænseproblemer.
+    kort: `We are now in South Jutland — the region that more than any other bears traces of Europe's national struggles. This area was German from 1864 to 1920 and is today a living example of peaceful border demarcation. The German minority on the Danish side and the Danish minority on the German side are internationally recognised as a model for minority protection. The graves of First World War's fallen South Jutlanders — forced into the German army — are scattered across the battlefields in France and Flanders.`,
+    lang: `We are now travelling through South Jutland — a region that like no other in Denmark bears the traces of the national struggles that shaped modern Europe, and which today is internationally recognised as an example of peaceful resolution of minority and border issues.
 
-Sønderjyllands historie er dybt forbundet med Slesvig-Holstein-spørgsmålet, der i 1800-tallets europæiske diplomati var så indviklet at kun tre mennesker sagde at forstå det: den britiske premierminister Lord Palmerston, den tyske statsmand Bismarck — og en sindssyg person.
+South Jutland's history is deeply connected to the Schleswig-Holstein question, which in 19th century European diplomacy was so complicated that only three people claimed to understand it: British Prime Minister Lord Palmerston, German statesman Bismarck — and a lunatic.
 
-I 1864 angreb Preussen og Østrig Danmark. Den lille danske hær kæmpede tappert, men forgæves. Danmark mistede Slesvig, Holsten og Lauenborg — en tredjedel af sit territorium og næsten halvdelen af sin befolkning. Det var en national katastrofe der satte dybe spor i den danske selvforståelse.
+In 1864 Prussia and Austria attacked Denmark. The small Danish army fought bravely but in vain. Denmark lost Schleswig, Holstein and Lauenburg — a third of its territory and almost half of its population. It was a national catastrophe that left deep marks on Danish self-understanding.
 
-Under Første Verdenskrig blev 35.000 sønderjyder tvunget til at tjene i den tyske hær. De kæmpede og døde på vestfronten i Frankrig og Flandern — i krige der egentlig ikke var deres. Over 5.000 faldt. Mindesmærker for disse tvungne tyske soldater med danske hjerter er spredt over hele Sønderjylland.
+During the First World War, 35,000 South Jutlanders were forced to serve in the German army. They fought and died on the Western Front in France and Flanders — in wars that weren't really theirs. Over 5,000 fell. Memorials for these forced German soldiers with Danish hearts are scattered throughout South Jutland.
 
-Efter krigen i 1920 stemte befolkningen ved folkeafstemning om tilhørsforhold. Nordslesvig stemte dansk og blev genforenet med Danmark. Sydslesvig stemte tysk og forblev i Tyskland. Genforeningen den 15. juni 1920 er stadig en festdag i Sønderjylland.
+After the war in 1920, the population voted by referendum on their allegiance. Northern Schleswig voted Danish and was reunited with Denmark. Southern Schleswig voted German and remained in Germany. The reunification on June 15, 1920 is still a holiday in South Jutland.
 
-Det tyske mindretal i Danmark og det danske mindretal i Sydslesvig er i dag internationalt anerkendt som model for fredelig sameksistens.`
+The German minority in Denmark and the Danish minority in Southern Schleswig are today internationally recognised as a model for peaceful coexistence.`
   },
 
-  // ════════════════════════════════════════════
-  //  12. AABENRAA
-  // ════════════════════════════════════════════
   {
     id: "aabenraa",
     navn: "Aabenraa",
@@ -271,43 +234,37 @@ Det tyske mindretal i Danmark og det danske mindretal i Sydslesvig er i dag inte
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Aabenraa ved fjorden — en charmerende sønderjysk købstad der i 1800-tallet var et af Danmarks vigtigste skipperbyer. Herfra sejlede flåder af handelsskibe til hele verden, og mange aabenraa-kaptajner blev rige på søfartshandelen. Byens smukke bindingsværkshuse vidner om denne velstand. Under besættelsen 1940-45 var Aabenraa centrum for et aktivt modstandsarbejde, og den nærliggende Frøslevlejr fungerede som internationslejr for dansksindede sønderjyder.`,
-    lang: `Aabenraa er en af Sønderjyllands smukkeste og mest historisk interessante købstæder. Beliggende ved bunden af Aabenraa Fjord, der skærer sig ind i landskabet mod vest, har byen haft maritime ambitioner der langt overstiger dens beskedne størrelse.
+    kort: `Aabenraa by the fjord — a charming South Jutland market town that in the 1800s was one of Denmark's most important seafaring cities. Fleets of merchant ships sailed from here to the whole world, and many Aabenraa captains became wealthy from maritime trade. The town's beautiful half-timbered houses bear witness to this prosperity. During the occupation 1940-45, Aabenraa was a centre for active resistance work, and the nearby Frøslev Camp served as an internment camp for Danish-minded South Jutlanders.`,
+    lang: `Aabenraa is one of South Jutland's most beautiful and historically interesting market towns. Located at the bottom of Aabenraa Fjord, which cuts into the landscape to the west, the town had maritime ambitions that far exceeded its modest size.
 
-I 1800-tallets anden halvdel var Aabenraa et af Danmarks vigtigste skipperbyer. Herfra sejlede en flåde af over 100 handelsskibe til alle verdenshavne — til Middelhavet med korn, til Vestindien med gods, til Østersøen med trælast. Byens borgere investerede i skibe og sejlads, og velstanden afspejler sig i de mange velbevarede bindingsværkshuse i den gamle bykerne.
+In the latter half of the 1800s Aabenraa was one of Denmark's most important seafaring cities. A fleet of over 100 merchant ships sailed from here to all the world's oceans — to the Mediterranean with grain, to the West Indies with goods, to the Baltic with timber. The town's citizens invested in ships and seafaring, and the prosperity is reflected in the many well-preserved half-timbered houses in the old town centre.
 
-Under den tyske tid 1864-1920 var Aabenraa centrum for den tysksindede befolkning i Nordslesvig. Men der var også mange dansksindede, og konflikten mellem de to grupper prægede byens sociale liv.
+During the German period 1864-1920, Aabenraa was a centre for the German-minded population in Northern Schleswig. But there were also many Danish-minded people, and the conflict between the two groups characterised the town's social life.
 
-Under den tyske besættelse 1940-45 fik Aabenraa en særlig rolle. Den nærliggende Frøslevlejr, bygget af tyskerne i 1944, fungerede som interneringslejr for dansksindede sønderjyder og siden for danske modstandsfolk. Over 12.000 danskere sad interneret her under krigen. Lejren er i dag museum og mindested.`
+During the German occupation 1940-45, Aabenraa took on a special role. The nearby Frøslev Camp, built by the Germans in 1944, served as an internment camp for Danish-minded South Jutlanders and later for Danish resistance fighters. Over 12,000 Danes were interned here during the war. The camp is today a museum and memorial.`
   },
 
-  // ════════════════════════════════════════════
-  //  13. PADBORG / DEN DANSK-TYSKE GRÆNSE
-  // ════════════════════════════════════════════
   {
     id: "padborg_graense",
-    navn: "Padborg — Den dansk-tyske grænse",
+    navn: "Padborg — The Danish-German Border",
     lat: 54.8282, lon: 9.3574,
     triggerKm: 2,
     side: "begge",
     kortSek: 90,
     langSek: 360,
     kategori: "moderne",
-    kort: `Vi krydser nu den dansk-tyske grænse — i dag en usynlig linje i et åbent Europa, men historisk en af kontinentets mest omstridte grænser. Padborg på dansk side, Kruså og Flensburg på tysk. Efter Brexit og under migrationskrisen 2015-16 genindførte Danmark midlertidigt grænsekontrol her. Dybbøl Mølle ligger 15 km mod øst — det er det sted der mere end noget andet definerede dansk nationalt selvbillede efter nederlaget i 1864.`,
-    lang: `Vi krydser nu den dansk-tyske grænse — og det er et øjeblik der for eftertænksomme rejsende bærer en tyngde langt ud over det rutinepræget. I dag passerer vi ubesværet, måske uden at lægge mærke til det. Men denne grænselinje har i 150 år været en af Europas mest omstridte, blodige og nationalt ladede territoriale spørgsmål.
+    kort: `We're now crossing the Danish-German border — today an invisible line in open Schengen Europe, but historically one of the continent's most disputed borders. Padborg on the Danish side, Kruså and Flensburg on the German side. After Brexit and during the migration crisis of 2015-16, Denmark temporarily reintroduced border controls here. Dybbøl Mill lies 15 km to the east — it's the place that more than any other defined the Danish national self-image after the defeat of 1864.`,
+    lang: `We are now crossing the Danish-German border — and it is a moment that for thoughtful travellers carries a weight far beyond the routine. Today we pass unimpeded, perhaps without noticing. But this border line has for 150 years been one of Europe's most disputed, bloody and nationally charged territorial questions.
 
-Grænsen her, trukket i 1920 efter folkeafstemningen, er resultatet af et af historiens første succesfulde forsøg på at lade befolkningerne selv afgøre deres tilhørsforhold. Den er siden blevet kaldt "den retfærdige grænse" — og i modsætning til de fleste andre europæiske grænser har den holdt uden større kontroverser.
+The border here, drawn in 1920 after the referendum, is the result of one of history's first successful attempts to let populations decide their own allegiance. It has since been called "the just border" — and unlike most other European borders it has held without major controversy.
 
-Dybbøl, der ligger 15 kilometer mod øst, er det sted der har formet dansk nationalt selvbillede mere end noget andet enkelt slag. Den 18. april 1864 stormede preussiske og østrigske tropper de danske skanser ved Dybbøl Mølle efter en seks ugers artilleribeskydning. Danskerne kæmpede tappert men forgæves. Tabet af Dybbøl og siden nederlaget i krigen satte dybe psykologiske spor — og det er grunden til at Dybbøl den dag i dag er et nationalt mindested af første rang.
+Dybbøl, lying 15 kilometres to the east, is the place that has shaped the Danish national self-image more than any other single battle. On April 18, 1864 Prussian and Austrian troops stormed the Danish entrenchments at Dybbøl Mill after a six-week artillery bombardment. The Danes fought bravely but in vain. The loss of Dybbøl and subsequently the defeat in the war left deep psychological marks — and it is the reason that Dybbøl to this day is a national memorial of the first order.
 
-Flygtningekrisen 2015 satte grænsen igen i fokus. Hundredtusindvis af syriske, afghanske og irakiske flygtninge vandrede nordpå gennem Europa. Mange passerede netop her. I september 2015 slog Danmark til midlertidigt at genindføre grænsekontrol — og dermed udfordre Schengen-aftalens frihedsprincip. Grænsekontrollen er siden forlænget gentagne gange.
+The refugee crisis of 2015 put the border in focus again. Hundreds of thousands of Syrian, Afghan and Iraqi refugees walked northward through Europe. Many passed precisely here. In September 2015 Denmark chose to temporarily reintroduce border controls — thereby challenging the Schengen agreement's principle of freedom. The border controls have since been repeatedly extended.
 
-I dag er dette punkt Europas travleste grænseovergang for varebiler og lastbiler — hundredvis af lastbiler krydser hvert døgn med varer mellem Skandinavien og kontinentet.`
+Today this point is Europe's busiest border crossing for vans and lorries — hundreds of trucks cross every day with goods between Scandinavia and the continent.`
   },
 
-  // ════════════════════════════════════════════
-  //  14. FLENSBURG
-  // ════════════════════════════════════════════
   {
     id: "flensburg",
     navn: "Flensburg",
@@ -317,69 +274,60 @@ I dag er dette punkt Europas travleste grænseovergang for varebiler og lastbile
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Flensburg — den nordligste tyske by og centrum for det danske mindretal i Sydslesvig. 15.000 danskere bor her og har egne skoler, biblioteker og politiske partier. Flensburg Fjord er en smuk indskæring fra Østersøen. Byen er verdensberømt for to ting: Fejlpunktregistret for tyske bilister — "Punkte in Flensburg" er fast udtryk i tysk — og Flensburger Pilsener, der brygges her siden 1888 og distribueres i de karakteristiske patentflasker.`,
-    lang: `Flensburg er en by der geografisk tilhører Tyskland men kulturelt er en hybrid der tilhører to nationer. Med 90.000 indbyggere er det Slesvig-Holstens fjerdestørste by, og den rummer en levende dansk minoritet på 15.000-20.000 mennesker.
+    kort: `Flensburg — Germany's northernmost city and the centre for the Danish minority in Southern Schleswig. 15,000 Danes live here with their own schools, libraries and political parties. Flensburg Fjord is a beautiful inlet from the Baltic Sea. The city is world-famous for two things: the penalty points register for German drivers — "Punkte in Flensburg" is a fixed expression in German — and Flensburger Pilsener, brewed here since 1888 and distributed in characteristic swing-top bottles.`,
+    lang: `Flensburg is a city that geographically belongs to Germany but culturally is a hybrid belonging to two nations. With 90,000 inhabitants it is Schleswig-Holstein's fourth largest city, and it contains a lively Danish minority of 15,000-20,000 people.
 
-Det danske mindretal i Sydslesvig er internationalt anerkendt som velfungerende. Sydslesvigsk Vælgerforening repræsenterer mindretallet politisk og sidder i det schleswig-holstenske Landtag i Kiel. Der er 57 danske skoler, tre gymnasier, et dansksproget dagblad, biblioteker og kulturforeninger.
+The Danish minority in Southern Schleswig is internationally recognised as functioning well. The South Schleswig Voters' Association represents the minority politically and sits in the Schleswig-Holstein Landtag in Kiel. There are 57 Danish schools, three grammar schools, a Danish-language daily newspaper, libraries and cultural associations.
 
-Flensburg Fjord er en af de smukkeste fjorde i det nordlige Europa — et langt, smalt indsnit fra Østersøen omgivet af skovklædte bakker. Om sommeren er fjorden fyldt med sejlbåde, og de gamle hanseatiske pakhuse langs havnen er omdannet til kulturinstitutioner og restauranter.
+Flensburg Fjord is one of the most beautiful fjords in Northern Europe — a long, narrow inlet from the Baltic surrounded by forested hills. In summer the fjord is full of sailing boats, and the old Hanseatic warehouses along the harbour have been converted into cultural institutions and restaurants.
 
-Flensburg er i hele Tyskland synonym med to ting. For det første det centrale kørekortregister — "Punkte in Flensburg" er det faste udtryk for prikker i kørekortet, og over syv millioner tysker har registreret punkter i Flensburg-systemet. For det andet Flensburger Pilsener, der brygges her siden 1888 i de karakteristiske patentflasker med den specielle lukkemekanisme. Øllet distribueres i Tyskland uden reklamekampagner — det sælger sig selv på kvalitet og en jævn, loyal kundeskare.
+Flensburg is synonymous throughout Germany with two things. First, the central driving licence register — "Punkte in Flensburg" is the fixed expression for penalty points on your licence, and over seven million Germans have registered points in the Flensburg system. Second, Flensburger Pilsener, brewed here since 1888 in characteristic swing-top bottles with a special closure mechanism. The beer is distributed in Germany without advertising campaigns — it sells itself on quality and a steady, loyal customer base.
 
-Under Anden Verdenskrig var Flensburg historiens korteste "rigshovedstad." Da Hitler dræbte sig selv den 30. april 1945, flygteede den tyske regering under admiral Dönitz til Flensburg-Mürwik og forsøgte herfra i tre uger at styre et kollapsende rige. Den 23. maj 1945 anholdt britiske tropper Dönitz og hans ministre. Det Tredje Rige var endeligt ophørt med at eksistere.`
+During the Second World War Flensburg was history's shortest-lived "imperial capital." When Hitler killed himself on April 30, 1945, the German government under Admiral Dönitz fled to Flensburg-Mürwik and attempted from there for three weeks to govern a collapsing empire. On May 23, 1945 British troops arrested Dönitz and his ministers. The Third Reich had finally ceased to exist.`
   },
 
-  // ════════════════════════════════════════════
-  //  15. SCHLESWIG / SLESVIG
-  // ════════════════════════════════════════════
   {
     id: "schleswig",
-    navn: "Schleswig / Slesvig",
+    navn: "Schleswig",
     lat: 54.5226, lon: 9.5563,
     triggerKm: 4,
     side: "venstre",
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Til venstre i horisonten kan du skimte Slesvig — den by der gav navn til en af 1800-tallets store europæiske konflikter. Slesvig Domkirke fra 1100-tallet er en af Nordens smukkeste. Tæt ved Slesvig ligger Hedeby, vikingernes mægtigste handelsby i det nordlige Europa med op til 1500 indbyggere ca. år 900. Hedeby er i dag UNESCO Verdensarv. Slesvig er også udgangspunkt for Hærvejene — de oldgamle vandre- og trækruter der løber ned gennem Jylland til kontinentet.`,
-    lang: `Slesvig — på tysk Schleswig — er en af de byer i Nordeuropa der bærer størst historisk tyngde i forhold til sin beskedne størrelse. Beliggende ved Slien, der skærer sig dybt ind fra Østersøen, har Slesvig i mere end tusind år været et knudepunkt for handel, magt og kulturmøde.
+    kort: `On the horizon to the left you can glimpse Schleswig — the city that gave its name to one of the 19th century's great European conflicts. Schleswig Cathedral from the 11th century is one of the North's most beautiful. Near Schleswig lies Hedeby, the Vikings' mightiest trading city in Northern Europe with up to 1,500 inhabitants around 900 AD. Hedeby is today a UNESCO World Heritage Site. Schleswig is also the starting point for the ancient Hærvej trade routes running down through Jutland to the continent.`,
+    lang: `Schleswig — in Danish Slesvig — is one of the cities in Northern Europe that carries the greatest historical weight relative to its modest size. Located at the Schlei, which cuts deep from the Baltic Sea, Schleswig has for over a thousand years been a hub for trade, power and cultural encounter.
 
-Slesvig Domkirke, der rejser sig over byens skyline, er fra 1100-tallet og er en af de fineste romansk-gotiske katedraler i det nordlige Europa. Domkirken rummer gravmælet over hertug Frederik 1. af Slesvig-Holsten, og dens interiør afspejler regionens blandede kulturarv.
+Schleswig Cathedral, rising above the town's skyline, dates from the 11th century and is one of the finest Romanesque-Gothic cathedrals in Northern Europe. The cathedral contains the tomb of Duke Frederick I of Schleswig-Holstein, and its interior reflects the region's mixed cultural heritage.
 
-Men Slesvigs vigtigste historiske monument er ikke i selve byen — det ligger et par kilometer sydøst, ved Haddeby Nor. Her lå Hedeby, den mægtigste vikingeby i det nordlige Europa. Omkring år 900 var Hedeby en blomstrende handelsby med op til 1.500 fast bosatte indbyggere — en betragtelig størrelse for sin tid. Her mødtes skandinaver, saxer, friser og slaver i handel med sølv, pelse, slaver og håndværksvarer.
+But Schleswig's most important historical monument is not in the town itself — it lies a couple of kilometres to the southeast, at Haddeby Nor. Here lay Hedeby, the mightiest Viking city in Northern Europe. Around 900 AD Hedeby was a thriving trading city with up to 1,500 permanent inhabitants — a considerable size for its time. Here Scandinavians, Saxons, Frisians and Slavs met in trade with silver, furs, slaves and crafted goods.
 
-Hedeby er i dag UNESCO Verdensarv og udgravningerne afslører et rigt og komplekst samfund. I 1049-50 blev Hedeby plyndret og brændt og erstattedes af Slesvig by på den modsatte bred af Slien.
+Hedeby is today a UNESCO World Heritage Site and excavations reveal a rich and complex society. In 1049-50 Hedeby was plundered and burned and was replaced by Schleswig city on the opposite bank of the Schlei.
 
-Hærvejene — de oldgamle rejse- og trækruter der løber langs Jyllands rygrad fra Viborg til Slesvig og videre mod syd — havde Slesvig som naturligt mål og udgangspunkt for rejser mod kontinentet.`
+The Hærvej — the ancient travel and droving routes running along Jutland's spine from Viborg to Schleswig and further south — had Schleswig as their natural destination and starting point for journeys to the continent.`
   },
 
-  // ════════════════════════════════════════════
-  //  16. KIEL-KANALEN / NORD-OSTSEE-KANAL
-  // ════════════════════════════════════════════
   {
     id: "kiel_kanal",
-    navn: "Kiel-kanalen",
+    navn: "The Kiel Canal",
     lat: 54.3126, lon: 9.7234,
     triggerKm: 3,
     side: "begge",
     kortSek: 60,
     langSek: 240,
     kategori: "moderne",
-    kort: `Vi krydser nu over Kiel-kanalen — verdens mest trafikerede kunstige vandvej med over 35.000 skibe om året. Den 98 km lange kanal forbinder Østersøen med Nordsøen og åbnede i 1895, indviet af kejser Wilhelm II. Kanalen giver skibene en genvej på 700 km i stedet for at sejle rundt om Jylland. Strategisk var kanalen afgørende for den tyske flåde i begge verdenskrige — den tyske krigsflåde kunne nu flytte sig hurtigt mellem de to have.`,
-    lang: `Vi passerer nu over Kiel-kanalen — Kaiser-Wilhelm-Kanal på tysk — og under os sejler et af verdens travleste stykker kunstigt vand. Med over 35.000 skibe om året overgår Kiel-kanalen endog Panamakanalen og Suezkanalen i trafikintensitet, selv om den naturligvis er langt kortere og snævrere.
+    kort: `We're now crossing over the Kiel Canal — the world's most heavily trafficked artificial waterway with over 35,000 ships per year. The 98-kilometre canal connects the Baltic Sea with the North Sea and opened in 1895, inaugurated by Kaiser Wilhelm II. The canal gives ships a shortcut of 700 km instead of sailing around Jutland. Strategically the canal was crucial for the German navy in both world wars — the German battle fleet could now move quickly between the two seas.`,
+    lang: `We are passing over the Kiel Canal — Kaiser-Wilhelm-Kanal in German — and below us flows one of the world's busiest artificial waterways. With over 35,000 ships per year the Kiel Canal surpasses even the Panama Canal and Suez Canal in traffic intensity, even though it is naturally far shorter and narrower.
 
-Kanalen er 98 kilometer lang og forbinder Kielerfjord ved Østersøen med Brunsbüttel ved Elbens munding i Nordsøen. Den åbnede den 21. juni 1895 og blev indviet af kejser Wilhelm II med stor pomp og ceremoni. For skibe giver kanalen en besparelse på op til 700 kilometer i forhold til at sejle rundt om Skagen og den jyske halvø.
+The canal is 98 kilometres long and connects Kiel Fjord at the Baltic Sea with Brunsbüttel at the mouth of the Elbe in the North Sea. It opened on June 21, 1895 and was inaugurated by Kaiser Wilhelm II with great pomp and ceremony. For ships the canal saves up to 700 kilometres compared to sailing around Cape Skagen and the Jutland Peninsula.
 
-Den strategiske motivation bag kanalen var militær. Den tyske flåde under opbygning i 1880erne og 90erne ønskede at kunne flytte krigsskibe hurtigt mellem Østersøen og Nordsøen uden at være afhængig af det farlige og omvejsfyldte ruten rundt om Jylland. Kanalen var en nøglefaktor i den tyske flådestrategi i begge verdenskrige.
+The strategic motivation behind the canal was military. The German fleet under construction in the 1880s and 1890s wanted to be able to move warships quickly between the Baltic and the North Sea without being dependent on the dangerous and roundabout route around Jutland. The canal was a key factor in German naval strategy in both world wars.
 
-Under Første Verdenskrig forsøgte den britiske Royal Navy at spærre adgangen til Kiel-kanalen som led i blokaden af Tyskland. Det mislykkedes. Under Anden Verdenskrig var kanalen et vigtigt mål for de allierede luftbombardementer, og sluseanlæggene ved Brunsbüttel og Kiel blev bombet adskillige gange.
+During the First World War the British Royal Navy attempted to block access to the Kiel Canal as part of the blockade of Germany. It failed. During the Second World War the canal was an important target for Allied air bombardments, and the lock installations at Brunsbüttel and Kiel were bombed several times.
 
-I dag er kanalen en fredfyldt infrastruktur der letter international handel. Containerskibe, tankskibe, krydstogtskibe og lystsejlere passerer side om side.`
+Today the canal is a peaceful infrastructure that facilitates international trade. Container ships, tankers, cruise ships and pleasure boats pass side by side.`
   },
 
-  // ════════════════════════════════════════════
-  //  17. NEUMÜNSTER
-  // ════════════════════════════════════════════
   {
     id: "neumünster",
     navn: "Neumünster",
@@ -389,19 +337,16 @@ I dag er kanalen en fredfyldt infrastruktur der letter international handel. Con
     kortSek: 45,
     langSek: 150,
     kategori: "moderne",
-    kort: `Neumünster — en midtjysk industriby der i 1989 spillede en overraskende rolle i den tyske genforening. Da Berlinmuren faldt den 9. november 1989, strømmede østtyskere mod vest. Transitlejren i Neumünster modtog tusindvis af østtyskere der søgte over grænsen via den tjekkiske ambassade i Prag. Neumünster var i 1800-tallet en vigtig tekstilby og er i dag centrum for Holsteins landbrug og fødevareindustri.`,
-    lang: `Neumünster er ikke en by der normalt stjæler opmærksomheden på en europæisk togrejse. Men dens placering midt i Slesvig-Holstein giver den en diskret men vigtig rolle i regionens infrastruktur og industri.
+    kort: `Neumünster — a mid-Holstein industrial town that in 1989 played a surprising role in German reunification. When the Berlin Wall fell on November 9, 1989, East Germans streamed westward. The transit camp in Neumünster received thousands of East Germans who sought to cross the border via the Czech embassy in Prague. In the 19th century Neumünster was an important textile town and is today a centre for Holstein's agriculture and food industry.`,
+    lang: `Neumünster is not a city that normally steals the spotlight on a European train journey. But its location in the middle of Schleswig-Holstein gives it a discreet but important role in the region's infrastructure and industry.
 
-I 1800-tallet var Neumünster en vigtig tekstilby. Uldspinderier og væverfabrikker tiltrak arbejdere fra hele regionen, og byen voksede markant. Tekstilindustriens tilbagegang fra 1960erne ramte Neumünster hårdt, ligesom det gik for så mange europæiske industribyer.
+In the 19th century Neumünster was an important textile town. Wool spinning mills and weaving factories attracted workers from the whole region, and the town grew considerably. The textile industry's decline from the 1960s hit Neumünster hard, as it did so many European industrial towns.
 
-Neumünsters mest dramatiske historiske øjeblik kom i efteråret 1989. Da tusindvis af østtyskere søgte tilflugt på den vesttyske ambassade i Prag og siden fik tilladelse til at rejse til Vesttyskland med tog, passerede togene med flygtningene netop igennem DDR og videre til Vesttyskland. Neumünster var et af modtagestederne, og transitlejren her modtog tusindvis af mennesker i de dramatiske uger op til murens fald den 9. november 1989.
+Neumünster's most dramatic historical moment came in the autumn of 1989. When thousands of East Germans sought refuge at the West German embassy in Prague and were subsequently given permission to travel to West Germany by train, the trains with refugees passed through DDR and on to West Germany. Neumünster was one of the reception points, and the transit camp here received thousands of people in the dramatic weeks leading up to the fall of the Wall on November 9, 1989.
 
-I dag er Neumünster centrum for Holsteins landbrugs- og fødevareindustri. Store svine- og kvægslagterier, mejerier og forarbejdningsvirksomheder har hjemsted her. Landbrug er Slesvig-Holsteins vigtigste erhverv, og Neumünster er regionens logistiske omdrejningspunkt.`
+Today Neumünster is the centre of Holstein's agriculture and food industry. Large pig and cattle slaughterhouses, dairies and processing companies are based here. Agriculture is Schleswig-Holstein's most important industry, and Neumünster is the region's logistical hub.`
   },
 
-  // ════════════════════════════════════════════
-  //  18. HAMBURG
-  // ════════════════════════════════════════════
   {
     id: "hamburg",
     navn: "Hamburg",
@@ -411,45 +356,39 @@ I dag er Neumünster centrum for Holsteins landbrugs- og fødevareindustri. Stor
     kortSek: 120,
     langSek: 480,
     kategori: "by",
-    kort: `Hamburg — Tysklands portby til verden og landets næststørste by. Havnen er Europas næststørste. Speicherstadt — de røde pakhuse fra 1880erne — er UNESCO Verdensarv. Elbphilharmonie fra 2017 er Europas nyeste arkitektoniske ikon. Beatles spillede her i 1960-61 og lærte at rocke. Operation Gomorrah 1943 dræbte 42.000 civile på otte dage. Hamburg er i dag en åben, kosmopolitisk by — og Hamburgs havn kæmper med stigende konkurrence fra Rotterdam og Antwerpen.`,
-    lang: `Hamburg — Tysklands portby til verden og landets næststørste by med 1,8 millioner indbyggere. Hamborg, som danskerne siger, er ikke som andre tyske byer. Den er en bystat, en Freie und Hansestadt med en selvbevidsthed og stolthed der minder om en selvstændig nation snarere end en delstat i Forbundsrepublikken. Hamburg var faktisk en selvstændig handelsrepublik i Hanseforbundet i århundreder.
+    kort: `Hamburg — Germany's gateway to the world and the country's second largest city. The harbour is Europe's second largest. Speicherstadt — the red warehouses from the 1880s — is a UNESCO World Heritage Site. The Elbphilharmonie from 2017 is Europe's newest architectural icon. The Beatles played here in 1960-61 and learned to rock. Operation Gomorrah in 1943 killed 42,000 civilians in eight days. Hamburg is today an open, cosmopolitan city — and Hamburg's port is fighting increasing competition from Rotterdam and Antwerp.`,
+    lang: `Hamburg — Germany's gateway to the world and the country's second largest city with 1.8 million inhabitants. Hamburg is not like other German cities. It is a city-state, a Freie und Hansestadt with a self-consciousness and pride reminiscent of an independent nation rather than a state in the Federal Republic. Hamburg was actually an independent trading republic in the Hanseatic League for centuries.
 
-Havnen til venstre er Europas næststørste efter Rotterdam. Hvert år passerer op mod 9 millioner TEU — standardcontainere — og havnen er afgørende for hele Nordeuropas handel. Men Hamburg havn kæmper i dag med at Elben er for lavvandet til de allerstørste containerskibe. Udgravning af sejlrenden er både teknisk vanskeligt og miljømæssigt kontroversielt.
+The harbour to the left is Europe's second largest after Rotterdam. Every year up to 9 million TEU — standard containers — pass through, and the port is crucial for all of Northern Europe's trade. But Hamburg port is today struggling with the fact that the Elbe is too shallow for the very largest container ships. Dredging the shipping channel is both technically difficult and environmentally controversial.
 
-Speicherstadt — "Lagerbyen" — er de karakteristiske mørkerøde pakhuse langs kanalerne i HafenCity. De blev bygget fra 1880erne som verdens absolut største lagerkompleks til kaffe, te, krydderier og orientalske tæpper fra kolonierne. I dag rummer de museer, designstudier, kontorer og Miniatur Wunderland, verdens største modeljernbane. HafenCity som helhed er Europas største byudviklingsprojekt — 157 hektar nyt bykvarter på tidligere havnearealer.
+Speicherstadt — the "warehouse city" — is the characteristic dark red warehouses along the canals in HafenCity. They were built from the 1880s as the world's absolute largest warehouse complex for coffee, tea, spices and Oriental carpets from the colonies. Today they house museums, design studios, offices and Miniatur Wunderland, the world's largest model railway. HafenCity as a whole is Europe's largest urban development project — 157 hectares of new urban district on former port areas.
 
-Elbphilharmonie åbnede januar 2017. Den hvide bølgeformede glasfacade der rejser sig over de gamle pakhuse kostede 789 millioner euro og var ti år forsinket, men er i dag ubestrideligt et af Europas mest beundrede arkitekturværker. Den tyske kritiker Feuilletonist Jan Zeh kaldte den "det smukkeste bygningsværk bygget i dette land siden krigen."
+The Elbphilharmonie opened in January 2017. The white wave-shaped glass facade rising above the old warehouses cost 789 million euros and was ten years delayed, but is today unquestionably one of Europe's most admired architectural works.
 
-Beatles og Hamburg er uløseligt forbundet. John Lennon, Paul McCartney, George Harrison og Ringo Starr spillede i adskillige klubber på Reeperbahn — Kaiserkeller, Top Ten Club, Star-Club — i 1960 og 1961. De spillede syv timer om natten, fem nætter om ugen, og det var denne hammerhårde scene der formede dem til det band der siden conquerede verden.
+The Beatles and Hamburg are inextricably linked. John Lennon, Paul McCartney, George Harrison and Ringo Starr played in several clubs on Reeperbahn — Kaiserkeller, Top Ten Club, Star-Club — in 1960 and 1961. They played seven hours a night, five nights a week, and it was this gruelling scene that shaped them into the band that subsequently conquered the world.
 
-Operation Gomorrah i juli 1943 var en af krigens mest destruktive luftoperationer. RAF og USAAF kastede 9.000 tons bomber over Hamburg i otte dage og nætter. Firestorme med temperaturer op til 800 grader hærgede bydelen Hammerbrook. 42.000 civile omkom, og 250.000 bygninger blev ødelagt. Hamburg var i ruiner.`
+Operation Gomorrah in July 1943 was one of the war's most destructive air operations. The RAF and USAAF dropped 9,000 tons of bombs over Hamburg in eight days and nights. Firestorms with temperatures up to 800 degrees Celsius devastated the Hammerbrook district. 42,000 civilians died and 250,000 buildings were destroyed. Hamburg was in ruins.`
   },
 
-  // ════════════════════════════════════════════
-  //  19. LÜNEBURGER HEIDE
-  // ════════════════════════════════════════════
   {
     id: "lueneburger_heide",
-    navn: "Lüneburger Heide",
+    navn: "Lüneburg Heath",
     lat: 53.1, lon: 10.1,
     triggerKm: 8,
     side: "begge",
     kortSek: 60,
     langSek: 240,
     kategori: "natur",
-    kort: `Vi kører nu gennem Lüneburger Heide — lynghede, fyrreskov og birkekrat. Fra august til september blomstrer lyngen i en intens lilla farve. Under os er salt — Lüneburg var middelalderens vigtigste saltby, og de udtømte saltminer fik byen til at synke. Lüneburg synker stadig med centimeter om året. Her på Lüneburger Heide underskrev den tyske hær overgivelsen for Nordtyskland og Danmark den 4. maj 1945 i feltmarskal Montgomerys telt.`,
-    lang: `Vi kører nu gennem Lüneburger Heide, og udenfor er der noget melankolsk smukt ved dette åbne, lavmælte nordtyske hedeplateau. Lyngeheden med lave birke og enebær strækker sig over 7.400 kvadratkilometer. Fra august til september blomstre lyngen i en intens lilla farve der kan ses på lang afstand og har inspireret generationer af tyske romantikere.
+    kort: `We're now travelling through the Lüneburg Heath — heather moorland, pine forest and birch scrub. From August to September the heather blooms in an intense purple colour. Below us is salt — Lüneburg was the most important salt town of the Middle Ages, and the exhausted salt mines caused the town to sink. Lüneburg is still sinking by centimetres every year. It was here on the Lüneburg Heath that the German army signed the surrender for Northern Germany and Denmark on May 4, 1945 in Field Marshal Montgomery's tent.`,
+    lang: `We are now travelling through the Lüneburg Heath, and outside there is something melancholically beautiful about this open, understated North German heath plateau. The heather moorland with low birches and junipers stretches over 7,400 square kilometres. From August to September the heather blooms in an intense purple colour that can be seen at great distance and has inspired generations of German romantics.
 
-Under det flade landskab gemmer der sig dramatiske historier. Lüneburg, den gamle middelalterby der ligger mod øst, var i 800 år Nordeuropas vigtigste saltby. Salt var datidens guld — det bevarede kød og fisk, finansierede krige og skabte formuer. Salthandelen bragte Lüneburg i Hanseforbundet og gav borgerne råd til pragtfulde bygninger.
+Below the flat landscape dramatic stories are hidden. Lüneburg, the old medieval town lying to the east, was for 800 years Northern Europe's most important salt town. Salt was the gold of the era — it preserved meat and fish, financed wars and created fortunes. The salt trade brought Lüneburg into the Hanseatic League and gave its citizens resources for magnificent buildings.
 
-Men prisen for saltet var høj. I næsten 1000 år udvandt man salt fra saltkilder dybt under Lüneburg. Efterhånden som undergrunden udtømmedes, begyndte byen at synke. Lüneburg er i dag skæv på en måde der er unik i Europa — huse hælder, gulve skråner, tårne bøjer sig, og geologer måler stadig en sænkning på et par centimeter om året.
+But the price of salt was high. For almost 1,000 years salt was extracted from springs deep under Lüneburg. As the underground was depleted, the town began to sink. Lüneburg today is crooked in a way that is unique in Europe — houses lean, floors slope, towers bend, and geologists still measure a subsidence of a few centimetres per year.
 
-Det var her, på Lüneburger Heide, at krigsflammen sluktes for Nordtysklands og Danmarks vedkommende. Den 4. maj 1945 mødte den tyske general Hans-Georg von Friedeburg op i feltmarskal Montgomerys telt og underskrev overgivelsesdokumentet. Klokken 20:35 samme aften bragte BBC's radio nyheden til Danmark. "Danmark er befriet!" Fem år og én måned med besættelse var slut.`
+It was here, on the Lüneburg Heath, that the war's flame was extinguished for Northern Germany and Denmark. On May 4, 1945 German General Hans-Georg von Friedeburg arrived at Field Marshal Montgomery's tent and signed the surrender document. At 8:35 pm that same evening BBC radio brought the news to Denmark. "Denmark is liberated!" Five years and one month of occupation were over.`
   },
 
-  // ════════════════════════════════════════════
-  //  20. HANNOVER
-  // ════════════════════════════════════════════
   {
     id: "hannover",
     navn: "Hannover",
@@ -459,43 +398,37 @@ Det var her, på Lüneburger Heide, at krigsflammen sluktes for Nordtysklands og
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Hannover — Niedersachsens hovedstad og Europas vigtigste messeby. CeBIT var i årtier verdens største it-messe. Expo 2000, den første verdensudstilling i det nye årtusind, var her med 180 nationer. Hannover var hjemby for Gottfried Wilhelm Leibniz, filosoffen og matematikeren der opfandt differentialregning (samme tid som Newton, hvilket gav anledning til en bitter prioritetsstrid). Leibniz opfandt også det binære talsystem — grundlaget for al computerteknologi.`,
-    lang: `Hannover er en by der overrasker den rejsende der forventer en kedsommelig tysk provinsby. Den er Niedersachsens hovedstad, en af Nordtysklands vigtigste byer, og den bærer to verdenshistoriske arv i sig.
+    kort: `Hannover — Lower Saxony's capital and Europe's most important trade fair city. CeBIT was for decades the world's largest IT trade fair. Expo 2000, the first world exposition of the new millennium, was held here with 180 nations. Hannover was the home city of Gottfried Wilhelm Leibniz, the philosopher and mathematician who invented differential calculus (at the same time as Newton, which led to a bitter priority dispute). Leibniz also invented the binary number system — the foundation of all computer technology.`,
+    lang: `Hannover is a city that surprises the traveller who expects a boring German provincial city. It is Lower Saxony's capital, one of Northern Germany's most important cities, and it carries two world-historical legacies within it.
 
-Gottfried Wilhelm Leibniz boede og arbejdede i Hannover fra 1676 til sin død i 1716. Han var en af oplysningstidens største universalgenier — filosof, matematiker, diplomat, historiker og opfinder på én gang. Han udviklede uafhængigt af Newton differentialregningen, hvilket gav anledning til en bitter prioritetsstrid der splittede den europæiske videnskabsverden i årtier. Men Leibniz opfandt også noget endnu mere fundamentalt: det binære talsystem. Den ide at al information kan udtrykkes med blot to symboler — 0 og 1 — er grundlaget for al moderne computerteknologi. Leibniz tænkte i 1679 på det der 250 år senere skulle forandre verden.
+Gottfried Wilhelm Leibniz lived and worked in Hannover from 1676 until his death in 1716. He was one of the Enlightenment's greatest universal geniuses — philosopher, mathematician, diplomat, historian and inventor all in one. He independently of Newton developed differential calculus, which led to a bitter priority dispute that split the European scientific world for decades. But Leibniz also invented something even more fundamental: the binary number system. The idea that all information can be expressed with just two symbols — 0 and 1 — is the foundation of all modern computer technology. Leibniz thought of it in 1679, 250 years before it would change the world.
 
-Hannover er Europas messeby frem for nogen anden. Hannover Messe, den store industrimesse, er verdens største af sin slags. CeBIT var i årtier verdens største it-messe. Og Expo 2000, den første verdensudstilling i det tredje årtusind, trak 40 millioner besøgende til Hannover og satte rammer for fremtidstænkning om teknologi, bæredygtighed og global sameksistens.
+Hannover is Europe's trade fair city par excellence. Hannover Messe, the large industrial trade fair, is the world's largest of its kind. CeBIT was for decades the world's largest IT trade fair. And Expo 2000, the first world exposition of the third millennium, drew 40 million visitors to Hannover and set the agenda for future thinking about technology, sustainability and global coexistence.
 
-Under Anden Verdenskrig var Hannover et hyppigt mål for RAF's bombefly. Store dele af den historiske bykerne blev ødelagt. Genopbygningen skete hurtigt men ikke altid smukt.`
+During the Second World War Hannover was a frequent target for RAF bombers. Large parts of the historic city centre were destroyed. Reconstruction happened quickly but not always beautifully.`
   },
 
-  // ════════════════════════════════════════════
-  //  21. MÜNSTER
-  // ════════════════════════════════════════════
   {
     id: "muenster",
-    navn: "Münster — Fredens by",
+    navn: "Münster — City of Peace",
     lat: 51.9607, lon: 7.6261,
     triggerKm: 3,
     side: "venstre",
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Münster — "Fredens by." Det var her den Westfalske Fred blev underskrevet den 24. oktober 1648 og afsluttede Trediveårskrigen, der havde kostet op mod otte millioner europæere livet. Fredsslutningen lagde grundlaget for det moderne statssystem med suveræne nationalstater. Münster er i dag Europas cykelhovedstad — 40% af alle ture i byen foregår på cykel, og cykelparkeringen ved stationen rummer 3.300 pladser.`,
-    lang: `Münster er "Fredens by" — og med god grund. Det var her, i Münsters rådhus og i den nærliggende by Osnabrück, at den Westfalske Fred blev forhandlet og underskrevet den 24. oktober 1648. Og det er svært at overvurdere denne begivenheds betydning for den verden vi lever i.
+    kort: `Münster — "City of Peace." It was here that the Peace of Westphalia was signed on October 24, 1648, ending the Thirty Years' War, which had cost up to eight million European lives. The peace settlement laid the foundation for the modern state system with sovereign nation states. Münster is today Europe's cycling capital — 40% of all journeys in the city are made by bicycle, and the cycle parking at the station holds 3,300 spaces.`,
+    lang: `Münster is the "City of Peace" — and with good reason. It was here, in Münster's town hall and in the neighbouring town of Osnabrück, that the Peace of Westphalia was negotiated and signed on October 24, 1648. And it is hard to overestimate this event's significance for the world we live in.
 
-Trediveårskrigen, 1618-1648, var Europas hidtil blodigste krig. Det startede som en religionskrig mellem protestanter og katolikker i det Hellige Romerske Rige og udviklede sig til en altødelæggende konflikt der inddrog næsten alle europæiske stormagter. Visse tyske regioner mistede halvdelen af deres befolkning til krig, pest og hungersnød. I alt er estimaterne på otte millioner døde.
+The Thirty Years' War, 1618-1648, was Europe's bloodiest war up to that point. It started as a religious war between Protestants and Catholics in the Holy Roman Empire and developed into an all-destructive conflict that drew in almost all European great powers. Certain German regions lost half their population to war, plague and famine. Total estimates reach eight million dead.
 
-Den Westfalske Fred afsluttede ikke bare krigen — den omformede hele det europæiske statssystem. For første gang anerkendte fredsaftalen princippet om suveræne nationalstater der ikke måtte blande sig i hinandens indre anliggender. Det er dette princip der er grundlaget for det moderne internationale system — staters suverænitet, ikke-indblanding, diplomatisk ligeværdighed. Alt det vi tager for givet i international politik stammer fra Münster 1648.
+The Peace of Westphalia did not just end the war — it reformed the entire European state system. For the first time the peace treaty recognised the principle of sovereign nation states that must not interfere in each other's internal affairs. This principle is the foundation of the modern international system — state sovereignty, non-interference, diplomatic equality. Everything we take for granted in international politics derives from Münster 1648.
 
-Rådhuset i Münster, Friedenssaal — Fredsrummet — er bevaret nærmest uændret og kan besøges den dag i dag. Portrætterne af de 68 fredsforhandlere hænger stadig der.
+The town hall in Münster, the Friedenssaal — the Peace Hall — is preserved almost unchanged and can be visited today. The portraits of the 68 peace negotiators still hang there.
 
-Men Münster er i dag berømt for noget ganske andet: cykler. 40% af alle ture i Münster foregår på cykel. Det er den højeste andel i nogen by i Nordeuropa. Cykelparkeringen ved banegården rummer 3.300 pladser og er altid fyldt to.`
+But Münster is today famous for something quite different: bicycles. 40% of all journeys in Münster are made by bicycle. That is the highest share in any city in Northern Europe. The cycle parking at the railway station holds 3,300 spaces and is always full.`
   },
 
-  // ════════════════════════════════════════════
-  //  22. DORTMUND
-  // ════════════════════════════════════════════
   {
     id: "dortmund",
     navn: "Dortmund",
@@ -505,21 +438,18 @@ Men Münster er i dag berømt for noget ganske andet: cykler. 40% af alle ture i
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Dortmund — engang Europas stålby, i dag hjemsted for Borussia Dortmund og Signal Iduna Park, en af Europas smukkeste fodboldstadioner med Europas største fodbolstående tribune, "Die Gelbe Wand" — Den Gule Væg — med 24.000 stående tilskuere. Dortmund bryggede også øl i stor stil — Union, DAB og Dortmunder Export var store navne. I dag er Ruhrgebiet ved at genopfinde sig som teknologi- og kulturregion.`,
-    lang: `Dortmund er Ruhrgebietets største by og bærer på sig historien om Europas mest dramatiske industrielle op- og nedgang.
+    kort: `Dortmund — once Europe's steel city, today home to Borussia Dortmund and Signal Iduna Park, one of Europe's most beautiful football stadiums with Europe's largest standing terrace, "Die Gelbe Wand" — The Yellow Wall — with 24,000 standing spectators. Dortmund also brewed beer on a grand scale — Union, DAB and Dortmunder Export were big names. Today the Ruhr area is reinventing itself as a technology and culture region.`,
+    lang: `Dortmund is the Ruhr area's largest city and carries within it the story of Europe's most dramatic industrial rise and fall.
 
-I 1800-tallets anden halvdel voksede Dortmund eksplosivt. Kulminerne under byen og stålværkerne langs floden Emscher forvandlede en middelstor middelalderby til en industriel gigant. Dortmund blev centrum for Krupp-forsynede stålproduktion og eksporterede stål til hele verden.
+In the latter half of the 19th century Dortmund grew explosively. The coal mines beneath the city and the steel mills along the Emscher river transformed a medium-sized medieval city into an industrial giant. Dortmund became the centre for Krupp-supplied steel production and exported steel to the whole world.
 
-Men Dortmunds identitet er i dag uløseligt forbundet med Borussia Dortmund — BVB. Klubben grundlagt i 1909 i arbejderkvarteret Borsigplatz er en af Europas mest lidenskabeligt støttede. Signal Iduna Park er hjemsted for Die Gelbe Wand — Den Gule Væg — Europas største stående fodboldtribune med plads til 24.454 tilskuere. Synden af de 80.000 fans der fylder stadion til topkampe er en af Europas mest overvældende sportsatmosfærer.
+But Dortmund's identity is today inextricably linked with Borussia Dortmund — BVB. The club founded in 1909 in the working-class district of Borsigplatz is one of Europe's most passionately supported. Signal Iduna Park is home to Die Gelbe Wand — The Yellow Wall — Europe's largest standing football terrace with space for 24,454 spectators. The sound of the 80,000 fans filling the stadium for top matches is one of Europe's most overwhelming sporting atmospheres.
 
-Dortmund var også Nordeuropas vigtigste ølby. Dortmunder Export, en lys lagerøl, var i 1900-tallets første halvdel verdens mest eksporterede øltype. Bryggerier som Union, DAB og Dortmunder Union eksporterede til hele verden.
+Dortmund was also Northern Europe's most important beer city. Dortmunder Export, a pale lager, was in the first half of the 20th century the world's most exported beer type. Breweries like Union, DAB and Dortmunder Union exported worldwide.
 
-I dag er Dortmund ved at genopfinde sig selv. Tech-virksomheder og logistikcentre erstatter kulminer og stålværker. Dortmund Universitetets teknologipark er en af Nordvesttysklands hurtigst voksende iværksætterklynger.`
+Today Dortmund is reinventing itself. Tech companies and logistics centres are replacing coal mines and steel mills. Dortmund University's technology park is one of Northwestern Germany's fastest growing entrepreneurial clusters.`
   },
 
-  // ════════════════════════════════════════════
-  //  23. ESSEN / ZOLLVEREIN
-  // ════════════════════════════════════════════
   {
     id: "essen_zollverein",
     navn: "Essen — Zollverein",
@@ -529,43 +459,37 @@ I dag er Dortmund ved at genopfinde sig selv. Tech-virksomheder og logistikcentr
     kortSek: 60,
     langSek: 240,
     kategori: "moderne",
-    kort: `Til venstre et stykke væk kan du skimte Zollverein — verdens smukkeste kulminen og UNESCO Verdensarv. Bygget i 1932 i streng Bauhaus-funktionalisme, var Zollverein engang verdens mest produktive kulminen. Den lukkede i 1986. I dag er de imponerende industrianlæg omdannet til kulturcenter, designmuseum og isskøjtebane. Essen var Europæisk Kulturhovedstad i 2010. Krupp-familien, der producerede stål og våben til to verdenskrige fra Essen, efterlod sig en hel bydel af villaer og arbejderboliger.`,
-    lang: `Zollverein kulminen ved Essen er én af de mest fascinerende industrimindessteder i Europa og et eksempel på at industriel arv kan omdannes til noget smukt og meningsfuldt. Det er også et monument over Ruhrgebietets op- og nedgang.
+    kort: `A little way to the left you can glimpse Zollverein — the world's most beautiful coal mine and UNESCO World Heritage Site. Built in 1932 in strict Bauhaus functionalism, Zollverein was once the world's most productive coal mine. It closed in 1986. Today the impressive industrial complex has been converted into a cultural centre, design museum and ice skating rink. Essen was European Capital of Culture in 2010. The Krupp family, who produced steel and weapons for two world wars from Essen, left behind an entire district of villas and workers' housing.`,
+    lang: `Zollverein coal mine at Essen is one of the most fascinating industrial heritage sites in Europe and an example of how industrial heritage can be transformed into something beautiful and meaningful. It is also a monument to the Ruhr area's rise and fall.
 
-Anlægget blev bygget i 1932 i en streng Bauhaus-funktionalisme der er betagende i sin rene geometriske klarhed. Arkitekterne Fritz Schupp og Martin Kremmer designede hele komplekset som en sammenhængende arkitektonisk enhed — kulsorteringen, løbetårnet, maskinrummet, administrationsbygningerne — alt i samme minimalistiske industrielle ånd. Zollverein var ikke bare en kulminen. Den var et statement.
+The complex was built in 1932 in a strict Bauhaus functionalism that is captivating in its pure geometric clarity. Architects Fritz Schupp and Martin Kremmer designed the entire complex as a cohesive architectural unit — the coal sorting, the headframe, the engine room, the administration buildings — all in the same minimalist industrial spirit. Zollverein was not just a coal mine. It was a statement.
 
-I sin storhedstid var Zollverein verdens mest produktive kulminen. Op til 12.000 minearbejdere arbejdede her i tre skift, og man udvandt op til 12.000 ton kul om dagen. Men markedet forandrede sig. Billig kul fra Polen og Australien underminerede de tyske miner. Zollverein lukkede den 23. december 1986.
+At its peak Zollverein was the world's most productive coal mine. Up to 12,000 miners worked here in three shifts, and up to 12,000 tonnes of coal were extracted per day. But the market changed. Cheap coal from Poland and Australia undermined the German mines. Zollverein closed on December 23, 1986.
 
-I stedet for at rive anlægget ned valgte man at bevare og omdanne det. I dag er Zollverein et levende kulturkompleks med designmuseum tegnet af Norman Foster, et Ruhr-museum om regionens industrielle og sociale historie, kunstinstallationer, restauranter — og om vinteren en af Nordtysklands mest populære isskøjtebaner oven på den gamle kulsortering.
+Instead of demolishing the complex, the decision was made to preserve and transform it. Today Zollverein is a living cultural complex with a design museum designed by Norman Foster, a Ruhr museum about the region's industrial and social history, art installations, restaurants — and in winter one of Northern Germany's most popular ice skating rinks on top of the old coal sorting facility.
 
-UNESCO anerkendte Zollverein som verdensarv i 2001. Essen var Europæisk Kulturhovedstad i 2010 — og valgte netop Zollverein som symbol på regionens kulturelle genfødsel.`
+UNESCO recognised Zollverein as a World Heritage Site in 2001. Essen was European Capital of Culture in 2010 — and chose Zollverein precisely as a symbol of the region's cultural rebirth.`
   },
 
-  // ════════════════════════════════════════════
-  //  24. DUISBURG
-  // ════════════════════════════════════════════
   {
     id: "duisburg",
-    navn: "Duisburg — Rhinen møder Ruhr",
+    navn: "Duisburg — Rhine meets Ruhr",
     lat: 51.4344, lon: 6.7623,
     triggerKm: 3,
     side: "venstre",
     kortSek: 45,
     langSek: 180,
     kategori: "moderne",
-    kort: `Til venstre flyder Rhinen og Ruhr sammen ved Duisburg — og her ligger Europas største indlandshavn. Hvert år passerer 100 millioner ton gods. Ruhrbesættelsen i 1923 startede her da franske og belgiske tropper marcherede ind for at kontrollere kulproduktionen da Tyskland ikke betalte krigsskadeserstatningerne. Love Parade-tragedien 2010 kostede 21 mennesker livet da trængslen i en tunnel blev fatal.`,
-    lang: `Duisburg er et sted der koncentrerer Ruhrgebietets hele dramatiske historie. Her mødes Rhinen og Ruhr i et bredt, brunt vandlandskab, og ved dette møde opstod Europas største indlandshavn.
+    kort: `To the left the Rhine and Ruhr rivers meet at Duisburg — and here lies Europe's largest inland port. Every year 100 million tonnes of goods pass through. The Ruhr occupation in 1923 started here when French and Belgian troops marched in to control coal production as Germany failed to pay war reparations. The Love Parade tragedy in 2010 cost 21 people their lives when a crowd crush in a tunnel proved fatal.`,
+    lang: `Duisburg is a place that concentrates the entire dramatic history of the Ruhr area. Here the Rhine and Ruhr rivers meet in a broad, brown waterscape, and at this confluence arose Europe's largest inland port.
 
-Duisburg Havn er Europas absolutte indlandshavnmester. Hvert år omlades over 100 millioner ton gods her — containere, kul, korn, kemikalier, stål. Havnen er forbundet med Rhinen direkte til Rotterdam og dermed til verdenshavene, og den er et knudepunkt for gods til og fra det europæiske kontinent.
+Duisburg Port is Europe's absolute inland port champion. Every year over 100 million tonnes of goods are transhipped here — containers, coal, grain, chemicals, steel. The port is directly connected via the Rhine to Rotterdam and thus to the world's oceans, and it is a hub for goods to and from the European continent.
 
-Ruhrbesættelsen 1923 startede i Duisburg. Da det krisehærgede Weimarrepublik ikke kunne betale de krigsskadeserstatninger der var pålagt ved Versaillesfreden, besluttede Frankrig og Belgien at tage sagen i egen hånd. Den 11. januar 1923 marcherede 60.000 franske og belgiske soldater ind i Ruhrgebiet for at kontrollere kulproduktionen direkte. Den tyske regering svarede med at opfordre til passiv modstand — alle arbejdere i Ruhr skulle simpelthen lægge arbejdet ned. Det kolossale tab af skatteindtægter bidrog direkte til Weimar-republikkens hyperinflation det år, og den politiske radikalisering der fulgte banede vejen for Hitlers fremkomst.
+The Ruhr occupation of 1923 started in Duisburg. When the crisis-ridden Weimar Republic could not pay the war reparations imposed at the Versailles Peace Treaty, France and Belgium decided to take matters into their own hands. On January 11, 1923, 60,000 French and Belgian soldiers marched into the Ruhr area to directly control coal production. The German government responded by calling for passive resistance — all workers in the Ruhr should simply lay down their work. The colossal loss of tax revenue contributed directly to the Weimar Republic's hyperinflation that year, and the political radicalisation that followed paved the way for Hitler's rise.
 
-Love Parade-tragedien i Duisburg den 24. juli 2010 kostede 21 unge mennesker livet og satte dybe ar i regionens kollektive hukommelse. Den elektroniske musikfestival med over en million deltagere endte i katastrofe da trængslen i en tunnel til festivalområdet blev fatal. Panik opstod, folk faldt og blev trampet. Det er stadig Europas dødeligste musikfestivaltragedi.`
+The Love Parade tragedy in Duisburg on July 24, 2010 cost 21 young people their lives and left deep scars in the region's collective memory. The electronic music festival with over a million participants ended in catastrophe when the crowd crush in a tunnel to the festival area proved fatal. It is still Europe's deadliest music festival tragedy.`
   },
 
-  // ════════════════════════════════════════════
-  //  25. DÜSSELDORF
-  // ════════════════════════════════════════════
   {
     id: "duesseldorf",
     navn: "Düsseldorf",
@@ -575,145 +499,129 @@ Love Parade-tragedien i Duisburg den 24. juli 2010 kostede 21 unge mennesker liv
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Düsseldorf — Nordrhein-Westfalens elegante modeby ved Rhinen. Byens motto er "Schöner als Köln" — smukkere end Köln. Köln svarer altid med at Düsseldorf kun er Kölns smukkeste forstad. Rivaliseringen er legendarisk. Düsseldorf er Japans mest populære europæiske hjemby — 8.000 japanske virksomheder har kontor her. Heinrich Heine er den mest berømte søn, digteren der flugtede til Paris i eksil. Rheinpromenaden er Vesttysklands smukkeste bypromenade.`,
-    lang: `Düsseldorf er én af de tyske byer der overrasker med sin elegance, velstand og internationale karakter. Beliggende ved Rhinen, med en smuk gammel bykerne og en moderne skyline der afspejler Nordrhein-Westfalens rigdom, er Düsseldorf en by der ved hvad den er.
+    kort: `Düsseldorf — North Rhine-Westphalia's elegant fashion city on the Rhine. The city's motto is "Schöner als Köln" — more beautiful than Cologne. Cologne always responds that Düsseldorf is just Cologne's most beautiful suburb. The rivalry is legendary. Düsseldorf is Japan's most popular European home city — 8,000 Japanese companies have offices here. Heinrich Heine is the most famous son, the poet who fled to Paris in exile. The Rhine promenade is Western Germany's most beautiful urban promenade.`,
+    lang: `Düsseldorf is one of those German cities that surprises with its elegance, prosperity and international character. Located on the Rhine, with a beautiful old town centre and a modern skyline reflecting North Rhine-Westphalia's wealth, Düsseldorf is a city that knows what it is.
 
-Rivaliseringen med Köln er legendarisk og dyrkes med affektion fra begge sider. Düsseldorf kalder sig "smukkere end Köln", Köln svarer at Düsseldorf bare er "Kölns smukkeste forstad." Kölsch-øllet fra Köln må kun brygges i Köln, mens Düsseldorf svarer med Altbier. De to byer mødes hvert år i Bundesliga med et intensitet der overgår de fleste derbyopgør i Europa.
+The rivalry with Cologne is legendary and cultivated with affection from both sides. Düsseldorf calls itself "more beautiful than Cologne," Cologne responds that Düsseldorf is just "Cologne's most beautiful suburb." Kölsch beer from Cologne may only be brewed in Cologne, while Düsseldorf responds with Altbier. The two cities meet every year in the Bundesliga with an intensity that surpasses most derby matches in Europe.
 
-Heinrich Heine er Düsseldorfs mest berømte søn. Digteren og essayisten der levede 1797-1856 er en af den tyske litteraturs absolutte giganter — og en af dens mest problematiske, fordi han var jøde, kritiserede det tyske establishment og endte i frivilligt eksil i Paris. Hans digt "Die Loreley" er en af de mest kendte tyske sange, og hans ironiske slagfærdighed lever som citater den dag i dag.
+Heinrich Heine is Düsseldorf's most famous son. The poet and essayist who lived 1797-1856 is one of the absolute giants of German literature — and one of its most problematic, because he was Jewish, criticised the German establishment and ended up in voluntary exile in Paris. His poem "Die Loreley" is one of the most well-known German songs, and his ironic wit lives on in quotations to this day.
 
-Düsseldorf er i dag Europas japanske udpost. Op mod 8.000 japanske virksomheder har kontor eller repræsentation i Düsseldorf, og den japanske koloni i Oberkassel er en af Vesteuropas største. Japanerne kom i 1950erne og 60erne tiltrukket af byens handelsorientering, Rhinhavnen og nærheden til industrien.`
+Düsseldorf is today Europe's Japanese outpost. Up to 8,000 Japanese companies have offices or representations in Düsseldorf, and the Japanese colony in Oberkassel is one of Western Europe's largest. The Japanese came in the 1950s and 1960s attracted by the city's trade orientation, the Rhine port and the proximity to industry.`
   },
 
-  // ════════════════════════════════════════════
-  //  26. KÖLN — DOM OG RHINEN
-  // ════════════════════════════════════════════
   {
     id: "koeln_dom",
-    navn: "Kölner Dom",
+    navn: "Cologne Cathedral",
     lat: 50.9413, lon: 6.9583,
     triggerKm: 1,
     side: "højre",
     kortSek: 120,
     langSek: 420,
     kategori: "bygning",
-    kort: `Til højre rejser Kölner Dom sig — 157 meter høj, 632 år under bygning (1248-1880), og fra 1880 til 1884 verdens højeste menneskeskabte struktur. De Hellige Tre Kongers relikvier gemmes her — det trak pilgrimme fra hele Europa i middelalderen. Hohenzollernbrücken over Rhinen er i dag dækket af 500.000 hængelåse. RAF's 1000-bombers-raid i 1942 ødelagde Köln, men domen overlevede. Silvesternacht 2015 på Domplads forandrede den tyske politiske debat om migration.`,
-    lang: `Til højre rejser Kölner Dom sig over Rhinen i al sin overvældende gotiske pragt — 157 meter høj, med to spir der dominerer byens skyline og kan ses på lang afstand. Det er umuligt ikke at blive grebet af dette monument der mere end noget andet i Europa symboliserer den middelalderlige kristne civilisations ambitioner og tålmodighed.
+    kort: `To the right Cologne Cathedral rises — 157 metres tall, 632 years under construction (1248-1880), and from 1880 to 1884 the world's tallest man-made structure. The relics of the Three Wise Men are kept here — this drew pilgrims from all over Europe in the Middle Ages. The Hohenzollern Bridge over the Rhine is today covered with 500,000 love locks. The RAF's 1,000-bomber raid in 1942 destroyed Cologne, but the cathedral survived. New Year's Eve 2015 on Cathedral Square changed the German political debate on migration.`,
+    lang: `To the right Cologne Cathedral rises above the Rhine in all its overwhelming Gothic splendour — 157 metres tall, with two spires dominating the city's skyline that can be seen from great distances. It is impossible not to be struck by this monument that more than anything else in Europe symbolises the medieval Christian civilisation's ambitions and patience.
 
-Byggeriet begyndte den 15. august 1248 da ærkebiskop Konrad von Hochstaden lagde grundstenen. Motivationen var religiøs og politisk — Köln ville huse relikvierne af De Hellige Tre Konger, bragt fra Milano i 1164, og skabe Europas mægtigste valfartskirke. Pilgrimme fra hele kontinentet strømmede til.
+Construction began on August 15, 1248 when Archbishop Konrad von Hochstaden laid the foundation stone. The motivation was religious and political — Cologne wanted to house the relics of the Three Wise Men, brought from Milan in 1164, and create Europe's mightiest pilgrimage church. Pilgrims streamed from across the continent.
 
-Men byggeriet gik langsomt. I 1560 standsede arbejdet fuldstændigt, og en kran øverst på det halvfærdige søndre tårn blev i over 300 år byens vartegn. Det var romantikkens genopvækkede interesse for middelalderen og preussisk kongestøtte der satte ny gang i byggeriet i 1842. Den 15. oktober 1880 — 632 år efter grundstenens nedlæggelse — var domen færdig. Fra 1880 til 1884, i fire år, var Kölner Dom verdens højeste menneskeskabte konstruktion.
+But construction proceeded slowly. Very slowly. In 1560 the work stopped completely, and a crane at the top of the half-finished southern tower stood for over 300 years as the city's landmark. It was the Romantic movement's renewed interest in the Middle Ages and Prussian royal support that revived the project in 1842. On October 15, 1880 — 632 years after the laying of the foundation stone — Cologne Cathedral was finally complete.
 
-Hohenzollernbrücken, jernbanebroen du ser til venstre med sine to ridderstatuer, er i dag belagt med anslået 500.000 hængelåse — kærlighedslåse sat af par fra hele verden. Vægten er begyndt at bekymre ingeniørerne.
+From 1880 to 1884, for four years, Cologne Cathedral was the world's tallest man-made structure. Then came the Washington Monument and later the Eiffel Tower to take the record.
 
-RAF's 1000-bombers-raid natten til den 31. maj 1942 var et vendepunkt i luftkrigen. 1046 bombefly kastede 1455 tons bomber. 600 hektar af Köln brændte. Men Kölner Dom overlevede — angiveligt fordi de britiske piloter brugte den som navigationsmærke og bevidst sparede den.
+The Hohenzollern Bridge you can see to the left over the Rhine is today covered with an estimated 500,000 love locks — padlocks placed by couples from all over the world as a symbol of eternal love. The weight is becoming a concern for the structure.
 
-Silvesternacht 2015-16 på Domplads var en begivenhed der forandrede den tyske politiske debat. Hundredevis af kvinder blev seksuelt chikaneret og bestjålet af grupper af mænd af primært nordafrikansk oprindelse. Begivenheden kom til at definere debatten om migration og integration i de følgende år.`
+The RAF's 1,000-bomber raid on the night of May 31, 1942 was a turning point in the air war. 1,046 bombers dropped 1,455 tonnes of bombs. 600 hectares of Cologne burned. But Cologne Cathedral survived — apparently because British pilots used it as a navigation landmark and deliberately spared it.
+
+New Year's Eve 2015-16 on Cathedral Square was an event that changed the German political debate. Hundreds of women were sexually harassed and robbed by groups of men of primarily North African origin. The event came to define the debate on migration and integration in the years that followed.`
   },
 
-  // ════════════════════════════════════════════
-  //  27. BONN
-  // ════════════════════════════════════════════
   {
     id: "bonn",
-    navn: "Bonn — Beethovens by",
+    navn: "Bonn — Beethoven's City",
     lat: 50.7374, lon: 7.0982,
     triggerKm: 2,
     side: "venstre",
     kortSek: 60,
     langSek: 240,
     kategori: "by",
-    kort: `Bonn — Vesttysklands provisoriske hovedstad fra 1949 til 1990 og Ludwig van Beethovens fødeby. Beethoven blev født her den 17. december 1770 og er det mest berømte musik-geni der nogensinde levede. Han var allerede tunghør da han komponerede sine mesterværker og helt døv da han dirigerede urpremieren på 9. symfoni. Da Berlin blev genforenet i 1990, overtog Berlin rollen som hovedstad, men mange ministerier og FN-institutioner forblev i Bonn.`,
-    lang: `Bonn er en by med to store historier. Den ene handler om et musikgeni der overvandt det umulige. Den anden om et demokrati der voksede frem af ruinerne.
+    kort: `Bonn — West Germany's provisional capital from 1949 to 1990 and Ludwig van Beethoven's birthplace. Beethoven was born here on December 17, 1770 and is the most famous musical genius who ever lived. He was already hard of hearing when he composed his masterworks and completely deaf when he conducted the premiere of the 9th Symphony. When Berlin was reunified in 1990, Berlin took over the role of capital, but many ministries and UN institutions remained in Bonn.`,
+    lang: `Bonn is a city with two great stories. One is about a musical genius who overcame the impossible. The other is about a democracy that grew from the ruins.
 
-Ludwig van Beethoven blev født i Bonn den 17. december 1770 som søn af en hofmusiker. Hans talent var åbenbart tidligt, men hans barndom var ikke lykkelig — hans far var alkoholiker der forsøgte at fremstille ham som et nyt Mozartwunderkind. I 1792, 21 år gammel, rejste Beethoven til Wien og vendte aldrig tilbage til Bonn.
+Ludwig van Beethoven was born in Bonn on December 17, 1770 as the son of a court musician. His talent was apparent early, but his childhood was not happy — his father was an alcoholic who tried to present him as a new Mozart child prodigy. In 1792, aged 21, Beethoven moved to Vienna and never returned to Bonn.
 
-I Wien skabte han nogle af musikhistoriens mest centrale værker — Måneskinssonaten, Waldstein-sonaten, Fidelio-operaen, Eroica-symfonien dedikeret til Napoleon (og siden slettet da Napoleon kronede sig selv til kejser). Men tragedien lurede. Fra slutningen af 1790erne begyndte han at miste hørelsen. I 1802 var han så fortvivlet at han overvejede selvmord — han beskrev det i det berørende Heiligenstadt-testamente.
+In Vienna he created some of music history's most central works — the Moonlight Sonata, the Waldstein Sonata, the Fidelio opera, the Eroica Symphony dedicated to Napoleon (and later erased when Napoleon crowned himself emperor). But tragedy lurked. From the late 1790s he began to lose his hearing. In 1802 he was so desperate that he contemplated suicide — he described it in the moving Heiligenstadt Testament.
 
-Men Beethoven opgav ikke. Han blev ved med at komponere mens hørelsen svandt. Da han dirigerede urpremieren på den 9. symfoni med det triumfale "Ode til Glæde" i april 1824, var han fuldstændig døv. Tilskuerne rejste sig i stormende bifald — han vendte sig ikke om, for han hørte ingenting. En solist måtte trække ham rundt for at vise ham publikums reaktion. Han brød grædende sammen.
+But Beethoven did not give up. He continued composing as his hearing faded. When he conducted the premiere of the 9th Symphony with the triumphant "Ode to Joy" in April 1824, he was completely deaf. The audience rose in thunderous applause — he did not turn around, for he heard nothing. A soloist had to turn him around to show him the audience's reaction. He broke down weeping.
 
-Bonn blev Vesttysklands "provisoriske" hovedstad i 1949 — valgt netop fordi den var ubetydelig nok til ikke at signalere permanens. I 40 år styrede Forbundsrepublikken herfra. Da muren faldt i 1989 og genforeningen kom i 1990, overtog Berlin gradvist rollen, men mange ministerier og FN-institutioner forblev. Bonn er i dag en smuk, rolig universitetsby ved Rhinen.`
+Bonn became West Germany's "provisional" capital in 1949 — chosen precisely because it was insignificant enough not to signal permanence. For 40 years the Federal Republic was governed from here. When the Wall fell in 1989 and reunification came in 1990, Berlin gradually took over the role, but many ministries and UN institutions remained. Bonn is today a beautiful, quiet university city on the Rhine.`
   },
 
-  // ════════════════════════════════════════════
-  //  28. AACHEN
-  // ════════════════════════════════════════════
   {
     id: "aachen",
-    navn: "Aachen — Karl den Stores by",
+    navn: "Aachen — Charlemagne's City",
     lat: 50.7753, lon: 6.0839,
     triggerKm: 3,
     side: "højre",
     kortSek: 90,
     langSek: 360,
     kategori: "by",
-    kort: `Aachen — Karl den Stores hovedstad og det sted der mere end noget andet kan kalde sig det europæiske fællesskabs vugge. Aachener Dom fra 796 er UNESCO Verdensarv og Vesteuropas ældste katedral i fortsat brug. Karl den Store er begravet her. Karlsprisen uddeles hvert år til den person der har gjort mest for europæisk sammenhold. I 1944 var Aachen den første tyske by de allierede erobrede. Aachen Universitet RWTH er et af Europas største tekniske universiteter.`,
-    lang: `Aachen er én af de byer i Europa der med rette kan kalde sig det europæiske fællesskabs vugge og åndelige centrum. Ingen anden by kan bryste sig af Karl den Stores personlige tilknytning på denne måde.
+    kort: `Aachen — Charlemagne's capital and the place that more than anywhere else can call itself the cradle of European community. Aachen Cathedral from 796 is a UNESCO World Heritage Site and Western Europe's oldest cathedral still in continuous use. Charlemagne is buried here. The Charlemagne Prize is awarded every year to the person who has done most for European cohesion. In 1944 Aachen was the first German city captured by the Allies. Aachen University RWTH is one of Europe's largest technical universities.`,
+    lang: `Aachen is one of those European cities that with full justification can call itself the cradle and spiritual centre of the European community. No other city can boast Charlemagne's personal connection in this way.
 
-Karl den Store — Carolus Magnus, Karl der Große — regerede et rige der strakte sig fra Atlanterhavet til Elben, fra Nordsøen til Middelhavet. Han er den person der mere end nogen anden skabte det middelalderlige Europa som kulturel og politisk enhed. Hans administration, hans støtte til kirken og uddannelse, hans standardisering af mål og mønt — alt dette lagde grundlaget for det Europa vi kender.
+Charlemagne — Carolus Magnus, Karl der Große — ruled an empire stretching from the Atlantic to the Elbe, from the North Sea to the Mediterranean. He is the person who more than any other created medieval Europe as a cultural and political entity. His administration, his support for the church and education, his standardisation of weights and currency — all this laid the foundation for the Europe we know.
 
-Julen år 800 kronede pave Leo III Karl til "Romernes Kejser" i Sankt Peters Basilika i Rom. Det var et epochemarkerende øjeblik — Vestens kejserdømme var genopstået 324 år efter Romerrigets fald. Karl selv sagde bagefter at han ikke vidste at det ville ske den dag — men det troede ingen på.
+On Christmas Day 800 Pope Leo III crowned Charles as "Emperor of the Romans" in Saint Peter's Basilica in Rome. It was an epoch-marking moment — the Western Empire had been reborn 324 years after the fall of the Roman Empire. Charles himself said afterwards that he didn't know it would happen that day — but nobody believed that.
 
-Aachener Dom, påbegyndt i 796, er det sted Karl den Store valgte som sin hofkirke og gravkirke. Den otte-kantede Karolingiske Oktagon er det originale kapel, og her sidder man i 1200 år gammel europæisk historie. Karl den Stores tron i anden sal er bevaret. Domen er UNESCO Verdensarv.
+Aachen Cathedral, begun in 796, is the place Charlemagne chose as his court chapel and burial church. The octagonal Carolingian Octagon is the original chapel, and here you sit in 1,200 years of European history. Charlemagne's throne in the second floor is preserved. The cathedral is a UNESCO World Heritage Site.
 
-Karlsprisen — Charlemagneprisen — uddeles hvert år siden 1950 til den person der har gjort mest for europæisk integration. Konrad Adenauer, Winston Churchill, Jean Monnet, Helmut Schmidt, François Mitterrand og Helmut Kohl har fået den. Emmanuel Macron modtog den i 2018 efter sin pro-europæiske lanceringsstale i Sorbonne.
+The Charlemagne Prize is awarded every year since 1950 to the person who has done most for European integration. Konrad Adenauer, Winston Churchill, Jean Monnet, Helmut Schmidt, François Mitterrand and Helmut Kohl have received it. Emmanuel Macron received it in 2018 after his pro-European launch speech at the Sorbonne.
 
-Aachen Universitet RWTH (Rheinisch-Westfälische Technische Hochschule) er et af Europas mest prestiefulde tekniske universiteter med 45.000 studerende. Her uddannes ingeniørerne der designer fremtidens biler, processorer og energisystemer.`
+Aachen University RWTH (Rheinisch-Westfälische Technische Hochschule) is one of Europe's most prestigious technical universities with 45,000 students. Here the engineers who design the cars, processors and energy systems of the future are trained.`
   },
 
-  // ════════════════════════════════════════════
-  //  29. LIÈGE
-  // ════════════════════════════════════════════
   {
     id: "liege",
-    navn: "Liège — Maas-byen",
+    navn: "Liège — City on the Meuse",
     lat: 50.6326, lon: 5.5797,
     triggerKm: 3,
     side: "begge",
     kortSek: 60,
     langSek: 300,
     kategori: "by",
-    kort: `Liège ved Maas-floden — en belgisk industriby med en dramatisk krigshistorie. I august 1914 holdt belgiske forter Liège i 12 afgørende dage og reddede måske Frankrig. Liège-Guillemins station er designet af Santiago Calatrava og er et arkitektonisk mesterværk. Stormfloden i juli 2021 oversvømmede Liège-regionen katastrofalt og dræbte 36 mennesker — klimaforandringernes brutalitet demonstreret midt i hjertet af Europa.`,
-    lang: `Liège er en belgisk by der bærer en fortid af industriel stolthed, dramatisk krigshistorie og nylige naturkatastrofer. Beliggende ved Maas, i det punkt hvor floden skærer sig igennem de valonske bakker, har Liège altid været et strategisk punkt.
+    kort: `Liège on the Meuse river — a Belgian industrial city with a dramatic war history. In August 1914 Belgian forts held Liège for 12 crucial days and perhaps saved France. Liège-Guillemins station is designed by Santiago Calatrava and is an architectural masterpiece. The flood disaster in July 2021 inundated the Liège region catastrophically and killed 36 people — the brutality of climate change demonstrated in the heart of Europe.`,
+    lang: `Liège is a Belgian city that bears a past of industrial pride, dramatic war history and recent natural disasters. Located at the Meuse, at the point where the river cuts through the Walloon hills, Liège has always been a strategic point.
 
-I august 1914 gennemførte den tyske hær Schlieffen-planen — det store sving gennem Belgien for at omgå den franske forsvarslinje og nå Paris på seks uger. Planen forudsatte at Belgien ikke ville modstå. Det tog man alvorligt fejl i.
+In August 1914 the German army executed the Schlieffen Plan — the great swing through Belgium to bypass the French defensive line and reach Paris in six weeks. The plan assumed Belgium would not resist. This proved fatally wrong.
 
-De belgiske forter ved Liège, bygget af ingeniørgeniet Henri Alexis Brialmont i 1880erne, var ringe af stærkt armerede betonfæstninger der kontrollerede alle indfaldsveje. Fra den 5. august 1914 holdt den belgiske garnison under General Gérard Leman de tyske angreb tilbage i tolv dage. I disse tolv dage mobiliserede Frankrig sine reserver, landede britiske tropper i Frankrig, og den russiske hær begyndte at presse fra øst.
+The Belgian forts at Liège, built by engineer genius Henri Alexis Brialmont in the 1880s, were rings of heavily armoured concrete fortifications controlling all approaches. From August 5, 1914 the Belgian garrison under General Gérard Leman held the German attacks for twelve days. In those twelve days France mobilised its reserves, British troops landed in France, and the Russian army began pressing from the east.
 
-Schlieffen-planens tidsplan brød fuldstændig sammen. I stedet for en seksugers krig kom fire år med skyttegravsskrig og ti millioner døde. Ingen ved hvad der ville være sket hvis Liège var faldet med det samme — men man kan forestille sig.
+The Schlieffen Plan's timetable completely collapsed. Instead of a six-week war came four years of trench warfare and ten million dead.
 
-Liège-Guillemins station, åbnet i 2009 og designet af den spanske arkitekt Santiago Calatrava, er en af Europas mest beundrede moderne stationsbygninger. Den hvide stålkonstruktion med det svungne tag er funktionel og smuk på samme tid.
+Liège-Guillemins station, opened in 2009 and designed by Spanish architect Santiago Calatrava, is one of Europe's most admired modern station buildings. The white steel construction with its sweeping roof is both functional and beautiful.
 
-Stormfloden i juli 2021 var en chokerende påmindelse om klimaforandringernes konsekvenser. 200 mm regn på to dage fik Maas og dens bifloder til at gå over bredderne som ikke set i historisk tid. 36 mennesker omkom i Belgien, og tusindvis mistede hjem og ejendele. Det er begivenheder som disse der giver abstrakte klimaadvarsler et ansigt.`
+The flood disaster in July 2021 was a shocking reminder of the consequences of climate change. 200mm of rain in two days caused the Meuse and its tributaries to overflow their banks as not seen in recorded history. 36 people died in Belgium, and thousands lost their homes and possessions. It is events like these that give abstract climate warnings a human face.`
   },
 
-  // ════════════════════════════════════════════
-  //  30. SPA OG ARDENNERNE NORD
-  // ════════════════════════════════════════════
   {
     id: "spa",
-    navn: "Spa — Verdens ældste kurby",
+    navn: "Spa — World's Oldest Spa Town",
     lat: 50.4924, lon: 5.8626,
     triggerKm: 8,
     side: "højre",
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Mod højre i Ardennerbjergene ligger Spa — verdens ældste kurby, hvis navn er blevet et universelt begreb for luksus og velvære. Siden 1300-tallet har kongelige og aristokrater valfartede hertil for de mineralholdige kilder. Peter den Store besøgte Spa 1717. Navnet "spa" er i dag synonym med wellnesscentre verden over. Circuit de Spa-Francorchamps, 10 km fra byen, er en af Formel 1's smukkeste og farligste baner med det berygtede sving Eau Rouge.`,
-    lang: `Ordet "spa" er i dag et globalt begreb for wellness, afslapning og luksusbehandlinger. Men få der bruger ordet ved at det stammer fra en lille belgisk bjergby i Ardennerne.
+    kort: `In the Ardennes to the right lies Spa — the world's oldest spa town, whose name has become a universal concept for luxury and wellbeing. Since the 1300s royals and aristocrats have flocked here for the mineral-rich springs. Peter the Great visited Spa in 1717. The name "spa" is today synonymous with wellness centres worldwide. The Circuit de Spa-Francorchamps, 10 km from the town, is one of Formula 1's most beautiful and dangerous tracks with the infamous Eau Rouge corner.`,
+    lang: `The word "spa" is today a global concept for wellness, relaxation and luxury treatments. But few who use the word know it comes from a small Belgian mountain town in the Ardennes.
 
-Spa har haft sit navn siden 1300-tallet. De jernholdige mineralkilder i området, der første gang nævnes som kur i 1326, tiltrak hurtigt aristokratiet fra hele Europa. Vandets jernindhold og naturlige kulsyre — "Pouhon" som det kaldtes — hjalp mod lammelse, gigt og "nervøse sygdomme," hvilket i 1700-tallets sprogbrug dækkede over alt fra depression til kædsomhed.
+Spa has had its name since the 1300s. The iron-rich mineral springs in the area, first mentioned as a cure in 1326, quickly attracted the aristocracy from all over Europe. The water's iron content and natural carbonic acid — called "Pouhon" — helped with paralysis, gout and "nervous diseases," which in 18th century language covered everything from depression to boredom.
 
-Spa's storhedstid var 1600- og 1700-tallet. Det engelske parlament forsøgte at regulere eksporten af vand fra Spa — for meget af det forsvandt til England, mente man. Peter den Store besøgte Spa i 1717 og drak kildernes vand i store mængder. Karl II af England søgte kur her. Det var her begrebet "casino" første gang formelt brugte i Europa.
+Spa's heyday was the 17th and 18th centuries. The English Parliament tried to regulate the export of water from Spa — too much of it was disappearing to England, they thought. Peter the Great visited Spa in 1717 and drank the spring water in large quantities. Charles II of England sought cure here. It was here the concept of "casino" was first formally used in Europe.
 
-Efterhånden bredte betegnelsen "spa" sig som generisk term for badeanstalter og wellnesssteder. I dag er "spa" et ord i over 50 sprog med i alt samme betydning — afslapning og velvære. Alt fra et lille hulmønter i Kina til en luksusresort på Maldiverne.
+Gradually the designation "spa" spread as a generic term for bathhouses and wellness venues. Today "spa" is a word in over 50 languages with the same meaning — relaxation and wellbeing. From a small nail salon in China to a luxury resort on the Maldives.
 
-Circuit de Spa-Francorchamps, 10 kilometer fra byen, er Formel 1's måske smukkeste og mest respektindgydende bane. Det berygtede Eau Rouge-sving, hvor racerbilerne med ufattelig hastighed fyker over en bakketop, er et af motorsportens ikoniske steder. Mange fører anser Spa for verdens bedste racerbane.`
+The Circuit de Spa-Francorchamps, 10 kilometres from the town, is Formula 1's perhaps most beautiful and most respected track. The notorious Eau Rouge corner, where racing cars fly over a hilltop at unimaginable speed, is one of motorsport's iconic locations. Many drivers consider Spa the world's best racing circuit.`
   },
 
-  // ════════════════════════════════════════════
-  //  31. BASTOGNE
-  // ════════════════════════════════════════════
   {
     id: "bastogne",
     navn: "Bastogne — NUTS!",
@@ -723,243 +631,213 @@ Circuit de Spa-Francorchamps, 10 kilometer fra byen, er Formel 1's måske smukke
     kortSek: 60,
     langSek: 240,
     kategori: "slag",
-    kort: `Mod vest i Ardennerne, 15 km fra ruten, ligger Bastogne — symbol på amerikanernes modstand under Ardenneroffensiven december 1944. Da den tyske hær omringede den 101. luftbårne division, krævede General von Lüttwitz overgivelse. Den amerikanske general McAuliffe svarede med et enkelt ord: "NUTS!" — skrub af. Bastogne holdt. Det var Hitlers sidste desperate offensiv og kostede 80.000 amerikanere livet. Mardasson Memorial ved Bastogne er et af de smukkeste krigsmindesmærker i Europa.`,
-    lang: `Bastogne er et navn der i Amerika resonerer med samme styrke som Thermopylæ i Grækenland eller Trafalgar i England. Det er symbolet på ubrydelig modstandsvilje.
+    kort: `15 km to the west in the Ardennes lies Bastogne — symbol of the Americans' resistance during the Battle of the Bulge in December 1944. When the German army surrounded the 101st Airborne Division, General von Lüttwitz demanded surrender. American General McAuliffe replied with a single word: "NUTS!" Bastogne held. It was Hitler's last desperate offensive and cost 80,000 Americans their lives. The Mardasson Memorial near Bastogne is one of Europe's most beautiful war memorials.`,
+    lang: `Bastogne is a name that resonates in America with the same force as Thermopylae in Greece or Trafalgar in England. It is the symbol of unbreakable resistance.
 
-Ardenneroffensiven — "Battle of the Bulge" på engelsk — begyndte den 16. december 1944 og overraskede de allierede fuldstændigt. 200.000 tyske soldater med 600 kampvogne slog igennem i en 130 kilometer bred front. Det var Hitlers desperation gjort til krigsplan — et forsøg på at splitte de britiske og amerikanske hære og nå Antwerpen, den allierede forsyningshavn.
+The Battle of the Bulge began on December 16, 1944 and completely surprised the Allies. 200,000 German soldiers with 600 tanks broke through on a 130-kilometre wide front. It was Hitler's desperation turned into a war plan — an attempt to split the British and American armies and reach Antwerp, the Allied supply port.
 
-Bastogne var et vejknudepunkt af strategisk betydning. Den 101. amerikanske luftbårne division — "The Screaming Eagles" — blev beordret til at besætte og holde byen. Da de ankom den 19. december, var de omringet af tyske styrker. Ammunition, mad og medicin slap op. Det var december og skærende koldt. Himlen var overskyet og umuliggjorde luftforsyning.
+Bastogne was a road junction of strategic importance. The 101st American Airborne Division — "The Screaming Eagles" — was ordered to capture and hold the town. When they arrived on December 19, they were surrounded by German forces. Ammunition, food and medicine ran out. It was December and bitterly cold. The sky was overcast and made air supply impossible.
 
-Den 22. december sendte den tyske general Heinrich von Lüttwitz en formel note til den amerikanske kommandant og krævede overgivelse for at undgå "total annihilation." Den 42-årige general Anthony McAuliffe læste noten, skrattede og svarede med et enkelt ord: "NUTS!"
+On December 22 the German General Heinrich von Lüttwitz sent a formal note to the American commander demanding surrender to avoid "total annihilation." The 42-year-old General Anthony McAuliffe read the note, chuckled and replied with a single word: "NUTS!"
 
-Hans stabsofficer måtte forklare de forvirrede tyske parlamentærer hvad det betød. "Det er en negation. Med andre ord: Jeres tilbud er blankt afvist."
+His staff officer had to explain to the confused German parliamentary officers what it meant. "It is a negative. In other words: your offer is flatly rejected."
 
-Bastogne holdt. Den 26. december brød General Pattons 3. armé igennem og undsatte byen. Offensiven var mislykket. De allierede tabte over 80.000 soldater — døde, sårede og fangne — men holdt. Det var Nazitysklands sidste store offensiv.
+Bastogne held. On December 26 General Patton's 3rd Army broke through and relieved the town. The offensive had failed. The Allies lost over 80,000 soldiers — dead, wounded and captured — but held. It was Nazi Germany's last major offensive.
 
-Mardasson Memorial ved Bastogne, en femkantet stjerneformet monument med navnene på de 76.890 amerikanere der kæmpede og faldt i Ardennerne, er et af de smukkeste og mest gribende krigsmindesmærker i Europa.`
+The Mardasson Memorial near Bastogne, a five-pointed star-shaped monument bearing the names of the 76,890 Americans who fought and fell in the Ardennes, is one of Europe's most beautiful and moving war memorials.`
   },
 
-  // ════════════════════════════════════════════
-  //  32. NAMUR / MAAS-DALEN
-  // ════════════════════════════════════════════
   {
     id: "namur",
-    navn: "Namur — Belgiens hjerte",
+    navn: "Namur — Heart of Belgium",
     lat: 50.4660, lon: 4.8674,
     triggerKm: 5,
     side: "venstre",
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Namur ved sammenløbet af Maas og Sambre — Belgiens geografiske centrum og valonsk hovedstad. Citadellet over byen er en af de bedst bevarede militærkonstruktioner i Belgien, bygget og ombygget af burgunderne, spanierne, franskmændene og hollænderne. Namur var et knudepunkt i næsten alle europæiske krige fra 1400-tallet til 1940. I dag er byen centrum for Valloniens politiske og kulturelle liv.`,
-    lang: `Namur er en by der synes skabt til at forstå det belgiske og det europæiske. Beliggende præcis ved sammenløbet af Maas og Sambre, med et imponerende citadel der dominerer de to floders sammenstød, er Namur et geografisk og historisk centrum.
+    kort: `Namur at the confluence of the Meuse and Sambre — Belgium's geographical centre and Walloon capital. The citadel above the city is one of the best preserved military constructions in Belgium, built and rebuilt by the Burgundians, Spanish, French and Dutch. Namur was a hub in almost all European wars from the 1400s to 1940. Today the city is the centre of Wallonia's political and cultural life.`,
+    lang: `Namur is a city that seems designed to understand the Belgian and the European. Located precisely at the confluence of the Meuse and Sambre, with an impressive citadel dominating the junction of the two rivers, Namur is a geographical and historical centre.
 
-Citadellet over Namur er en af de mest blandede militærkonstruktioner i Belgien — og det er bevidst formuleret. Namur har i fire århundreder tilhørt og været belejret af stort set alle europæiske stormagter der nogen sinde har haft interesser i regionen. Burgunderne befæstede det i 1400-tallet. Spanierne, der regerede Nederlandene, ombyggede det i 1500-1600-tallet. Franskmændene under Vauban, Ludvig XIV's berømte fæstningsingeniør, revolutionerede anlægget i 1700-tallet. Hollænderne satte deres præg. Englænderne under Wellington brugte det under Napoleonskrigene.
+The citadel above Namur is one of the most mixed military constructions in Belgium — and that is deliberately formulated. Namur has for four centuries belonged to and been besieged by virtually every European great power that has ever had interests in the region. The Burgundians fortified it in the 1400s. The Spanish, who ruled the Netherlands, rebuilt it in the 1500s-1600s. The French under Vauban, Louis XIV's famous fortification engineer, revolutionised the complex in the 1700s. The Dutch added their mark. The English under Wellington used it during the Napoleonic wars.
 
-Namur var simpelthen det punkt man måtte kontrollere for at behærske Belgien. Den der holdt Namur kontrollerede kommunikationen mellem nord og syd, øst og vest.
+Namur was simply the point one had to control to dominate Belgium. Whoever held Namur controlled communications between north and south, east and west.
 
-I dag er Namur Valloniens politiske og kulturelle centrum. Vallonien, den fransktalende del af Belgien syd for sproggrænsen, har sit regionale parlament og sine institutioner her. Det belgiske sprog- og kulturduale stridigheder er en vedvarende kilde til politisk krise i landet, og Namur er på mange måder valoniernes svar på flamingernes Brugge.`
+Today Namur is Wallonia's political and cultural centre. Wallonia, the French-speaking part of Belgium south of the language border, has its regional parliament and institutions here. Belgium's linguistic and cultural dual conflicts are a persistent source of political crisis in the country, and Namur is in many ways the Walloons' answer to the Flemish Bruges.`
   },
 
-  // ════════════════════════════════════════════
-  //  33. GRÆNSEN BELGIEN / FRANKRIG
-  // ════════════════════════════════════════════
   {
     id: "belgien_frankrig_graense",
-    navn: "Grænsen Belgien–Frankrig",
+    navn: "The Belgian-French Border",
     lat: 49.8748, lon: 4.1582,
     triggerKm: 3,
     side: "begge",
     kortSek: 45,
     langSek: 180,
     kategori: "moderne",
-    kort: `Vi krydser nu grænsen mellem Belgien og Frankrig — en grænse der i dag er fuldstændig usynlig i det åbne Schengen-Europa, men som historisk var en af de mest omstridte i verden. Westfrontens skyttegrave fra Første Verdenskrig løb præcis langs denne grænse. Under hele krigen lå den tyske hær med Frankrig besat og Belgien besat til grænsen. Gravene fra de millioner der faldt her er overalt i dette landsskab.`,
-    lang: `Vi passerer nu den belgisk-franske grænse og befinder os i et af Europas historisk mest ladede grænselandskaber. I dag er der intet at se — ingen skranke, ingen vogter, ingen markering bortset fra måske et lille skilt. Schengen-aftalen fra 1985 og i kraft fra 1995 afskaffede i praksis de indre europæiske grænser.
+    kort: `We're now crossing the border between Belgium and France — a border that is completely invisible in open Schengen Europe today, but was historically one of the world's most contested. The Western Front's trenches from the First World War ran precisely along this border. Throughout the war the German army held France occupied up to the border. The graves of the millions who fell here are everywhere in this landscape.`,
+    lang: `We are now crossing the Belgian-French border and find ourselves in one of Europe's most historically charged border landscapes. Today there is nothing to see — no barrier, no guard, no marking except perhaps a small sign. The Schengen Agreement from 1985, in force from 1995, effectively abolished the inner European borders.
 
-Men det kræver kun lidt fantasi at forestille sig hvad dette terræn bærer på sig.
+But it only takes a little imagination to sense what this terrain carries within it.
 
-Den 4. august 1914 krydser den tyske hær den belgiske grænse. Tre uger efter er Belgien besat og tyske tropper er ved Marne nord for Paris. Den franske hær og de britiske tropper modsætter sig. Fronten stabiliserer sig. I det næste fire år graver to millioner soldater sig ned i skyttegrave der løber fra Nordsøen til den schweiziske grænse — og mange af disse grave løber præcis igennem dette landsskab vi kigger ud på.
+On August 4, 1914 the German army crossed the Belgian border. Three weeks later Belgium is occupied and German troops are at the Marne north of Paris. The French army and British troops resist. The front stabilises. For the next four years two million soldiers dig themselves into trenches running from the North Sea to the Swiss border — and many of these trenches run precisely through this landscape we're looking out at.
 
-Det er svært at forestille sig det nu. De bølgende marker med hvede og solsikker, de rolige landsbykirker, de fredelige landeveje. Men under os, under pløjelaget, er der stadig granater, patronhylstre og menneskeknogler. Hvert forår pløjer franske og belgiske bønder knogler op fra markerne. Sapeurs — genierkorps specialiseret i eksplosivrydning — fjerner stadig hvert år hundredvis af ikke-eksploderede granater fra Første Verdenskrig.
+It is hard to imagine it now. The rolling fields of wheat and sunflowers, the peaceful village churches, the quiet country roads. But below us, under the plough layer, there are still grenades, shell casings and human bones. Every spring French and Belgian farmers plough up bones from the fields. Sapeurs — engineer corps specialised in explosive disposal — still remove hundreds of unexploded shells from the First World War every year.
 
-Over 10 millioner soldater faldt i Første Verdenskrig. En uforholdsmæssig stor del af dem i det landsskab vi nu passerer.`
+Over 10 million soldiers fell in the First World War. A disproportionately large share of them in the landscape we are now passing through.`
   },
 
-  // ════════════════════════════════════════════
-  //  34. LAON OG DE PICARDIEBAKKER
-  // ════════════════════════════════════════════
   {
     id: "laon",
-    navn: "Laon — Katedralstaden på klippen",
+    navn: "Laon — Cathedral City on the Rock",
     lat: 49.5638, lon: 3.6248,
     triggerKm: 6,
     side: "venstre",
     kortSek: 45,
     langSek: 180,
     kategori: "bygning",
-    kort: `Til venstre mod nord kan du skimte Laon — en middelalderby der tronker på en markant klippe 100 meter over sletten. Laons gotiske katedral fra 1160 er en af Frankrigs ældste og påvirkede direkte udformningen af Notre-Dame de Paris. Oksernes tårne med de udskårne oksehoveder fejrer de dyr der trak materialet op ad klippen under byggeriet. Under Første Verdenskrig var Laon centrum for den tyske besættelse af Nordfrankrig.`,
-    lang: `Laon er en af de franske middelaldersbyer der har bevaret sin karakter på en måde der er næsten mirakuløs. Beliggende på en isoleret klippeknold der rejser sig 100 meter over den omgivende Picardie-slette, er Laon synlig på lang afstand og har altid haft en naturlig strategisk fordel.
+    kort: `To the north you can glimpse Laon — a medieval city that sits atop a striking rock 100 metres above the plain. Laon's Gothic cathedral from 1160 is one of France's oldest and directly influenced the design of Notre-Dame de Paris. The towers' carved oxen celebrate the animals that hauled material up the cliff during construction. During the First World War Laon was the centre of the German occupation of Northern France.`,
+    lang: `Laon is one of those French medieval cities that has preserved its character in a way that is almost miraculous. Located on an isolated rocky outcrop rising 100 metres above the surrounding Picardy plain, Laon is visible from great distances and has always had a natural strategic advantage.
 
-Laons gotiske katedral, Notre-Dame de Laon, er fra 1160 og er en af Frankrigs ældste gotiske katedraler. Den er teknisk og kunstnerisk en milepæl — det var her de gotiske arkitekter for første gang eksperimenterede med de konstruktioner der siden definerede stilen. Notre-Dame de Paris er direkte inspireret af Laon.
+Laon's Gothic cathedral, Notre-Dame de Laon, dates from 1160 and is one of France's oldest Gothic cathedrals. It is a technical and artistic milestone — it was here that Gothic architects first experimented with the constructions that later defined the style. Notre-Dame de Paris is directly inspired by Laon.
 
-Det mest charmerende ved katedralen er okserne. De 16 udskårne okser der pryider tårnene er en hyldest til de dyr der i årevis trak de tunge sten op ad klippen til bygningspladsen. De er usædvanlige i gotisk arkitektur — normalt afbildes helgener og engle, ikke arbejdsdyr. Men arkitekterne i Laon ville ære de sande bygmestre.
+The most charming feature of the cathedral is the oxen. The 16 carved oxen that adorn the towers are a tribute to the animals that for years hauled the heavy stones up the cliff to the building site. They are unusual in Gothic architecture — normally saints and angels are depicted, not working animals. But the architects in Laon wanted to honour the true builders.
 
-Under Første Verdenskrig besatte den tyske hær Laon fra 1914 til 1918. Laon var centrum for den tyske administration af de besatte franske territorier — et parallelt Frankrig under tysk kontrol. Da krigen sluttede i november 1918 og de tyske tropper trak sig ud, var store dele af Nordfrankrig systematisk plyndret for maskiner, råvarer og kunstgenstande.`
+During the First World War the German army occupied Laon from 1914 to 1918. Laon was the centre for the German administration of the occupied French territories — a parallel France under German control. When the war ended in November 1918 and the German troops withdrew, large parts of Northern France had been systematically plundered of machines, raw materials and art objects.`
   },
 
-  // ════════════════════════════════════════════
-  //  35. REIMS
-  // ════════════════════════════════════════════
   {
     id: "reims",
-    navn: "Reims — Kroningsbyen",
+    navn: "Reims — Coronation City",
     lat: 49.2583, lon: 4.0317,
     triggerKm: 8,
     side: "højre",
     kortSek: 90,
     langSek: 360,
     kategori: "by",
-    kort: `Til højre skimter du Reims — Frankrigs kroningskatedral, champagnens by og stedet for Tysklands overgivelse i 1945. Notre-Dame de Reims fra 1211 er kroningskirke for næsten alle franske konger siden Clovis i 496. Joan of Arc eskorterede Karl VII til kroning her i 1429. Under Første Verdenskrig blev katedralen nærmest totalt ødelagt. Den 7. maj 1945 underskrev tyske generaler Tysklands betingelsesløse overgivelse i Reims. Champagnehusene Taittinger og Ruinart lagrer millioner af flasker i kridtunderjorden.`,
-    lang: `Reims er en af de franske byer som det er svært at overvurdere. Her er Frankrig i sin mest koncentrerede, helligste og stolteste form — kongerige, kirke, champagne og krigshistorie samlet på ét sted.
+    kort: `To the right you can glimpse Reims — France's coronation cathedral, the city of champagne and the site of Germany's surrender in 1945. Notre-Dame de Reims from 1211 is the coronation church for almost all French kings since Clovis in 496. Joan of Arc escorted Charles VII to his coronation here in 1429. During the First World War the cathedral was almost totally destroyed. On May 7, 1945 German generals signed Germany's unconditional surrender in Reims. The champagne houses Taittinger and Ruinart store millions of bottles in the chalk subsoil.`,
+    lang: `Reims is one of those French cities that is hard to overestimate. Here France is in its most concentrated, sacred and proudest form — kingdom, church, champagne and war history gathered in one place.
 
-Notre-Dame de Reims, påbegyndt i 1211, er en af den franske gotiks absolutte mesterværker. Men dens betydning handler ikke kun om arkitektur. Siden Klodvig — Clovis — den første frankiske kong lod sig døbe her i 496, er næsten alle franske konger kronet i Reims. Kroningsritualet med den hellige olie, legende fra den hellige ampel bragt af en due fra himlen ifølge traditionen, var afgørende for at legitimere den franske kongemagt som guddommeligt sanktioneret.
+Notre-Dame de Reims, begun in 1211, is one of the absolute masterworks of French Gothic. But its significance goes beyond architecture. Since Clovis — the first Frankish king — was baptised here in 496, almost all French kings have been crowned in Reims. The coronation ritual with the holy oil, supposedly brought by a dove from heaven according to tradition, was crucial for legitimising the French royal power as divinely sanctioned.
 
-Joan of Arc er uløseligt forbundet med Reims. I 1429, under Hundredårskrigen, ledede hun den franske hær til sejr ved Orléans. Dernæst eskorterede den unge bondepige fra Orléans kronprinsen Karl gennem fjendtligt territorium for at nå frem til Reims, hvor han den 17. juli 1429 blev kronet som Karl VII. Det var hendes mission. Næste år blev hun fanget og brændt som heks i Rouen.
+Joan of Arc is inextricably linked with Reims. In 1429, during the Hundred Years' War, she led the French army to victory at Orléans. She then escorted the crown prince Charles through hostile territory to reach Reims, where he was crowned Charles VII on July 17, 1429. That was her mission. The following year she was captured and burned as a witch in Rouen.
 
-Første Verdenskrig var en katastrofe for Reims. Fra september 1914 stod den tyske frontlinje kun få kilometer fra byen, og i fire år beskød tysk artilleri systematisk Reims og katedralen. En tysk kaptajn i sin dagbog: "Vi skyder på katedralen fordi franskmændene bruger tårnet som observationspost." Det er sandsynligvis sandt — men forklaringen er aldrig tilgivet i Frankrig.
+The First World War was a catastrophe for Reims. From September 1914 the German front line stood only a few kilometres from the city, and for four years German artillery systematically bombarded Reims and the cathedral. A German captain in his diary: "We fire on the cathedral because the French use the tower as an observation post." That is probably true — but the explanation has never been forgiven in France.
 
-Den 7. maj 1945, klokken 02:41, underskrev den tyske general Alfred Jodl Tysklands betingelsesløse overgivelse i et rødt skolebygning i Reims — Eisenhowers hovedkvarter. Krigen i Europa var officielt slut. Stalin insisterede dog på en ceremoniel gentagelse i Berlin natten til den 9. maj — og det er grunden til at V-E Day fejres den 8. maj i Vest og den 9. maj i Rusland og Østeuropa.
+On May 7, 1945, at 2:41 am, German General Alfred Jodl signed Germany's unconditional surrender in a red schoolhouse in Reims — Eisenhower's headquarters. The war in Europe was officially over. Stalin insisted on a ceremonial repetition in Berlin the night of May 9 — and that is why V-E Day is celebrated on May 8 in the West and May 9 in Russia and Eastern Europe.
 
-Champagneregionen under Reims rummer en labyrint af kridttunneller — "crayères" — hvor champagnehusene lagrer millioner af flasker. Taittinger, Ruinart (det ældste champagnehus i verden, grundlagt 1729), og Mumm er alle her. Champagne-Ardenne er UNESCO Verdensarv.`
+The champagne region beneath Reims contains a labyrinth of chalk tunnels — "crayères" — where the champagne houses store millions of bottles. Taittinger, Ruinart (the world's oldest champagne house, founded 1729), and Mumm are all here. Champagne-Ardenne is a UNESCO World Heritage Site.`
   },
 
-  // ════════════════════════════════════════════
-  //  36. ÉPERNAY — CHAMPAGNENS HOVEDSTAD
-  // ════════════════════════════════════════════
   {
     id: "epernay",
-    navn: "Épernay — Champagnens by",
+    navn: "Épernay — Capital of Champagne",
     lat: 49.0400, lon: 3.9597,
     triggerKm: 5,
     side: "begge",
     kortSek: 45,
     langSek: 180,
     kategori: "by",
-    kort: `Vi passerer tæt forbi Épernay — champagnens udiskutable hovedstad. Avenue de Champagne er verdens rigeste gade målt på underlager: under den 1,5 km lange avenue ligger 200 millioner flasker champagne i kridtunderjorden. Her har Moët & Chandon, Perrier-Jouët og Pol Roger deres kældre. Dom Pérignon var munk i klostret ved Épernay der ifølge legenden opdagede champagnemetoden. Han råbte angiveligt til sine brødre: "Brødre, kom hurtigt, jeg drikker stjernerne!"`,
-    lang: `Épernay er en rolig provins by der ikke umiddelbart signalerer ridom. Men under gaderne gemmer sig en af verdens mest ekstravagante undergrunde.
+    kort: `We're passing close to Épernay — the undisputed capital of champagne. Avenue de Champagne is the world's richest street measured by underground storage: under the 1.5-km avenue lie 200 million bottles of champagne in the chalk subsoil. Here Moët & Chandon, Perrier-Jouët and Pol Roger have their cellars. Dom Pérignon was a monk at the monastery near Épernay who according to legend discovered the champagne method. He allegedly cried to his brothers: "Brothers, come quickly, I am drinking stars!"`,
+    lang: `Épernay is a quiet provincial town that does not immediately signal wealth. But under the streets hides one of the world's most extravagant undergrounds.
 
-Avenue de Champagne, der løber fra bycentrum mod øst, er ifølge Napoleons III's samtidige verdens rigeste gade — og det er ikke et billede, det er bogstaveligt. Under de 1,5 kilometer af alléen, under de elegante 1800-tals facader, ligger i kridtunderjorden estimeret 200 millioner flasker champagne. Moët & Chandon, Perrier-Jouët, Pol Roger, Mercier — alle med deres kældre direkte under gaden.
+Avenue de Champagne, running from the town centre eastward, is according to Napoleon III's contemporaries the world's richest street — and this is not a figure of speech, it is literally true. Under the 1.5 kilometres of the avenue, below the elegant 19th century facades, lie in the chalk subsoil an estimated 200 million bottles of champagne. Moët & Chandon, Perrier-Jouët, Pol Roger, Mercier — all with their cellars directly under the street.
 
-Champagnemetoden — méthode champenoise — kræver at vinen gennemgår sin anden gæring på flasken. Det er dét der skaber boblerne. Processen tager år. Flaskerne vendes regelmæssigt for at samle gærrester i halsen. Og kridtundergrunden ved Épernay er perfekt — konstant temperatur på 10-12 grader, konstant fugtighed, mørke. Naturens eget vinkælder.
+The champagne method — méthode champenoise — requires that the wine undergoes its second fermentation in the bottle. That is what creates the bubbles. The process takes years. The bottles are regularly turned to collect yeast sediment in the neck. And the chalk subsoil of Épernay is perfect — constant temperature of 10-12 degrees, constant humidity, darkness. Nature's own wine cellar.
 
-Dom Pérignon, benediktinermunk ved abbediet Hautvillers tæt ved Épernay, er legendarisk forbundet med champagnens opdagelse. Historien siger at han i 1688 smagte en vin der begyndte at boble og råbte til sine brødre: "Brødre, kom hurtigt, jeg drikker stjernerne!" Det er sikkert en legende — men Moët & Chandon opkaldte sit prestigechampagne efter ham, og i dag er Dom Pérignon et af verdens mest kendte luksusbrandsnavne.
+Dom Pérignon, Benedictine monk at the abbey of Hautvillers near Épernay, is legendarily associated with the discovery of champagne. The story goes that in 1688 he tasted a wine that had started to bubble and cried to his brothers: "Brothers, come quickly, I am drinking stars!" It is probably a legend — but Moët & Chandon named its prestige champagne after him, and today Dom Pérignon is one of the world's most recognised luxury brand names.
 
-Under Første Verdenskrig nåede den tyske front til kort afstand fra Épernay. Champagnehusene evakuerede dele af lagrene og gemte flasker bag murede vægge i kældrene. Det lykkedes. Det meste overlevede.`
+During the First World War the German front reached close to Épernay. The champagne houses evacuated parts of their stocks and hid bottles behind bricked-up walls in the cellars. It worked. Most survived.`
   },
 
-  // ════════════════════════════════════════════
-  //  37. MARNE-FLODEN
-  // ════════════════════════════════════════════
   {
     id: "marne",
-    navn: "Marne-floden",
+    navn: "The Marne River",
     lat: 48.9500, lon: 3.5000,
     triggerKm: 5,
     side: "venstre",
     kortSek: 60,
     langSek: 240,
     kategori: "slag",
-    kort: `Vi krydser Marne-floden — og med den et af Første Verdenskrigs mest afgørende slagsteder. Første Slag ved Marne i september 1914 stoppede den tyske march mod Paris — 600 parisiske taxaer kørte franske reservesoldater til fronten. Det anden Slag ved Marne i juli 1918 vendte hele krigens gang. Château-Thierry lidt ned ad floden var det første sted amerikanske tropper gik i kamp mod tyske styrker i 1918. Marne-kanalen er i dag en populær sejl- og kanorute.`,
-    lang: `Marne-floden er en relativt beskeden flod der bugter sig roligt gennem det champagnske landskab. Men den bærer to af Første Verdenskrigs absolut mest afgørende slag i sit navn — og dermed på sit vis verdenshistoriens gang.
+    kort: `We're crossing the Marne river — with it one of the First World War's most decisive battlefields. The First Battle of the Marne in September 1914 stopped the German march on Paris — 600 Parisian taxis drove French reserve soldiers to the front. The Second Battle of the Marne in July 1918 turned the entire course of the war. Château-Thierry a little downstream was the first place American troops fought against German forces in 1918. The Marne Canal is today a popular sailing and canoe route.`,
+    lang: `The Marne river is a relatively modest waterway that winds peacefully through the champagne landscape. But it carries two of the First World War's absolutely most decisive battles in its name — and thereby in some sense the course of world history.
 
-Første Slag ved Marne fandt sted den 5.-12. september 1914. Den tyske Schlieffen-plan krævede at Frankrig nedkæmpes på seks uger. Den tyske hær havde nået Marne, kun 40 kilometer fra Paris. Frankrig syntes på randen af kollaps.
+The First Battle of the Marne took place September 5-12, 1914. The German Schlieffen Plan required France to be defeated in six weeks. The German army had reached the Marne, only 40 kilometres from Paris. France seemed on the brink of collapse.
 
-General Joseph Joffre samlede sine spredte tropper til et modangreb mod den tyske flanke. Det kritiske øjeblik kom da den tyske 1. og 2. arme kom ud af koordination og skabte et hul i fronten. Britiske og franske tropper pressede ind i hullet.
+General Joseph Joffre gathered his scattered troops for a counterattack against the German flank. The critical moment came when the German 1st and 2nd Armies lost coordination and created a gap in the front. British and French troops pressed into the gap.
 
-Og her kommer taxilegenden. General Joseph Gallieni, militærguvernøren i Paris, manglede transport til at flytte reservesoldater til fronten. Han rekvirerede simpelthen alle ledige taxaer i Paris — ca. 600 Renault AG'er. I løbet af natten den 6.-7. september kørte de to ture med i alt 6.000 soldater. Taxierne er sandsynligvis ikke afgørende i sig selv, men de er et vidunderligt symbol på Frankrigs fortvivlede improvisation.
+And here comes the taxi legend. General Joseph Gallieni, the military governor of Paris, lacked transport to move reserve soldiers to the front. He simply requisitioned all available taxis in Paris — about 600 Renault AG vehicles. During the night of September 6-7, they made two trips with a total of 6,000 soldiers. The taxis are probably not decisive in themselves, but they are a wonderful symbol of France's desperate improvisation.
 
-Den tyske hær trak sig tilbage. Schlieffen-planens tidsplan var slået fejl. I stedet for en seksugers krig kom fire år.
+The German army retreated. The Schlieffen Plan had failed. Instead of a six-week war came four years.
 
-Andet Slag ved Marne i juli 1918 var det endelige vendepunkt. Den 15. juli lancerede den tyske hær sit sidste store offensiv. Den 18. juli slog franskmændene og amerikanerne tilbage. Den tyske hær begyndte et tilbagetog den aldrig vendte fra. Fire måneder efter var krigen slut.
+The Second Battle of the Marne in July 1918 was the final turning point. On July 15 the German army launched its last great offensive. On July 18 the French and Americans struck back. The German army began a retreat it never recovered from. Four months later the war was over.
 
-I dag flyder Marne fredeligt mod Seine. Langs floden er der campingpladser og kanolejere. Det er svært at tro at denne rolige flod engang blev farvet rød.`
+Today the Marne flows peacefully towards the Seine. Along the river there are campsites and canoe hire. It is hard to believe that this quiet river was once stained red.`
   },
 
-  // ════════════════════════════════════════════
-  //  38. MEAUX
-  // ════════════════════════════════════════════
   {
     id: "meaux",
-    navn: "Meaux — Brie-ostens hjemby",
+    navn: "Meaux — Home of Brie",
     lat: 48.9600, lon: 2.8800,
     triggerKm: 5,
     side: "højre",
     kortSek: 30,
     langSek: 120,
     kategori: "by",
-    kort: `Meaux — en gammel bispeby ved Marne der er indgået i kulinarisk historie som hjemby for Brie de Meaux, "ostenes dronning." Napoleon forbandt sig personlig med osten. Meaux Domkirke fra 1200-tallet er en smuk gotisk katedral. Ved Vienna-kongressen i 1815 erklærede Talleyrand Brie de Meaux til "ostenes konge" i et diplomatisk spil der handler mere om fransk gastronomi-nationalisme end geopolitik.`,
-    lang: `Meaux er en rolig markedsby ved Marne der umiddelbart ikke synes at byde på verdenshistorisk drama. Men Meaux har sit helt eget kapitel i den franske nationale selvforståelse — og det handler om ost.
+    kort: `Meaux — an ancient cathedral city on the Marne that has entered culinary history as the home of Brie de Meaux, "queen of cheeses." Napoleon had a personal connection to the cheese. Meaux Cathedral from the 13th century is a beautiful Gothic cathedral. At the Congress of Vienna in 1815, Talleyrand declared Brie de Meaux "king of cheeses" in a diplomatic manoeuvre that says more about French gastronomic nationalism than geopolitics.`,
+    lang: `Meaux is a quiet market town on the Marne that does not immediately seem to offer world-historical drama. But Meaux has its very own chapter in the French national self-understanding — and it concerns cheese.
 
-Brie de Meaux er en af Frankrigs mest ærede oste og bærer AOC — Appellation d'Origine Contrôlée — beskyttelse, der betyder at den kun må produceres i et bestemt geografisk område omkring Meaux. Den cremede, hvide, bløde ost med den karakteristiske hvide skimmelsvamp er produceret i denne region i mindst 800 år.
+Brie de Meaux is one of France's most revered cheeses and carries AOC — Appellation d'Origine Contrôlée — protection, meaning it may only be produced in a specific geographical area around Meaux. The creamy, white, soft cheese with its characteristic white mould has been produced in this region for at least 800 years.
 
-Napoleon var personlig fan. Under en diplomatisk middag angiveligt ca. 1815 kommenterede han at Brie de Meaux var den eneste ost der aldrig skuffede ham, selv under felttogene.
+Napoleon was a personal fan. During a diplomatic dinner apparently around 1815 he commented that Brie de Meaux was the only cheese that never disappointed him, even during his campaigns.
 
-Den mest berømte episode knyttede sig til Wienerkongressen i 1815, da Europas ledere mødtes for at omtegne kontinentet efter Napoleons fald. Den franske diplomat Charles-Maurice de Talleyrand, som var mester i at manøvrere det besejrede Frankrig til hæderfulde vilkår, organiserede et ostevalg. Repræsentanter for de deltagende nationer bragte oste fra deres hjemlande, og Talleyrand præsenterede Brie de Meaux. Dommerne erklærede den til "ostenes dronning" — "la reine des fromages."
+The most famous episode related to the Congress of Vienna in 1815, when Europe's leaders met to redraw the continent after Napoleon's fall. The French diplomat Charles-Maurice de Talleyrand, master at manoeuvring the defeated France to honourable terms, organised a cheese competition. Representatives of the participating nations brought cheeses from their homelands, and Talleyrand presented Brie de Meaux. The judges declared it "queen of cheeses."
 
-Det er en god historie. Den er muligvis apokryfisk. Men den illustrerer det franske syn på gastronomi som statsmandskunst.`
+It is a good story. It may be apocryphal. But it illustrates the French view of gastronomy as statecraft.`
   },
 
-  // ════════════════════════════════════════════
-  //  39. SEINE-SAINT-DENIS / PARIS FORSTÆDER
-  // ════════════════════════════════════════════
   {
     id: "seine_saint_denis",
-    navn: "Seine-Saint-Denis — Paris forstæder",
+    navn: "Seine-Saint-Denis — Paris Suburbs",
     lat: 48.9100, lon: 2.4000,
     triggerKm: 5,
     side: "begge",
     kortSek: 45,
     langSek: 180,
     kategori: "moderne",
-    kort: `Vi nærmer os Paris og kører nu gennem Seine-Saint-Denis — Frankrigs mest mangfoldige og socialt udfordrede department. Her bor op mod 1,6 millioner mennesker fra 180 nationer. Banlieue-urolighederne i 2005 startede i Clichy-sous-Bois her og spredte sig til hele Frankrig i tre uger med bilafbrændinger. Paris 2024 OL havde Stade de France her som center. Saint-Denis Basilika rummer alle franske kongers grave fra Dagobert til Louis XVIII.`,
-    lang: `Vi kører nu ind i Paris storbyregion og passerer Seine-Saint-Denis — département 93 i det franske system, og ét af de mest fascinerende og komplekse sociale laboratorier i Europa.
+    kort: `We're approaching Paris and now travelling through Seine-Saint-Denis — France's most diverse and socially challenged department. Up to 1.6 million people from 180 nations live here. The banlieue riots of 2005 started in Clichy-sous-Bois here and spread to all of France for three weeks with car burnings. Paris 2024 Olympics had the Stade de France here as its centre. The Basilica of Saint-Denis holds the graves of all French kings from Dagobert to Louis XVIII.`,
+    lang: `We are now entering the Paris metropolitan area and passing through Seine-Saint-Denis — département 93 in the French system, and one of the most fascinating and complex social laboratories in Europe.
 
-Seine-Saint-Denis rummer 1,6 millioner mennesker fra ca. 180 nationer. Det er et af Frankrigs fattigste og mest socialt udfordrede departementer, med høj arbejdsløshed, ringe uddannelsesniveau og boliger der ikke svarer til behovene. Det er også her Frankrig konfronteres med sit postkoloniale selv — en stor del af befolkningen stammer fra Marokko, Algeriet, Tunesien og subsaharisk Afrika.
+Seine-Saint-Denis contains 1.6 million people from approximately 180 nations. It is one of France's poorest and most socially challenged departments, with high unemployment, low education levels and housing that doesn't meet needs. It is also where France confronts its post-colonial self — a large proportion of the population originates from Morocco, Algeria, Tunisia and sub-Saharan Africa.
 
-Banlieue-urolighederne der begyndte i Clichy-sous-Bois den 27. oktober 2005 var en eksplosion der kom men ikke overraskede de der kendte virkeligheden i disse forstæder. To unge mænd — Zyed Benna og Bouna Traoré — flygtede fra politiet og gemte sig i et elværk. De døde af elektrisk stød. I tre uger derefter brændte biler i Seine-Saint-Denis og siden i hele Frankrig. Over 9.000 biler og offentlige bygninger brændte. Regeringen erklærede undtagelsestilstand.
+The banlieue riots that began in Clichy-sous-Bois on October 27, 2005 were an explosion that came but didn't surprise those who knew the reality of these suburbs. Two young men — Zyed Benna and Bouna Traoré — fled from police and hid in an electrical substation. They died from electric shock. For three weeks afterwards cars burned in Seine-Saint-Denis and subsequently throughout France. Over 9,000 cars and public buildings burned. The government declared a state of emergency.
 
-Paris 2024 Sommer-OL placerede Stade de France — Frankrigs nationalstadion, kapacitet 80.000 — og en række venues i Seine-Saint-Denis. Det var en bevidst politisk beslutning om at placere olympisk stolthed i et marginaliseret område.
+Paris 2024 Summer Olympics placed the Stade de France — France's national stadium, capacity 80,000 — and a number of venues in Seine-Saint-Denis. It was a deliberate political decision to place Olympic pride in a marginalised area.
 
-Saint-Denis Basilika, det sted vi passerer nu, er Frankrigs kongelige gravkirke. Siden Dagobert I i 600-tallet er praktisk talt alle franske konger begravet her. Marie Antoinette, Louis XVI, Louis XVIII — alle hviler her.`
+The Basilica of Saint-Denis, which we are now passing, is France's royal burial church. Since Dagobert I in the 600s virtually all French kings have been buried here. Marie Antoinette, Louis XVI, Louis XVIII — all rest here.`
   },
 
-  // ════════════════════════════════════════════
-  //  40. SACRÉ-CŒUR / MONTMARTRE
-  // ════════════════════════════════════════════
   {
     id: "sacre_coeur",
-    navn: "Sacré-Cœur og Montmartre",
+    navn: "Sacré-Cœur and Montmartre",
     lat: 48.8867, lon: 2.3431,
     triggerKm: 3,
     side: "højre",
     kortSek: 45,
     langSek: 180,
     kategori: "bygning",
-    kort: `Til højre, på Montmartres hvide bakke over Paris, ses Sacré-Cœur — den hvide byzantinsk-romanske basilika der har domineret Paris' nordlige horisont siden 1914. Sacré-Cœur er et monument over et nationalt traume — den franske ydmygelse i 1870-71 under den preussiske krig og Paris-Kommunen. Montmartre var i begyndelsen af 1900-tallet Europas kunstneriske centrum — her boede og arbejdede Picasso, Modigliani, Toulouse-Lautrec og Utrillo. Moulin Rouge ligger i foden af bakken.`,
-    lang: `Til højre, der hvor Paris' nordlige forstæder stiger op mod den 130 meter høje Montmartrebutte, hvid og majestætisk, hviler Sacré-Cœur Basilika. Den er set fra afstand et af de mest karakteristiske elementer i Paris' silhuet.
+    kort: `To the right, on Montmartre's white hill above Paris, you can see Sacré-Cœur — the white Byzantine-Romanesque basilica that has dominated Paris's northern horizon since 1914. Sacré-Cœur is a monument to a national trauma — France's humiliation in 1870-71 during the Prussian war and the Paris Commune. Montmartre was at the turn of the 20th century Europe's artistic centre — Picasso, Modigliani, Toulouse-Lautrec and Utrillo lived and worked here. The Moulin Rouge is at the foot of the hill.`,
+    lang: `To the right, where Paris's northern suburbs rise toward the 130-metre high Montmartre butte, white and majestic, Sacré-Cœur Basilica rests. Seen from a distance it is one of the most characteristic elements of Paris's silhouette.
 
-Sacré-Cœur er et monument over et nationalt traume. I 1870-71 led Frankrig en ydmygende nederlaget til Preussen — Paris var belejret i fire måneder, Frankrig mistede Alsace-Lorraine, og en preussisk sejrsparade gik ad Champs-Élysées. Umiddelbart derefter opstod Paris-Kommunen, det radikale socialistiske selvstyreeksperiment der i 72 dage kontrollerede Paris, inden den franske hær slog det ned i en blodig uge der kostede 10.000 kommunarders liv.
+Sacré-Cœur is a monument to a national trauma. In 1870-71 France suffered a humiliating defeat to Prussia — Paris was besieged for four months, France lost Alsace-Lorraine, and a Prussian victory parade marched down the Champs-Élysées. Immediately afterwards arose the Paris Commune, the radical socialist self-government experiment that for 72 days controlled Paris, before the French army crushed it in a bloody week that cost 10,000 Communards their lives.
 
-Sacré-Cœur var fromme borgerlige franskmænds forsonende offergave til Gud for Frankrigs synder — det er den officielle motivation, og den er kontroversiell den dag i dag. Konstruktionen begyndte i 1875 og afsluttedes i 1914. Den hvide sten er et særligt calcaire der bliver hvidere i kontakt med regn, hvilket giver basilikaen dens karakteristiske farve.
+Sacré-Cœur was pious bourgeois Frenchmen's reconciliatory offering to God for France's sins — that is the official motivation, and it is controversial to this day. Construction began in 1875 and was completed in 1914. The white stone is a particular limestone that becomes whiter in contact with rain, giving the basilica its characteristic colour.
 
-Montmartre, bakken Sacré-Cœur tronker på, var i begyndelsen af 1900-tallet Europas mest kreative kvarter. Huslejerne var lave, atmosfæren bohemeagtig. Pablo Picasso boede i "Bateau-Lavoir" fra 1904 til 1909 og malede her "Les Demoiselles d'Avignon," der grundlagde kubismen. Amedeo Modigliani, Henri de Toulouse-Lautrec, Maurice Utrillo — alle tegnede og malede Montmartres gader.
+Montmartre, the hill Sacré-Cœur stands on, was in the early 20th century Europe's most creative neighbourhood. Rents were low, the atmosphere bohemian. Pablo Picasso lived in the "Bateau-Lavoir" from 1904 to 1909 and painted here "Les Demoiselles d'Avignon," which founded Cubism. Amedeo Modigliani, Henri de Toulouse-Lautrec, Maurice Utrillo — all drew and painted Montmartre's streets.
 
-Moulin Rouge, kabareten med den berømte røde mølle, åbnede i 1889 i foden af Montmartrebakken og er stadig i drift. Toulouse-Lautrecs plakater af dets dansere er ikoniske.`
+The Moulin Rouge, the cabaret with the famous red windmill, opened in 1889 at the foot of the Montmartre hill and is still in operation. Toulouse-Lautrec's posters of its dancers are iconic.`
   },
 
-  // ════════════════════════════════════════════
-  //  41. PARIS GARE DU NORD
-  // ════════════════════════════════════════════
   {
     id: "paris_nord",
     navn: "Paris Gare du Nord",
@@ -969,22 +847,22 @@ Moulin Rouge, kabareten med den berømte røde mølle, åbnede i 1889 i foden af
     kortSek: 90,
     langSek: 360,
     kategori: "by",
-    kort: `Vi ankommer til Paris Gare du Nord — Europas travleste station med 700.000 passagerer dagligt. Stationen åbnede i 1864 og var udgangspunkt for millioner af soldater i begge verdenskrige. I dag udgår herfra Eurostar til London, Thalys til Bruxelles og Amsterdam, og TGV'en til hele Frankrig. Notre-Dame genåbnede restaureret december 2024 efter branden i 2019. Og Paris 2024 OL forvandlede Seine til svømmebane med Eiffeltårnet som baggrund. Velkommen til verdensbyen.`,
-    lang: `Vi ankommer til Paris Gare du Nord — og dermed til afslutningen på én af Europas mest historisk rige jernbanekorridorer. Fra vikingernes Roskilde til hanseaternes Lübeck, fra Kölner Doms 632-årige byggehistorie til Ardenneroffensivens sidste desperate slag, fra champagnens kridtunderjord til Marne-miraklernes blodige flodbredder — vi har tilbagelagt tusinde år af europæisk civilisation i løbet af en dag.
+    kort: `We're arriving at Paris Gare du Nord — Europe's busiest station with 700,000 passengers daily. The station opened in 1864 and was the departure point for millions of soldiers in both world wars. Today Eurostar to London, Thalys to Brussels and Amsterdam, and TGV to all of France depart from here. Notre-Dame reopened restored in December 2024 after the fire in 2019. And Paris 2024 Olympics transformed the Seine into a swimming pool with the Eiffel Tower as backdrop. Welcome to the world city.`,
+    lang: `We are arriving at Paris Gare du Nord — and with it at the end of one of Europe's most historically rich railway corridors. From the Vikings' Roskilde to the Hanseatic League's Lübeck, from Cologne Cathedral's 632-year construction history to the Battle of the Bulge's last desperate fighting, from champagne's chalk subsoil to the Marne Miracle's bloody riverbanks — we have traversed a thousand years of European civilisation in the course of a day.
 
-Paris Gare du Nord er Europas travleste jernbanestation med over 700.000 passagerer dagligt — og det tal er ikke bare rekord, det er dobbelt så mange som Londons Victoria Station, der ellers er en af Europas travleste. Stationen betjener det nordlige Frankrig, Belgien, Holland, England og som endestation for toget vi rejste med, en tur igennem Nordtyskland og Skandinavien.
+Paris Gare du Nord is Europe's busiest railway station with over 700,000 passengers daily — and that figure is not just a record, it is twice as many as London's Victoria Station, which is otherwise one of Europe's busiest. The station serves Northern France, Belgium, the Netherlands, England and as terminus for the train we travelled on, a journey through Northern Germany and Scandinavia.
 
-Bygningen er fra 1864, tegnet af arkitekt Jacques Ignace Hittorff. De 23 store statuer øverst på facaden repræsenterer de byer stationen betjener — europæiske storbyer og franske provinsbyer side om side som et monument over jernbanens sammenbindende kraft.
+The building dates from 1864, designed by architect Jacques Ignace Hittorff in neo-classical style. The 23 large statues at the top of the facade represent the cities the station serves — European capitals and French provincial cities side by side as a monument to the railway's unifying power.
 
-Under Første Verdenskrig var Gare du Nord det primære afsendelsespunkt for franske og britiske soldater til fronten i Flandern og Picardie. Millioner tog afsked med familier på disse perroner. Under Anden Verdenskrig deporterede nazi-Tyskland jøder fra Gare du Nord til udryddelseslejrene i øst — perron 2 og 3 var særligt brugt til deportationstogene.
+During the First World War Gare du Nord was the primary departure point for French and British soldiers to the front in Flanders and Picardy. Millions said farewell to families on these platforms. During the Second World War Nazi Germany deported Jews from Gare du Nord to extermination camps in the east — platforms 2 and 3 were particularly used for the deportation trains.
 
-Eurostar til London udgår herfra siden 1994. Kanalundertunnelen har gjort Paris til to timer og femten minutter fra London — og London er på en måde nærmere end Nice.
+Eurostar to London has departed from here since 1994. The Channel Tunnel has made Paris two hours and fifteen minutes from London — and London is in a sense closer than Nice.
 
-Notre-Dame de Paris brændte den 15. april 2019 i et inferno der chokerede hele verden. Spir og tagkonstruktion kollapsede. Men tårnene stod. 340.000 donorer fra 150 lande bidrog med i alt én milliard euro til restaureringen. Den 7. december 2024 — fem år og otte måneder efter branden — genåbnede Notre-Dame i restaureret skønhed.
+Notre-Dame de Paris burned on April 15, 2019 in an inferno that shocked the entire world. The spire and roof structure collapsed. But the towers stood. 340,000 donors from 150 countries contributed a total of one billion euros to the restoration. On December 7, 2024 — five years and eight months after the fire — Notre-Dame reopened in restored splendour.
 
-Paris 2024 Sommer-OL var en erklæring om en by og en nations selvforståelse. Åbningsceremonien langs Seine, svømmernes dyk i floden, maratonruten forbi de store monumenter — det var Paris der fortalte verden: vi er stadig verdensbyen.
+Paris 2024 Summer Olympics was a declaration by a city and a nation about their self-understanding. The opening ceremony along the Seine, the swimmers diving into the river, the marathon route past the great monuments — it was Paris telling the world: we are still the world city.
 
-Velkommen til Paris.`
+Welcome to Paris.`
   }
 
 ];
